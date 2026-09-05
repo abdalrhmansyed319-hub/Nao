@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NAO CITY — Walk the Metropolis</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect fill='%23141a22' width='64' height='64'/><path fill='%23e8c36a' d='M32 8 L56 20 L56 28 L32 16 L8 28 L8 20Z'/><path fill='%23c45c4a' d='M8 28 L32 16 L32 48 L8 56Z'/><path fill='%238b3a32' d='M32 16 L56 28 L56 56 L32 48Z'/></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="app">
+    <canvas id="game"></canvas>
+
+    <div id="hud" class="hidden">
+      <header class="topbar">
+        <div class="brand">
+          <span class="logo">NAO</span>
+          <span class="logo-sub">CITY</span>
+        </div>
+        <div class="place">
+          <div id="district">Downtown</div>
+          <div id="coords">0, 0</div>
+        </div>
+        <div class="clock">
+          <div id="tod">14:20</div>
+          <div id="fps">60 FPS</div>
+        </div>
+      </header>
+
+      <div class="hint" id="hint">
+        <span><kbd>WASD</kbd> walk</span>
+        <span><kbd>Shift</kbd> sprint</span>
+        <span><kbd>Drag</kbd> pan map</span>
+        <span><kbd>Scroll</kbd> zoom</span>
+        <span><kbd>Space</kbd> recenter</span>
+        <span><kbd>Click</kbd> go to</span>
+      </div>
+
+      <aside class="minimap-wrap">
+        <canvas id="minimap" width="196" height="196"></canvas>
+        <div class="mini-label">CARTOGRAPH</div>
+      </aside>
+
+      <div id="inspect" class="inspect hidden"></div>
+    </div>
+
+    <div id="title-screen">
+      <div class="title-inner">
+        <p class="kicker">Open isometric metropolis</p>
+        <h1>NAO CITY</h1>
+        <p class="tag">Walk a living pixel city the way you would a map — rooftops first, streets always visible, buildings never bury you.</p>
+        <button id="enter-btn" type="button">ENTER THE CITY</button>
+        <p class="fine">WASD to walk · drag to pan · scroll to zoom · space to lock camera</p>
+      </div>
+    </div>
+
+    <div id="loading">
+      <div class="load-card">
+        <div class="load-title">DRAFTING THE CITY</div>
+        <div class="bar"><div id="bar-fill"></div></div>
+        <div id="load-msg">Laying asphalt…</div>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
