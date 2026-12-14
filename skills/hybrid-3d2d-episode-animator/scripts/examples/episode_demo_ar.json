@@ -1,0 +1,36 @@
+{
+  "meta": { "title": "عرض تجريبي: حوار في الغرفة", "episode": 1, "lang": "ar", "orientation": "16:9", "fps": 30, "duration": 22, "captionMode": "phrase",
+    "speakerColors": { "سامي": "#FFD84D", "ميجان": "#FF9A6A" } },
+  "shots": [
+    {
+      "id": "a01-two-shot", "start": 0, "end": 7, "kind": "room", "template": "dialogue-two-shot",
+      "cam": { "from": { "pos": [2.5, 0.8, 11], "look": [0.5, -1.8, 2], "fov": 38 }, "to": { "pos": [1.8, 0.6, 9.5], "look": [0.5, -1.8, 2], "fov": 38 } },
+      "characters": [
+        { "id": "sami", "pos": [-0.8, -0.1, 2], "rotY": 0.55, "expression": "neutral", "speaking": true },
+        { "id": "megan", "pos": [2.6, -0.1, 2.2], "rotY": -0.55, "style": "friend", "expression": "smug" }
+      ],
+      "transitionIn": { "type": "dip-black", "dur": 0.8 }
+    },
+    {
+      "id": "a02-over-shoulder-reply", "start": 7, "end": 14, "kind": "room", "template": "dialogue-reverse",
+      "cam": { "from": { "pos": [-1.6, 0.9, 8.5], "look": [2.6, -0.6, 2.2], "fov": 34 }, "to": { "pos": [-1.2, 0.8, 8.0], "look": [2.6, -0.6, 2.2], "fov": 32 } },
+      "characters": [
+        { "id": "sami", "pos": [-0.8, -0.1, 2], "rotY": 0.55, "expression": "worried" },
+        { "id": "megan", "pos": [2.6, -0.1, 2.2], "rotY": -0.55, "style": "friend", "expression": "talk", "speaking": true }
+      ],
+      "transitionIn": { "type": "cut", "dur": 0 }
+    },
+    {
+      "id": "a03-reaction", "start": 14, "end": 22, "kind": "room", "template": "close-reaction",
+      "cam": { "from": { "pos": [-0.8, 0.4, 6.4], "look": [-0.8, -0.1, 2], "fov": 36 }, "to": { "pos": [-0.8, 0.3, 5.6], "look": [-0.8, -0.1, 2], "fov": 34 } },
+      "characters": [ { "id": "sami", "pos": [-0.8, -0.1, 2], "rotY": 0, "expression": "shock" } ],
+      "grade": { "from": 0, "to": 0.6 }, "transitionIn": { "type": "dissolve", "dur": 0.6 }
+    }
+  ],
+  "cues": [
+    { "start": 1.0, "end": 5.2, "speaker": "سامي", "text": "هل تصدق أنني طلبت منه إيقاف الوقت؟" },
+    { "start": 7.8, "end": 12.6, "speaker": "ميجان", "text": "وماذا حدث بعدها؟ لا تقل لي إنه نجح!" },
+    { "start": 14.8, "end": 20.0, "speaker": "سامي", "text": "الكوب ما زال يسقط... ببطء شديد." }
+  ],
+  "audio": { "voice": "audio/voice.wav", "mix": "audio/mix.wav" }
+}
