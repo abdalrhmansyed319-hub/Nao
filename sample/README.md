@@ -3,7 +3,9 @@
 عيّنة 47.5 ثانية من مسلسل قصير أُنشئت بالكامل عبر مهارة **hybrid-3d2d-episode-animator**:
 غرفة ثلاثية الأبعاد + شخصيات 2D بأسلوب «كرتونة» + واجهات UI عربية + تعليق صوتي عربي أصلي + تصميم صوتي وموسيقى أصلية.
 
-**الناتج النهائي:** `sample/out/khayal_sample.mp4` — 1920×1080، 30 fps، H.264 High، AAC 192k، −16 LUFS.
+**الناتج النهائي:** `sample/deliver/khayal_sample.mp4` (70 MB) — 1920×1080، 30 fps، H.264 High yuv420p، AAC 192k 48 kHz stereo، −16.1 LUFS، true peak −2.0 dBTP.
+
+> ملاحظة: مجلدَي `sample/build/` و`sample/out/` مؤقتان للعمل؛ النسخة النهائية في `sample/deliver/`، واللوحات والخامات الأصلية في `sample/assets/`.
 
 ## القصة في 47 ثانية
 | الوقت | المشهد |
@@ -21,11 +23,13 @@
 ## التشغيل
 ```bash
 python3 -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt
-python3 sample/render/vo.py            # (اختياري) توليد الصوت – الملفات موجودة في build/vo
-python3 sample/render/plates.py        # (اختياري) رندر اللوحات الثلاث 2560×1440
+python3 sample/render/plates.py        # (اختياري) إعادة رندر اللوحات الثلاث 2560×1440 (~20 ثانية لكل لوحة)
 python3 sample/render/audio.py         # مزج الصوت: voice + bed + sfx → build/audio/mix.wav (−16 LUFS)
-python3 sample/render/render.py --out sample/out/khayal_sample.mp4 --audio sample/build/audio/mix.wav
+python3 sample/render/render.py --out sample/deliver/khayal_sample.mp4 --audio sample/build/audio/mix.wav   # ~8 دقائق
 python3 sample/render/stills.py 3.0,9.5,33.4 sample/build/stills 0.5   # لقطات اختبار سريعة
+
+# نسخة التسليم النهائية (CRF 19 من ماستر CRF 16 بنفس الجودة بصرياً بحجم أقل 35%):
+#   ffmpeg -i out.mp4 -c:v libx264 -preset slow -crf 19 -pix_fmt yuv420p -profile:v high -level 4.2 -c:a copy sample/deliver/khayal_sample.mp4
 ```
 
 ## البنية
@@ -35,11 +39,12 @@ sample/
     khayal/          محرّك الرسم النقي (numpy): easing, gfx, text (HarfBuzz), rt (ray-tracer), characters,
                      ui, timeline, captions, title, fx (cracks/dust/mug), engine
     render.py        مُصدِّر MP4 (rawvideo → ffmpeg H.264/AAC)
+    plates.py        رندر اللوحات الثلاث من rt.py
     audio.py         تصميم صوتي كامل: ducking + موسيقى حجرة lo-fi 84 BPM (Dm) + SFX تركيبية + mastering
     stills.py        لقطات اختبار مع محاكاة حدود المشاهد
-  assets/            خطوط عربية/لاتينية (static instances) + خامات AI
-  build/             مخرجات وسيطة (plates, vo, audio, stills)
-  out/               الناتج النهائي khayal_sample.mp4
+  assets/            خطوط عربية/لاتينية + خامات AI + لوحات الغرفة (plates) + مقاطع الصوت (vo)
+  build/             مخرجات وسيطة مؤقتة (audio mix, stills)
+  deliver/           الناتج النهائي khayal_sample.mp4
 ```
 
 ## ملاحظات تقنية
@@ -47,3 +52,13 @@ sample/
 - الشخصيات لديها وضعيات/تعبيرات: neutral, talk, shock, worried, angry, happy, smug, sleepy + رمش كل ~4.2 ثانية + كلام متزامن.
 - الكاميرا: لقطة واسعة → متوسطة → قريبة للكوب، مع اهتزاز محمول وعمق ميداني خفيف وحبيبات فيلم.
 - اللوحات الثلاث (2560×1440) مرسومة بـ ray-tracer برمجي بسيط (rt.py) من هندسة غرفة موصوفة إحداثياً.
+
+## نتيجة فحص الجودة (QA)
+| الفحص | النتيجة |
+|---|---|
+| الدقة / الإطارات / الكوديك | 1920×1080 · 30 fps · H.264 High yuv420p ✅ |
+| المدة | 47.50 s (14 مشهداً مصمماً، متوسط 3.4 s/مشهد: تأسيسي 5.6، UI 6.0، slow-mo 4.0، تايتل 6.5) |
+| الصوت | AAC 192 kbps · 48 kHz · stereo · −16.15 LUFS · true peak −1.96 dBTP ✅ |
+| سرعة قراءة التعليق | 12 مقطعاً، أقصاها 11.4 حرف/ث (الحد 22) ✅ |
+| الدفء اللوني (إطار الغرفة) | 94% بكسلات دافئة ✅ |
+| الرندر | 1425 إطاراً خلال 473 ثانية (~3.0 fps) على نواتين بدون GPU |

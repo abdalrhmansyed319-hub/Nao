@@ -31,7 +31,11 @@ CHAR_SCALE = 0.42  # sprite pixel scale (px per world unit = 360 * 0.42 = 151 px
 # ------------------------------------------------------------------ caches
 @lru_cache(maxsize=8)
 def _plate(name: str) -> Image.Image:
-    return Image.open(PLATES / f'room_{name}.png').convert('RGB')
+    for d in (PLATES, BUILD.parent / 'assets' / 'plates'):
+        f = d / f'room_{name}.png'
+        if f.exists():
+            return Image.open(f).convert('RGB')
+    raise FileNotFoundError(f'room_{name}.png not found — run sample/render/plates.py first')
 
 
 @lru_cache(maxsize=1)

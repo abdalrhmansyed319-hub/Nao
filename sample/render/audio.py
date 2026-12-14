@@ -79,7 +79,17 @@ def load_voice():
     """Place the 8 VO lines on the timeline. Returns mono voice track and speech mask."""
     voice = np.zeros(N)
     for ln in VO_LINES:
-        x, sr = sf.read(VO_DIR / f"{ln['stem']}.wav", dtype='float32')
+        wav = VO_DIR / f"{ln['stem']}.wav"
+        if not wav.exists():
+            WO = ROOT / 'assets' / 'vo'
+            wav.parent.mkdir(parents=True, exist_ok=True)
+            if (WO / f"{ln['stem']}.wav").exists():
+                sf.write(wav, sf.read(WO / f"{ln['stem']}.wav")[0], SR, subtype='PCM_16')
+            elif (WO / f"{ln['stem']}.mp3").exists():
+                import subprocess
+                FF = __import__('imageio_ffmpeg').get_ffmpeg_exe()
+                subprocess.run([FF, '-y', '-v', 'error', '-i', str(WO / f"{ln['stem']}.mp3"), '-ac', '1', '-ar', str(SR), str(wav)], check=True)
+        x, sr = sf.read(wav, dtype='float32')
         if x.ndim > 1:
             x = x.mean(axis=1)
         if sr != SR:
