@@ -77,13 +77,14 @@ jobs:
               python3 run.py probe 2>&1 | tee logs/probe.txt || true
             fi
           else
-            # push-triggered: find the newest cmd json that has not been processed yet
-            latest=$(ls -t cmd/*.json 2>/dev/null | head -1 || true)
-            echo "cmd file: $latest"
-            if [ -n "$latest" ]; then
-              python3 run.py run "$latest" 2>&1 | tee logs/run_last.txt || true
-              mkdir -p logs/cmd_done && mv "$latest" logs/cmd_done/ || true
-            fi
+            # push-triggered: process ALL queued cmd json files (in name order)
+            mkdir -p logs/cmd_done
+            for f in $(ls cmd/*.json 2>/dev/null | sort || true); do
+              echo "=== cmd file: $f"
+              python3 run.py run "$f" 2>&1 | tee -a logs/run_last.txt || true
+              mv "$f" logs/cmd_done/ || true
+              sleep 1
+            done
           fi
       - name: Commit results
         if: always()
