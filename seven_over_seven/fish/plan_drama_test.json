@@ -1,0 +1,34 @@
+[
+ {
+  "label": "d_salem_whisper",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "test_drama",
+  "model": "drama-3",
+  "text": "[whispering, worried] أين فتحي؟"
+ },
+ {
+  "label": "d_salem_calm",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "test_drama",
+  "model": "drama-3",
+  "text": "منذ سبع سنين. ولا أحدَ يعلم. ولن يعلم."
+ },
+ {
+  "label": "d_rushdi_panic",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "outdir": "test_drama",
+  "model": "drama-3",
+  "text": "[panicked, shouting] سيدي! لا أرى شيئاً! أين...؟"
+ },
+ {
+  "label": "d_fathy_warm",
+  "voice": "5ff140aca8c440679b1af7a7482e661c",
+  "language": "ar",
+  "outdir": "test_drama",
+  "model": "drama-3",
+  "text": "وجدتُ من يمسك لي الضوء."
+ }
+]
