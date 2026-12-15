@@ -235,44 +235,45 @@ def scene3(tl, dur, t):
         m_wall = sc.mat((0.58, 0.36, 0.20), spec=0.05, tex=stone, pat=1, tsc=(0.5, 0.5), bump=0.4)
         m_step = sc.mat((0.62, 0.44, 0.26), spec=0.12, tex=plaster, pat=1, tsc=(0.6, 0.6), bump=0.35)
         m_col = sc.mat((0.46, 0.28, 0.15), spec=0.06, tex=stone, pat=1, tsc=(0.6, 0.6))
-        R = 1.9; Hh = 7.5
+        R = 3.6; Hh = 7.5
         sc.cyl(0.0, 0.0, -0.2, Hh, R, R, m_wall, occ=0)
-        sc.cyl(0.0, 0.0, -0.2, Hh, 0.45, 0.45, m_col, occ=0)
+        sc.cyl(0.0, 0.0, -0.2, Hh, 0.62, 0.62, m_col, occ=0)
         sc.quad(1, -0.2, -3, 3, -3, 3, m_step); sc.quad(1, Hh - 0.2, -3, 3, -3, 3, m_step)
         # steps twisting up (boxes rotated around the column)
         n = 22
         for k in range(n):
             a = k * 0.62
-            rr = 1.15
+            rr = 1.75
             cx, cz = math.cos(a) * rr, math.sin(a) * rr
             y = 0.15 + k * 0.28
-            t_ = sc.add_tex(tex('plaster'))
-            sc.rbox((cx, y, cz), (0.52, 0.055, 0.30), 0.02, m_step, occ=0)
+            sc.rbox((cx, y, cz), (0.62, 0.055, 0.34), 0.02, m_step, occ=0)
         # slit windows on the wall (emissive vertical slabs)
         m_win = sc.mat((0, 0, 0), spec=0.0, emit=(2.4, 1.15, 0.42))
         for k in range(4):
             a = 0.8 + k * 1.5
             sc.quad(0, -R + 0.05, math.sin(a) * 0.5 - 0.25, math.sin(a) * 0.5 + 0.25, 1.2 + k * 1.3, 2.2 + k * 1.3, m_win, occ=0)
         pr = min(1.0, tl / 18.0)
-        # characters climbing: Salem ahead (higher), Rushdi behind
+        p = smooth(0, 23.0, tl)
+        # camera: in the gap between the column and the steps, to the side of the climbers, looking at them
         sa, ra = 1.0 + pr * 3.2, 0.5 + pr * 3.2
-        sx, sz = math.cos(sa) * 1.2, math.sin(sa) * 1.2
-        rx_, rz_ = math.cos(ra) * 1.2, math.sin(ra) * 1.2
-        salem = make_char(sc, 'salem', (sx, 0.32 + pr * 3.2, sz), facing=math.degrees(sa) + 50.0)
-        rushdi = make_char(sc, 'rushdi', (rx_, 0.32 + pr * 2.2, rz_), facing=math.degrees(ra) + 50.0)
+        ca = sa + 1.35
+        cam_pos = (math.cos(ca) * 2.45, 1.65 + 2.45 * p, math.sin(ca) * 2.45)
+        cam_tgt = (math.cos(sa) * 1.55, 1.05 + pr * 3.05, math.sin(sa) * 1.55)
+        # characters climbing: Salem ahead (higher), Rushdi behind — both facing the camera
+        sx, sz = math.cos(sa) * 1.70, math.sin(sa) * 1.70
+        rx_, rz_ = math.cos(ra) * 1.70, math.sin(ra) * 1.70
+        f_s = math.degrees(math.atan2(cam_pos[0] - sx, cam_pos[2] - sz))
+        f_r = math.degrees(math.atan2(cam_pos[0] - rx_, cam_pos[2] - rz_))
+        salem = make_char(sc, 'salem', (sx, 0.32 + pr * 3.2, sz), facing=f_s)
+        rushdi = make_char(sc, 'rushdi', (rx_, 0.32 + pr * 2.2, rz_), facing=f_r)
         sc.light((0.0, 4.2, 0.0), (1.0, 0.66, 0.34), 9.0, 8.0)
         sc.light((-1.2, 2.2, 0.8), (1.0, 0.55, 0.25), 3.0, 6.0)
         sc.amb = (1.0, 0.80, 0.62, 0.42)
         sc.fogcol = (0.30, 0.17, 0.09); sc.fog_near = 5; sc.fog_far = 14
         sc.bg = (0.03, 0.02, 0.01)
-        p = smooth(0, 23.0, tl)
-        # wider follow-cam: look at the climbers from the open side of the stairwell
-        ang = 2.35 + 0.15 * p
-        cam_pos = (math.cos(ang) * 1.72, 1.25 + 2.4 * p, math.sin(ang) * 1.72)
-        cam_tgt = (math.cos(sa) * 1.05, 1.30 + pr * 3.0, math.sin(sa) * 1.05)
         faces = [(salem.face_prim, salem.face_frame, salem.face('neutral')),
                  (rushdi.face_prim, rushdi.face_frame, rushdi.face('worried'))]
-        return dict(sc=sc, faces=faces, cam=(cam_pos, cam_tgt, 80.0), expo=1.28, chars=[salem, rushdi])
+        return dict(sc=sc, faces=faces, cam=(cam_pos, cam_tgt, 78.0), expo=1.30, chars=[salem, rushdi])
     else:
         # lamp room: big round lens, clockwork, night sea outside (dark curved wall + moon glow)
         sc = Scene3D(); sc.interior = True
@@ -419,11 +420,11 @@ def scene5(tl, dur, t):
     sc.bg = (0.06, 0.08, 0.10)
     # chars: Salem at the rail (right-centre, ringing), Rushdi behind him at the lens (left)
     ring = 1.0 if (262 <= t <= 278) else 0.25
-    salem = make_char(sc, 'salem', (1.05, 0.0, 2.55), facing=168.0)
+    salem = make_char(sc, 'salem', (1.05, 0.0, 2.55), facing=12.0)
     # Salem's raised right arm toward the bell: fake via a capsule + ball hand
     sc.caps((1.25, 0.95, 2.2), (1.72, 1.5 + 0.12 * math.sin(t * 6), 2.5), 0.055, sc.mat((0.32, 0.30, 0.28), spec=0.1), occ=0)
     sc.sphere((1.74, 1.52 + 0.12 * math.sin(t * 6), 2.52), 0.11, sc.mat((0.05, 0.035, 0.045), spec=0.5), occ=0)
-    rushdi = make_char(sc, 'rushdi', (-1.55, 0.0, 2.45), facing=172.0)
+    rushdi = make_char(sc, 'rushdi', (-1.55, 0.0, 2.45), facing=-6.0)
     p = smooth(0, dur, tl)
     # camera outside/above the gallery looking back at both men on the deck (rail cuts only the very bottom)
     cam_pos = (0.25 - 0.08 * p, 2.05, 8.0 - 0.5 * p)
