@@ -76,10 +76,41 @@ def cmd_audition(plan_path):
         outdir = it.get('outdir') or 'out'
         os.makedirs(outdir, exist_ok=True)
         ext = it.get('format', 'mp3')
-        fn = os.path.join(outdir, f"{label}.{ext}" if it.get('outdir') else f"{i:02d}_{label}.{ext}")
-        if os.path.exists(fn) and os.path.getsize(fn) > 2000:
-            print(f'SKIP {fn} (exists)')
-            continue
+        takes = int(it.get('takes') or 1)
+        made_any = False
+        for tk in range(takes):
+            base = f"{label}_t{tk}" if takes > 1 else label
+            fn = os.path.join(outdir, f"{base}.{ext}" if it.get('outdir') else f"{i:02d}_{base}.{ext}")
+            if os.path.exists(fn) and os.path.getsize(fn) > 2000:
+                continue
+            body = {'text': text, 'reference_id': it['voice'], 'format': ext}
+            if it.get('model'):
+                body['_model'] = it['model']
+            if it.get('speed'):
+                body['prosody'] = {'speed': float(it['speed']), 'volume': 0}
+            if it.get('language'):
+                body['language'] = it['language']
+            if it.get('temperature') is not None:
+                body['temperature'] = float(it['temperature'])
+            if it.get('top_p') is not None:
+                body['top_p'] = float(it['top_p'])
+            if it.get('repetition_penalty') is not None:
+                body['repetition_penalty'] = float(it['repetition_penalty'])
+            if it.get('seed') is not None:
+                body['seed'] = int(it['seed']) + tk
+            for attempt in range(3):
+                try:
+                    audio = req('POST', '/v1/tts', body, raw=True)
+                    open(fn, 'wb').write(audio)
+                    print(f'OK {fn} {len(audio)} bytes  voice={it["voice"]}')
+                    made_any = True
+                    break
+                except SystemExit as e:
+                    print(f'FAIL {base} attempt {attempt+1}: {e}')
+                    time.sleep(2.0)
+            time.sleep(0.25)
+        continue
+        # (legacy single-pass path below is not used anymore)
         body = {'text': text, 'reference_id': it['voice'], 'format': ext}
         if it.get('model'):
             body['_model'] = it['model']
