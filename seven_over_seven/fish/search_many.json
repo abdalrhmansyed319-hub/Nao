@@ -1,0 +1,11 @@
+[
+ {"lang": "ar", "query": "", "page_size": 60, "sort_by": "task_count"},
+ {"lang": "ar", "query": "cartoon", "page_size": 30, "sort_by": "task_count"},
+ {"lang": "ar", "query": "character", "page_size": 30, "sort_by": "task_count"},
+ {"lang": "ar", "query": "actor", "page_size": 30, "sort_by": "task_count"},
+ {"lang": "ar", "query": "old", "page_size": 30, "sort_by": "task_count"},
+ {"lang": "ar", "query": "story", "page_size": 30, "sort_by": "task_count"},
+ {"query": "عربي", "page_size": 30, "sort_by": "task_count"},
+ {"query": "عجوز", "page_size": 30, "sort_by": "task_count"},
+ {"query": "كرتون", "page_size": 30, "sort_by": "task_count"}
+]

@@ -93,6 +93,44 @@ def cmd_audition(plan_path):
     print('done')
 
 
+
+def _search_raw(lang, query, page_size=30, tag=None, sort_by='task_count'):
+    q = {'page_size': page_size, 'sort_by': sort_by}
+    if query:
+        q['title'] = query
+    if lang and lang != '-':
+        q['language'] = lang
+    if tag:
+        q['tag'] = tag
+    import urllib.parse
+    return req('GET', '/model?' + urllib.parse.urlencode(q, doseq=True))
+
+
+def cmd_search_many(path):
+    spec = json.load(open(path, encoding='utf-8'))
+    os.makedirs('logs', exist_ok=True)
+    out = []
+    for i, q in enumerate(spec):
+        try:
+            d = _search_raw(q.get('lang', '-'), q.get('query', ''), int(q.get('page_size', 30)),
+                           q.get('tag'), q.get('sort_by', 'task_count'))
+        except SystemExit as e:
+            out.append(f"## {q} -> FAIL {e}")
+            continue
+        out.append(f"## {q} -> total={d.get('total')}")
+        for it in d.get('items', []):
+            out.append(json.dumps({
+                'id': it.get('_id'), 'title': it.get('title'), 'desc': (it.get('description') or '')[:200],
+                'tags': it.get('tags'), 'langs': it.get('languages'), 'like': it.get('like_count'),
+                'use': it.get('task_count'), 'vis': it.get('visibility'),
+                'sample': it.get('sample_audio') or it.get('samples') or None,
+            }, ensure_ascii=False))
+        out.append('')
+    open('logs/search_many.txt', 'w', encoding='utf-8').write('\n'.join(out))
+    print('\n'.join(out)[:8000])
+    print('search_many written', len(out), 'lines')
+
+
 def cmd_run(path):
     """Run a command json: {"cmd":"search","lang":"ar","query":"...","page_size":30} or {"cmd":"audition","plan":"plan.json"}"""
     c = json.load(open(path, encoding='utf-8'))
@@ -102,6 +140,8 @@ def cmd_run(path):
         cmd_search(c.get('lang', '-'), c.get('query', ''), int(c.get('page_size', 30)))
     elif kind == 'audition':
         cmd_audition(c.get('plan', 'plan.json'))
+    elif kind == 'search_many':
+        cmd_search_many(c.get('spec', 'search_many.json'))
     elif kind == 'tts':
         # single tts: {"cmd":"tts","voice":"id","text":"...","label":"x","model":"s3-pro-free"}
         cmd_audition([c])
