@@ -24,3 +24,5 @@ seven_over_seven/build/
 seven_over_seven/deliver/*.mp4
 seven_over_seven/film3d/textures/_test_*.png
 seven_over_seven/film3d/textures/_dbg_*.png
+
+seven_over_seven/deliver3d/*.mp4

@@ -52,3 +52,14 @@ seven_over_seven/
   deliver/       seven_over_seven.mp4 · contact sheet · stills/
   build/         mix.wav · sfx.wav · voice.wav · master mp4 (gitignored)
 ```
+
+---
+
+## النسخة ثلاثية الأبعاد (3D + ملمس 2D مرسوم — الاستيل المعتمد)
+`deliver3d/seven_over_seven_3d.mp4` — نفس الفيلم (350 ث) لكن بمشاهد **ray-traced 3D** بدل الرسم المسطّح:
+- محرّك `film3d/tracer.py` (numba ray-tracer: كرات/بيضاويات/كبسولات/صناديق/أسطوانات + ظلال + إضاءة دافئة + ACES + bloom).
+- شخصيات **chibi ثلاثية الأبعاد** (`chars3d.py`): رأس كرة كبيرة بوجه مرسوم 2D (تعبيرات/رمش/كلام) مُسقط على الكرة، شعر/قبعة/لحية/نظارة مجسّمة، معطف بيضاوي، أذرع كبسولية وأيدٍ mittens.
+- 7 مشاهد 3D: غرفة الحارس الدائرية، الرصيف والمنارة، السلّم الحلزوني ثم غرفة المصباح (عدسة نحاسية + ترس)، الغرفة ليلاً (نافذة مستديرة + 8 ث سواد)، الضباب والعاصفة (حبل الحرس + الجرس)، الرصيف عند الفجر (7 قوارب)، الظهيرة (القارب + استمارة ٧/٧).
+- **ملمس 2D فوق الـ3D**: حبيبات ورق + خطوط حبر (outline) + vignette + bloom، وتعليق عربي (HarfBuzz) محروق.
+- الأداء: رندر 540p ثم تكبير LANCZOS + unsharp (1.27 fps على نواتين، ~2.3 ساعة للفيلم).
+- تشغيل: `cd seven_over_seven/film3d && python3 render3d.py --video ../build/seven_over_seven_3d.mp4 --audio ../build/mix.wav`
