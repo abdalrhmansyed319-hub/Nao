@@ -1,0 +1,21 @@
+[
+  {"label": "SALEM_1_maymati_old",     "voice": "eef11bdd16df427cb7d9f5b7ec38fff0", "language": "ar", "tags": "salem", "text": "[old man, calm, quiet, slow, warm] منذ سبع سنين. ولا أحدَ يعلم. ولن يعلم."},
+  {"label": "SALEM_2_oldman_warm",      "voice": "7b66d3a3680c4afd92a331631e933357", "language": "ar", "tags": "salem", "text": "[old man, calm, quiet, slow, warm] منذ سبع سنين. ولا أحدَ يعلم. ولن يعلم."},
+  {"label": "SALEM_3_wise_old",         "voice": "ac31c8a687ea42b6884916875da7ee7c", "language": "ar", "tags": "salem", "text": "[old man, calm, quiet, slow, warm] منذ سبع سنين. ولا أحدَ يعلم. ولن يعلم."},
+  {"label": "SALEM_4_hysoka_cartoon",   "voice": "496528b1a6ff4302b8468bf969316b46", "language": "ar", "tags": "salem", "text": "[old man, calm, quiet, slow, warm] منذ سبع سنين. ولا أحدَ يعلم. ولن يعلم."},
+  {"label": "SALEM_5_maymati_deep",     "voice": "890128df9bb8422d8fd497038f0a4d5e", "language": "ar", "tags": "salem", "text": "[old man, calm, quiet, slow, warm] منذ سبع سنين. ولا أحدَ يعلم. ولن يعلم."},
+  {"label": "SALEM_6_whisper_test",     "voice": "eef11bdd16df427cb7d9f5b7ec38fff0", "language": "ar", "tags": "salem", "text": "[whispering, worried, quiet] أين فتحي؟"},
+
+  {"label": "RUSHDI_1_amine",           "voice": "ca2e8fd4e045468da050957a1818c7a9", "language": "ar", "tags": "rushdi", "text": "[nervous young official, formal, tense] رشدي منصور، هيئة الموانئ. أعتذر؛ قدّمتُ الزيارة يوماً."},
+  {"label": "RUSHDI_2_omar",            "voice": "8522b905c9d047b6b7ecf5f24aa10cb8", "language": "ar", "tags": "rushdi", "text": "[nervous young official, formal, tense] رشدي منصور، هيئة الموانئ. أعتذر؛ قدّمتُ الزيارة يوماً."},
+  {"label": "RUSHDI_3_adam_young",      "voice": "97fc56d653504dbdab60624563726bab", "language": "ar", "tags": "rushdi", "text": "[nervous young official, formal, tense] رشدي منصور، هيئة الموانئ. أعتذر؛ قدّمتُ الزيارة يوماً."},
+  {"label": "RUSHDI_4_gojo_cinematic",  "voice": "4ae8035412204244b482d33a642a7c46", "language": "ar", "tags": "rushdi", "text": "[nervous young official, formal, tense] رشدي منصور، هيئة الموانئ. أعتذر؛ قدّمتُ الزيارة يوماً."},
+  {"label": "RUSHDI_5_woody_actor",     "voice": "8cbdc3866b76474186fc0d430f0ec990", "language": "ar", "tags": "rushdi", "text": "[nervous young official, formal, tense] رشدي منصور، هيئة الموانئ. أعتذر؛ قدّمتُ الزيارة يوماً."},
+  {"label": "RUSHDI_6_panic",           "voice": "ca2e8fd4e045468da050957a1818c7a9", "language": "ar", "tags": "rushdi", "text": "[panicked, shouting, scared] سيدي! لا أرى شيئاً! أين...؟"},
+
+  {"label": "FATHY_1_mawrad_50",        "voice": "e36b7ac2d5c446b9bbc018387aac7875", "language": "ar", "tags": "fathy", "text": "[huge man, very low voice, slow, calm] أنا فتحي."},
+  {"label": "FATHY_2_baritone",         "voice": "5b303dac69324529bdbaaf53ed801998", "language": "ar", "tags": "fathy", "text": "[huge man, very low voice, slow, calm] أنا فتحي."},
+  {"label": "FATHY_3_murad",            "voice": "b53cf83ff7514e23836930c806d49f57", "language": "ar", "tags": "fathy", "text": "[huge man, very low voice, slow, calm] أنا فتحي."},
+  {"label": "FATHY_4_maymati_serious",  "voice": "3191f5c7f1b4419eaaeb8218cdbb1bfe", "language": "ar", "tags": "fathy", "text": "[huge man, very low voice, slow, calm] أنا فتحي."},
+  {"label": "FATHY_5_warm_line",        "voice": "e36b7ac2d5c446b9bbc018387aac7875", "language": "ar", "tags": "fathy", "text": "[tired, warm, gentle smile] وجدتُ من يمسك لي الضوء."}
+]
