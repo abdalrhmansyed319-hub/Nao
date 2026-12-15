@@ -530,3 +530,17 @@ OK lead4/fathy_s06_02_t0.mp3 36362 bytes  voice=5ff140aca8c440679b1af7a7482e661c
 OK lead4/fathy_s06_02_t1.mp3 36362 bytes  voice=5ff140aca8c440679b1af7a7482e661c
 OK lead4/fathy_s06_02_t2.mp3 37198 bytes  voice=5ff140aca8c440679b1af7a7482e661c
 done
+cmd json: {'cmd': 'audition', 'plan': 'plan_fisher.json'}
+OK fisher/hasan_s06_01_t0.mp3 17136 bytes  voice=65ea4253f9ea46a99deccabdfd4fb677
+OK fisher/hasan_s06_01_t1.mp3 17554 bytes  voice=65ea4253f9ea46a99deccabdfd4fb677
+OK fisher/awad_s06_01_t0.mp3 14628 bytes  voice=403ed27b55df476c943d0d922fa675af
+OK fisher/awad_s06_01_t1.mp3 13792 bytes  voice=403ed27b55df476c943d0d922fa675af
+OK fisher/bakheyt_s06_01_t0.mp3 13792 bytes  voice=72592a188a1043e686d9a75ef1e4d7cb
+OK fisher/bakheyt_s06_01_t1.mp3 13792 bytes  voice=72592a188a1043e686d9a75ef1e4d7cb
+OK fisher/fisher_x1_s06_01_t0.mp3 20480 bytes  voice=65ea4253f9ea46a99deccabdfd4fb677
+OK fisher/fisher_x1_s06_01_t1.mp3 20062 bytes  voice=65ea4253f9ea46a99deccabdfd4fb677
+OK fisher/fisher_x2_s06_01_t0.mp3 17554 bytes  voice=403ed27b55df476c943d0d922fa675af
+OK fisher/fisher_x2_s06_01_t1.mp3 19226 bytes  voice=403ed27b55df476c943d0d922fa675af
+OK fisher/fisher_x3_s06_01_t0.mp3 16300 bytes  voice=72592a188a1043e686d9a75ef1e4d7cb
+OK fisher/fisher_x3_s06_01_t1.mp3 14628 bytes  voice=72592a188a1043e686d9a75ef1e4d7cb
+done
