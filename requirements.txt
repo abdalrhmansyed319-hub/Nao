@@ -1,0 +1,12 @@
+# KHAYAL sample renderer — pure-Python 2.5D pipeline (sample/render), no browser/Chromium needed.
+numpy
+scipy
+Pillow
+numba
+pyloudnorm
+soundfile
+av
+imageio-ffmpeg
+uharfbuzz
+freetype-py
+fonttools

@@ -1,0 +1,96 @@
+name: Fish Audio VO helper
+
+# Two ways to trigger:
+#  1) push a file seven_over_seven/fish/cmd/<name>.json  with {"cmd":"search","lang":"ar","query":"..."} etc.
+#  2) workflow_dispatch (needs the workflow on the default branch)
+# The workflow runs seven_over_seven/fish/run.py, writes into seven_over_seven/fish/logs and out/, and commits them back.
+
+on:
+  push:
+    paths:
+      - 'seven_over_seven/fish/cmd/**.json'
+      - 'seven_over_seven/fish/plan.json'
+  workflow_dispatch:
+    inputs:
+      cmd:
+        description: 'cmd: probe | search | audition'
+        required: true
+        default: 'probe'
+      lang:
+        description: 'language code for search (e.g. ar) or -'
+        required: false
+        default: 'ar'
+      query:
+        description: 'title query for search'
+        required: false
+        default: ''
+      page_size:
+        description: 'search page size'
+        required: false
+        default: '30'
+      plan:
+        description: 'plan json path (for audition)'
+        required: false
+        default: 'seven_over_seven/fish/plan.json'
+      model:
+        description: 'TTS model header (s3-pro-free | s3-pro | drama-3 | s2-pro)'
+        required: false
+        default: 's3-pro-free'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fish-vo
+  cancel-in-progress: false
+
+jobs:
+  fish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run Fish Audio command
+        env:
+          FISH_API_KEY: ${{ secrets.FISH_API_KEY }}
+          FISH_MODEL: ${{ inputs.model || 's3-pro-free' }}
+          CMD: ${{ inputs.cmd }}
+          LANG: ${{ inputs.lang }}
+          QUERY: ${{ inputs.query }}
+          PAGE_SIZE: ${{ inputs.page_size }}
+          PLAN: ${{ inputs.plan }}
+        run: |
+          set -e
+          cd seven_over_seven/fish
+          mkdir -p logs out
+          if [ -n "$CMD" ]; then
+            # manual dispatch path
+            if [ "$CMD" = "search" ]; then
+              python3 run.py search "$LANG" "$QUERY" "$PAGE_SIZE" 2>&1 | tee "logs/search_${LANG}.txt" || true
+            elif [ "$CMD" = "audition" ]; then
+              python3 run.py audition plan.json 2>&1 | tee logs/audition_last.txt || true
+            else
+              python3 run.py probe 2>&1 | tee logs/probe.txt || true
+            fi
+          else
+            # push-triggered: find the newest cmd json that has not been processed yet
+            latest=$(ls -t cmd/*.json 2>/dev/null | head -1 || true)
+            echo "cmd file: $latest"
+            if [ -n "$latest" ]; then
+              python3 run.py run "$latest" 2>&1 | tee logs/run_last.txt || true
+              mkdir -p logs/cmd_done && mv "$latest" logs/cmd_done/ || true
+            fi
+          fi
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "fish-vo-bot"
+          git config user.email "fish-vo-bot@users.noreply.github.com"
+          git add -A seven_over_seven/fish/out seven_over_seven/fish/logs seven_over_seven/fish/cmd || true
+          git pull --rebase || true
+          git diff --cached --quiet || git commit -m "fish-vo: results [skip ci]"
+          git push || true

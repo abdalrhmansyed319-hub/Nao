@@ -1,0 +1,131 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""fish/run.py — Fish Audio helper (runs in GitHub Actions; the dev sandbox cannot reach api.fish.audio).
+
+Commands:
+  search <lang> <query> [page_size]   -> search the public voice library, print a small table
+  audition <plan.json>                -> render audition clips into out/  (see plan format below)
+  probe                               -> print account/models info (GET /model?self=true)
+
+ENV: FISH_API_KEY (required)   FISH_MODEL (default s3-pro-free)
+Plan JSON: [{"voice": "<reference_id>", "label": "salem_A", "text": "...", "tags": "salem"}, ...]
+Optional per item: "model": "drama-3", "format": "mp3", "speed": 1.0, "tags": "x" (name hint prefix)
+"""
+import json
+import os
+import sys
+import time
+import urllib.parse
+import urllib.request
+
+KEY = os.environ.get('FISH_API_KEY', '').strip()
+MODEL = os.environ.get('FISH_MODEL', 's3-pro-free')
+BASE = 'https://api.fish.audio'
+
+
+def req(method, path, body=None, raw=False, timeout=120):
+    url = BASE + path
+    data = None
+    headers = {'Authorization': 'Bearer ' + KEY}
+    if body is not None:
+        data = json.dumps(body, ensure_ascii=False).encode('utf-8')
+        headers['Content-Type'] = 'application/json'
+    if path.startswith('/v1/tts'):
+        headers['model'] = body.pop('_model', MODEL) if isinstance(body, dict) else MODEL
+    r = urllib.request.Request(url, data=data, headers=headers, method=method)
+    try:
+        with urllib.request.urlopen(r, timeout=timeout) as resp:
+            b = resp.read()
+    except urllib.error.HTTPError as e:
+        msg = e.read()[:500].decode('utf-8', 'replace')
+        raise SystemExit(f'HTTP {e.code} on {path}: {msg}')
+    if raw:
+        return b
+    return json.loads(b.decode('utf-8'))
+
+
+def cmd_probe():
+    print('model:', MODEL)
+    try:
+        d = req('GET', '/model?self=true&page_size=5')
+        print('self voices total:', d.get('total'))
+        for it in d.get('items', [])[:5]:
+            print('  -', it.get('_id'), '|', it.get('title'))
+    except SystemExit as e:
+        print('probe failed:', e)
+    print('OK')
+
+
+def cmd_search(lang, query, page_size=20):
+    q = urllib.parse.urlencode({'title': query, 'page_size': page_size, 'sort_by': 'task_count'})
+    if lang and lang != '-':
+        q += '&language=' + urllib.parse.quote(lang)
+    d = req('GET', '/model?' + q)
+    print('total', d.get('total'))
+    for it in d.get('items', []):
+        langs = ','.join(it.get('languages') or [])
+        tags = ','.join(it.get('tags') or [])
+        print(f"{it.get('_id')} | {it.get('title')} | langs={langs} | tags={tags} | like={it.get('like_count')} | use={it.get('task_count')}")
+
+
+def cmd_audition(plan_path):
+    plan = json.load(open(plan_path, encoding='utf-8'))
+    os.makedirs('out', exist_ok=True)
+    for i, it in enumerate(plan):
+        label = it['label']
+        text = it['text']
+        body = {'text': text, 'reference_id': it['voice'], 'format': it.get('format', 'mp3')}
+        if it.get('model'):
+            body['_model'] = it['model']
+        if it.get('speed'):
+            body['prosody'] = {'speed': float(it['speed']), 'volume': 0}
+        if it.get('language'):
+            body['language'] = it['language']
+        try:
+            audio = req('POST', '/v1/tts', body, raw=True)
+            ext = it.get('format', 'mp3')
+            fn = os.path.join('out', f"{i:02d}_{label}.{ext}")
+            open(fn, 'wb').write(audio)
+            print(f'OK {fn} {len(audio)} bytes  voice={it["voice"]}')
+        except SystemExit as e:
+            print(f'FAIL {label}: {e}')
+        time.sleep(0.4)
+    print('done')
+
+
+def cmd_run(path):
+    """Run a command json: {"cmd":"search","lang":"ar","query":"...","page_size":30} or {"cmd":"audition","plan":"plan.json"}"""
+    c = json.load(open(path, encoding='utf-8'))
+    print('cmd json:', c)
+    kind = c.get('cmd', 'probe')
+    if kind == 'search':
+        cmd_search(c.get('lang', '-'), c.get('query', ''), int(c.get('page_size', 30)))
+    elif kind == 'audition':
+        cmd_audition(c.get('plan', 'plan.json'))
+    elif kind == 'tts':
+        # single tts: {"cmd":"tts","voice":"id","text":"...","label":"x","model":"s3-pro-free"}
+        cmd_audition([c])
+    else:
+        cmd_probe()
+
+
+if __name__ == '__main__':
+    # key can come from env or from a file (CI secret file)
+    if not KEY:
+        for f in ('/run/secrets/FISH_API_KEY', 'fish_key.txt', '../fish_key.txt'):
+            if os.path.exists(f):
+                KEY = open(f).read().strip()
+                break
+    if not KEY:
+        raise SystemExit('FISH_API_KEY not set')
+    cmd = sys.argv[1]
+    if cmd == 'probe':
+        cmd_probe()
+    elif cmd == 'search':
+        cmd_search(sys.argv[2] if len(sys.argv) > 2 else '-', sys.argv[3] if len(sys.argv) > 3 else '', int(sys.argv[4]) if len(sys.argv) > 4 else 20)
+    elif cmd == 'audition':
+        cmd_audition(sys.argv[2])
+    elif cmd == 'run':
+        cmd_run(sys.argv[2])
+    else:
+        raise SystemExit('unknown cmd')
