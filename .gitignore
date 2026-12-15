@@ -22,3 +22,5 @@ sample/render2/
 # seven over seven: build artefacts + the big mp4 stay out of git
 seven_over_seven/build/
 seven_over_seven/deliver/*.mp4
+seven_over_seven/film3d/textures/_test_*.png
+seven_over_seven/film3d/textures/_dbg_*.png
