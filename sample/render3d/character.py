@@ -183,20 +183,27 @@ class Character3D:
                  head_tilt=(0.0, 0.0), lean=0.0):
         self.sc = sc
         self.style = style
-        knit = sc.add_tex(_tex('knit_green.png' if style == 'hero' else 'knit_orange.png', (192, 192)))
-        self.m_ink = sc.mat((0.115, 0.075, 0.10), spec=0.10)            # dark aubergine ink (limbs, outline tone)
+        knit_tex = sc.add_tex(_tex('knit_green.png' if style == 'hero' else 'knit_orange.png', (384, 384)))
+        knit_fine = sc.add_tex(_tex('knit_fine.png', (256, 256)))
+        hair_tex = sc.add_tex(_tex('hair_strand.png', (256, 256)))
+        self.m_ink = sc.mat((0.115, 0.075, 0.10), spec=0.16)            # dark aubergine ink (limbs, outline tone)
         if style == 'hero':
-            body_col = (0.30, 0.50, 0.17)
-            self.m_hair = sc.mat((0.20, 0.115, 0.07), spec=0.10)
-            self.m_collar = sc.mat((0.92, 0.60, 0.38), spec=0.05)
+            body_col = (0.32, 0.54, 0.19)
+            hair_col = (0.30, 0.170, 0.10)
+            self.m_collar = sc.mat((0.95, 0.90, 0.82), spec=0.06)        # cream shirt collar
         else:
-            body_col = (0.80, 0.40, 0.15)
-            self.m_hair = sc.mat((0.66, 0.17, 0.10), spec=0.10)
-            self.m_collar = sc.mat((0.95, 0.83, 0.70), spec=0.05)
-        self.m_body = sc.mat(body_col, spec=0.03, tex=knit, pat=3, tsc=(4.2, 4.2), emit=(0.045, 0.06, 0.03))
-        self.m_head = sc.mat((1.0, 0.955, 0.905), spec=0.05, emit=(0.46, 0.41, 0.36))
-        self.m_hand = sc.mat((0.035, 0.025, 0.04), spec=0.55)
-        self.m_shoe = sc.mat((0.075, 0.05, 0.08), spec=0.2)
+            body_col = (0.82, 0.42, 0.16)
+            hair_col = (0.70, 0.19, 0.11)
+            self.m_collar = sc.mat((0.96, 0.86, 0.74), spec=0.06)
+        # hair: strand texture along the locks + bump, satin sheen (spec) + warm rim
+        self.m_hair = sc.mat(hair_col, spec=0.40, tex=hair_tex, pat=3, tsc=(1.25, 1.15), bump=0.55)
+        self.m_hair_cap = sc.mat(tuple(c * 0.86 for c in hair_col), spec=0.34)
+        # sweater: knit chevron texture + fine bump + soft sheen
+        self.m_body = sc.mat(body_col, spec=0.16, tex=knit_tex, pat=3, tsc=(4.6, 4.6), bump=0.55)
+        self.m_knit = sc.mat(body_col, spec=0.12, tex=knit_fine, pat=3, tsc=(1.9, 1.9), bump=0.85)
+        self.m_head = sc.mat((1.0, 0.96, 0.91), spec=0.12, emit=(0.50, 0.445, 0.39))
+        self.m_hand = sc.mat((0.045, 0.032, 0.05), spec=0.85)
+        self.m_shoe = sc.mat((0.085, 0.058, 0.09), spec=0.30)
         self.px, self.py, self.pz = position
         self.facing = facing  # (yaw_deg, unused) -> we store yaw
         self.yaw = facing[0]
@@ -248,9 +255,10 @@ class Character3D:
         # ---------- body (knit egg) ----------
         sc.ellip((px, body_cy, pz), (0.44, body_h / 2 + 0.06, 0.40), self.m_body, rot=rot_xyz(0, yaw, 0))
 
-        # ---------- collar ----------
+        # ---------- ribbed knit collar + cream shirt collar ----------
         col_y = py + body_bot + body_h - 0.02
-        sc.cyl(px + fx * 0.02, pz + fz * 0.02, col_y - 0.02, col_y + 0.10, 0.30, 0.24, self.m_collar)
+        sc.cyl(px + fx * 0.02, pz + fz * 0.02, col_y - 0.06, col_y + 0.075, 0.315, 0.245, self.m_knit)
+        sc.cyl(px + fx * 0.02, pz + fz * 0.02, col_y + 0.06, col_y + 0.115, 0.235, 0.215, self.m_collar)
 
         # ---------- arms ----------
         sh_y = py + body_bot + body_h * 0.80
@@ -269,9 +277,30 @@ class Character3D:
         for side, hand in ((-1, hl), (1, hr)):
             sh = (px + rx_ * side * sx, sh_y, pz + rz_ * side * sx)
             elbow = ((sh[0] + hand[0]) / 2 - rx_ * side * 0.08, (sh[1] + hand[1]) / 2 + 0.02, (sh[2] + hand[2]) / 2 - rz_ * side * 0.08)
-            sc.caps(sh, elbow, 0.052, self.m_ink)
-            sc.caps(elbow, hand, 0.052, self.m_ink)
-            sc.sphere(hand, 0.140, self.m_hand, occ=0)
+            sc.caps(sh, elbow, 0.060, self.m_ink)
+            sc.caps(elbow, hand, 0.056, self.m_ink)
+            # sleeve cuff near the wrist
+            cxu = hand[0] * 0.78 + elbow[0] * 0.22 - sh[0] * 0.0
+            cyu = hand[1] * 0.78 + elbow[1] * 0.22
+            czu = hand[2] * 0.78 + elbow[2] * 0.22
+            sc.sphere((cxu, cyu, czu), 0.072, self.m_knit, occ=0)
+            # mitten hand: squashed ellipsoid oriented along the forearm + thumb bump
+            fdx = hand[0] - elbow[0]; fdy = hand[1] - elbow[1]; fdz = hand[2] - elbow[2]
+            fl = math.sqrt(fdx * fdx + fdy * fdy + fdz * fdz) + 1e-9
+            fdx /= fl; fdy /= fl; fdz /= fl
+            # build a rotation whose local Z is the forearm direction
+            if abs(fdy) < 0.95:
+                ux_ = -fdz; uy_ = 0.0; uz_ = fdx
+            else:
+                ux_ = 1.0; uy_ = 0.0; uz_ = 0.0
+            ul = math.sqrt(ux_ * ux_ + uy_ * uy_ + uz_ * uz_) + 1e-9
+            ux_ /= ul; uy_ /= ul; uz_ /= ul
+            vx_ = fdy * uz_ - fdz * uy_; vy_ = fdz * ux_ - fdx * uz_; vz_ = fdx * uy_ - fdy * ux_
+            hr = (ux_, vx_, fdx, uy_, vy_, fdy, uz_, vz_, fdz)
+            hc_ = (hand[0] + fdx * 0.02, hand[1] + fdy * 0.02, hand[2] + fdz * 0.02)
+            sc.ellip(hc_, (0.125, 0.105, 0.155), self.m_hand, rot=hr, occ=0)
+            th = (hc_[0] + vx_ * 0.085 * side, hc_[1] + vy_ * 0.085 * side, hc_[2] + vz_ * 0.085 * side)
+            sc.ellip(th, (0.060, 0.050, 0.085), self.m_hand, rot=hr, occ=0)
 
         # ---------- head ----------
         hx = px + fx * 0.10 + rx_ * 0.0
@@ -313,13 +342,6 @@ class Character3D:
 
         rng = np.random.default_rng(3 if self.style == 'hero' else 5)
 
-        # 1) sculpted hair: oblate mass sitting on the top of the head (leaves the face clear in front)
-        hc_local = hw_dir((0.0, 0.20, -0.10))
-        cc = (hx + hc_local[0] * R, hy + hc_local[1] * R, hz + hc_local[2] * R)
-        sc.ellip(cc, (R * 1.03, R * 0.84, R * 0.985), self.m_hair, rot=head_rot, occ=0)
-        # 2) back shell: covers the whole back hemisphere of the head (hair flows down to the neck)
-        hc2 = hw_dir((0.0, 0.00, -0.30))
-        sc.ellip((hx + hc2[0] * R, hy + hc2[1] * R, hz + hc2[2] * R), (R * 0.965, R * 0.995, R * 0.92), self.m_hair, rot=head_rot, occ=0)
         def hvec(a, e):
             return hl(a, e, 1.0)
 
@@ -330,48 +352,82 @@ class Character3D:
             L = math.sqrt(u[0] * u[0] + u[1] * u[1] + u[2] * u[2]) + 1e-9
             return (u[0] / L, u[1] / L, u[2] / L)
 
-        # 3) front fringe: chunky tufts lying on the forehead, sweeping to the character's left (az +)
-        n_f = 8
-        for i in range(n_f):
-            a0 = math.radians(-66 + i * (116.0 / (n_f - 1)))
-            e0 = math.radians(46)
-            a1 = a0 + math.radians(15 + 7 * (i % 2))
-            e1 = math.radians(27 + 5 * ((i * 3) % 4))
-            pb = hw_pt(a0, e0, 1.0)
-            pm = hw_pt((a0 + a1) / 2 + 0.03, (e0 + e1) / 2 + 0.05, 1.05)
-            pt_ = hw_pt(a1, e1, 1.03)
-            sc.caps(pb, pm, R * 0.095, self.m_hair, occ=0)
-            sc.caps(pm, pt_, R * 0.050, self.m_hair, occ=0)
+        def lock(a0, e0, a1, e1, r0, r1, r2, rr_out=1.0, mid_out=1.06):
+            """A tapered hair lock lying on the scalp from (a0,e0) to (a1,e1): 2 capsules (fat root -> point tip)."""
+            pb = hw_pt(a0, e0, rr_out)
+            pm = hw_pt((a0 + a1) / 2, (e0 + e1) / 2, mid_out)
+            pt_ = hw_pt(a1, e1, rr_out + 0.015)
+            sc.caps(pb, pm, R * r0, self.m_hair, occ=0)
+            sc.caps(pm, pt_, R * r1, self.m_hair, occ=0)
+            # pointed tip
+            d = norm(addv(hw_pt(a1, e1, 1.0), pm, -1.0))
+            tip = (pt_[0] + d[0] * R * r2 * 2.2, pt_[1] + d[1] * R * r2 * 2.2, pt_[2] + d[2] * R * r2 * 2.2)
+            sc.caps(pt_, tip, R * r2, self.m_hair, occ=0)
 
-        # 3b) side locks framing the face (hang down past the temples)
+        # 1) skull cap: oblate mass over the top + back (hair volume; face stays clear)
+        hc_local = hw_dir((0.0, 0.22, -0.10))
+        cc = (hx + hc_local[0] * R, hy + hc_local[1] * R, hz + hc_local[2] * R)
+        sc.ellip(cc, (R * 1.015, R * 0.82, R * 0.975), self.m_hair_cap, rot=head_rot, occ=0)
+        # 2) back shell down to the nape
+        hc2 = hw_dir((0.0, -0.02, -0.34))
+        sc.ellip((hx + hc2[0] * R, hy + hc2[1] * R, hz + hc2[2] * R), (R * 0.935, R * 0.98, R * 0.90), self.m_hair_cap, rot=head_rot, occ=0)
+
+        # 3) fringe: slim pointed locks rooted just above the brows, sweeping to the left
+        fringe = [  # (a0_deg, e0_deg, da_deg, e1_deg, r0)
+            (-72, 40, 10, 22, 0.058), (-58, 43, 12, 25, 0.064), (-44, 45, 13, 27, 0.068),
+            (-30, 46, 14, 28, 0.070), (-16, 47, 14, 28, 0.072), (-2, 47, 15, 29, 0.072),
+            (12, 47, 15, 29, 0.072), (26, 46, 14, 28, 0.070), (40, 45, 13, 27, 0.068),
+            (54, 43, 12, 25, 0.064), (68, 40, 10, 22, 0.058),
+        ]
+        for (a0d, e0d, dad, e1d, r0) in fringe:
+            lock(math.radians(a0d), math.radians(e0d), math.radians(a0d + dad), math.radians(e1d),
+                 r0, r0 * 0.80, r0 * 0.42, rr_out=0.98, mid_out=1.055)
+
+        # 3b) short sideburn locks in front of the ears
         for side in (-1, 1):
-            a = math.radians(side * 66)
-            pb = hw_pt(a, math.radians(44), 0.98)
-            pm = hw_pt(a, math.radians(28), 1.02)
-            pt_ = hw_pt(a + side * 0.04, math.radians(12), 1.0)
-            sc.caps(pb, pm, R * 0.10, self.m_hair, occ=0)
-            sc.caps(pm, pt_, R * 0.052, self.m_hair, occ=0)
+            lock(math.radians(side * 76), math.radians(36), math.radians(side * 82), math.radians(6),
+                 0.062, 0.050, 0.026, rr_out=0.985, mid_out=1.03)
 
-        # 4) crown spikes: chunky tapered tufts sticking up and slightly out (two-capsule taper)
-        #    (az_deg, el_deg, length, lean_out, base_r)
-        spikes = [(0.30, 54, 0.50, 0.55, 0.130), (-0.48, 58, 0.48, -0.50, 0.125),
-                  (0.95, 48, 0.44, 0.45, 0.115), (-1.05, 46, 0.42, -0.42, 0.115),
-                  (1.55, 42, 0.38, 0.32, 0.105), (-1.65, 40, 0.36, -0.32, 0.105),
-                  (0.08, 72, 0.44, 0.28, 0.120), (-0.72, 74, 0.42, -0.28, 0.115),
-                  (0.85, 66, 0.38, 0.26, 0.105), (-1.32, 60, 0.36, -0.24, 0.10),
-                  (2.20, 36, 0.30, 0.15, 0.092), (-2.30, 36, 0.32, -0.15, 0.092)]
+        # 3c) crown chunks: chunky tufts covering the whole dome (gives a clumped, sculpted silhouette)
+        crown_locks = [(0, 84, 0, 60, 0.095), (0, 84, 60, 64, 0.090), (0, 84, -60, 64, 0.090),
+                       (0, 84, 120, 66, 0.090), (0, 84, -120, 66, 0.090), (0, 82, 180, 62, 0.092),
+                       (0, 70, 30, 48, 0.092), (0, 70, -30, 48, 0.092), (0, 70, 90, 50, 0.088),
+                       (0, 70, -90, 50, 0.088), (0, 70, 150, 52, 0.088), (0, 70, -150, 52, 0.088),
+                       (0, 58, 15, 34, 0.084), (0, 58, -15, 34, 0.084), (0, 58, 105, 38, 0.080),
+                       (0, 58, -105, 38, 0.080), (0, 58, 165, 40, 0.082), (0, 58, -165, 40, 0.082)]
+        for (a0d, e0d, a1d, e1d, r0) in crown_locks:
+            lock(math.radians(a0d), math.radians(e0d), math.radians(a1d), math.radians(e1d),
+                 r0, r0 * 0.90, r0 * 0.55, rr_out=0.86, mid_out=1.055)
+
+        # 3d) back hair strands (visible from behind): rows flowing from crown down to the nape
+        back_rows = [(160, 44, 158, 2, 0.080), (180, 42, 180, -6, 0.084), (200, 44, 202, 0, 0.080),
+                     (142, 38, 146, 10, 0.072), (218, 38, 214, 10, 0.072),
+                     (170, 30, 170, -20, 0.074), (190, 30, 190, -20, 0.074)]
+        for (a0d, e0d, a1d, e1d, r0) in back_rows:
+            lock(math.radians(a0d), math.radians(e0d), math.radians(a1d), math.radians(e1d),
+                 r0, r0 * 0.78, r0 * 0.40, rr_out=0.975, mid_out=1.03)
+
+        # 4) crown spikes: chunky tapered tufts sticking up and outward
+        spikes = [(0.30, 58, 0.50, 0.55, 0.118), (-0.48, 62, 0.48, -0.50, 0.114),
+                  (0.95, 52, 0.44, 0.45, 0.106), (-1.05, 50, 0.42, -0.42, 0.104),
+                  (1.52, 46, 0.38, 0.32, 0.096), (-1.62, 44, 0.36, -0.32, 0.094),
+                  (0.08, 76, 0.44, 0.28, 0.110), (-0.72, 78, 0.42, -0.28, 0.106),
+                  (0.85, 70, 0.38, 0.26, 0.098), (-1.32, 64, 0.36, -0.24, 0.092),
+                  (2.20, 40, 0.30, 0.15, 0.084), (-2.30, 40, 0.32, -0.15, 0.084)]
         for (ad, ed, L, lean, br) in spikes:
             a = math.radians(ad); e = math.radians(ed)
             rad = norm(hvec(a, e))
             upv = norm(addv(hvec(a, e + 0.12), rad, -1.0))
             tanv = norm(addv(hvec(a + 0.12, e), rad, -math.cos(0.12)))
             d = norm(addv(addv(upv, rad, 1.0), tanv, lean))
-            pb = hw_pt(a, e, 0.88)
+            pb = hw_pt(a, e, 0.86)
             dirw = hw_dir(d)
-            pm = (pb[0] + dirw[0] * R * L * 0.5, pb[1] + dirw[1] * R * L * 0.5, pb[2] + dirw[2] * R * L * 0.5)
-            pt_ = (pb[0] + dirw[0] * R * L, pb[1] + dirw[1] * R * L, pb[2] + dirw[2] * R * L)
+            pm = (pb[0] + dirw[0] * R * L * 0.48, pb[1] + dirw[1] * R * L * 0.48, pb[2] + dirw[2] * R * L * 0.48)
+            pt_ = (pb[0] + dirw[0] * R * L * 0.82, pb[1] + dirw[1] * R * L * 0.82, pb[2] + dirw[2] * R * L * 0.82)
+            tip = (pb[0] + dirw[0] * R * L, pb[1] + dirw[1] * R * L, pb[2] + dirw[2] * R * L)
             sc.caps(pb, pm, R * br, self.m_hair, occ=0)
-            sc.caps(pm, pt_, R * br * 0.45, self.m_hair, occ=0)
+            sc.caps(pm, pt_, R * br * 0.62, self.m_hair, occ=0)
+            sc.caps(pt_, tip, R * br * 0.26, self.m_hair, occ=0)
 
         # 4) neck + white shirt collar points
         sc.caps((hx - fx * 0.02, col_y - 0.04, hz - fz * 0.02), (hx, hy - R * 0.86, hz), 0.105, self.m_ink, occ=0)

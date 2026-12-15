@@ -116,6 +116,9 @@ class Scene3D:
         self.mtex = []
         self.mtpat = []
         self.mtsc = []
+        self.mbump = []
+        self.pbound = []
+        self.pbc = []
         self.lpos = []
         self.lcol = []
         self.lint = []
@@ -166,13 +169,14 @@ class Scene3D:
         return vx, fc
 
     # ---------- materials ----------
-    def mat(self, col, spec=0.03, emit=(0.0, 0.0, 0.0), tex=-1, pat=0, tsc=(1.0, 1.0)):
+    def mat(self, col, spec=0.03, emit=(0.0, 0.0, 0.0), tex=-1, pat=0, tsc=(1.0, 1.0), bump=0.0):
         self.mcol.append(tuple(col))
         self.mspec.append(float(spec))
         self.memit.append(tuple(emit))
         self.mtex.append(int(tex))
         self.mtpat.append(int(pat))
         self.mtsc.append(tuple(tsc))
+        self.mbump.append(float(bump))
         return len(self.mcol) - 1
 
     def add_tex(self, arr):
@@ -183,6 +187,7 @@ class Scene3D:
     def sphere(self, c, r, mat, occ=1):
         self.pt.append(SPHERE); self.pc.append(tuple(c)); self.pd.append((0, 0, 0))
         self.pr.append((r, 0, 0, 0)); self.prot.append((1, 0, 0, 0, 1, 0, 0, 0, 1)); self.pmat.append(mat); self.pocc.append(occ)
+        self.pbound.append(r); self.pbc.append(tuple(c))
         self._push_mesh(_meshes()[0], mat, c, scale=(r, r, r))
         return len(self.pt) - 1
 
@@ -190,6 +195,7 @@ class Scene3D:
         self.pt.append(ELLIP); self.pc.append(tuple(c)); self.pd.append(tuple(radii))
         self.pr.append((0, 0, 0, 0)); self.prot.append(tuple(rot) if rot is not None else (1, 0, 0, 0, 1, 0, 0, 0, 1))
         self.pmat.append(mat); self.pocc.append(occ)
+        self.pbound.append(max(radii)); self.pbc.append(tuple(c))
         self._push_mesh(_meshes()[0], mat, c, scale=radii, rot=rot)
         return len(self.pt) - 1
 
@@ -197,6 +203,7 @@ class Scene3D:
         self.pt.append(CAPS); self.pc.append(tuple(a)); self.pd.append(tuple(b))
         self.pr.append((r, 0, 0, 0)); self.prot.append((1, 0, 0, 0, 1, 0, 0, 0, 1)); self.pmat.append(mat); self.pocc.append(occ)
         Lhalf = 0.5 * float(np.linalg.norm(np.asarray(b, np.float64) - np.asarray(a, np.float64)))
+        self.pbound.append(Lhalf + r); self.pbc.append(tuple((0.5 * (a[k] + b[k]) for k in range(3))))
         self._push_mesh(_meshes()[3], mat, None, scale=(r, Lhalf + r, r), axis_pair=(a, b))
         return len(self.pt) - 1
 
@@ -204,6 +211,7 @@ class Scene3D:
         self.pt.append(RBOX); self.pc.append(tuple(c)); self.pd.append(tuple(half))
         self.pr.append((r, 0, 0, 0)); self.prot.append((1, 0, 0, 0, 1, 0, 0, 0, 1)); self.pmat.append(mat); self.pocc.append(occ)
         hx, hy, hz = half[0] + r * 0.6, half[1] + r * 0.6, half[2] + r * 0.6
+        self.pbound.append(math.sqrt(hx * hx + hy * hy + hz * hz) + r); self.pbc.append(tuple(c))
         self._push_mesh(_meshes()[1], mat, c, scale=(hx, hy, hz))
         return len(self.pt) - 1
 
@@ -211,12 +219,15 @@ class Scene3D:
         """Analytic axis-aligned box (cheap; for books, planks, frames)."""
         self.pt.append(BOX); self.pc.append(tuple(c)); self.pd.append(tuple(half))
         self.pr.append((0, 0, 0, 0)); self.prot.append((1, 0, 0, 0, 1, 0, 0, 0, 1)); self.pmat.append(mat); self.pocc.append(occ)
+        self.pbound.append(math.sqrt(half[0] ** 2 + half[1] ** 2 + half[2] ** 2)); self.pbc.append(tuple(c))
         self._push_mesh(_meshes()[1], mat, c, scale=half)
         return len(self.pt) - 1
 
     def cyl(self, cx, cz, y0, y1, r0, r1, mat, occ=1):
         self.pt.append(CYL); self.pc.append((cx, y0, cz)); self.pd.append((r0, y1, r1))
         self.pr.append((r0, 0, 0, 0)); self.prot.append((1, 0, 0, 0, 1, 0, 0, 0, 1)); self.pmat.append(mat); self.pocc.append(occ)
+        rr_ = max(r0, r1); hy_ = 0.5 * (y1 - y0)
+        self.pbound.append(math.sqrt(rr_ * rr_ + hy_ * hy_)); self.pbc.append((cx, 0.5 * (y0 + y1), cz))
         self._push_mesh(_meshes()[2], mat, (cx, 0.5 * (y0 + y1), cz), scale=(r1, 0.5 * (y1 - y0), r1))
         return len(self.pt) - 1
 
@@ -230,6 +241,7 @@ class Scene3D:
             c = ((a0 + a1) / 2, coord, (b0 + b1) / 2); h = ((a1 - a0) / 2, 0.001, (b1 - b0) / 2)
         else:
             c = ((a0 + a1) / 2, (b0 + b1) / 2, coord); h = ((a1 - a0) / 2, (b1 - b0) / 2, 0.001)
+        self.pbound.append(math.sqrt(h[0] ** 2 + h[1] ** 2 + h[2] ** 2)); self.pbc.append(tuple(c))
         self._push_mesh(_meshes()[1], mat, c, scale=h)
         return len(self.pt) - 1
 
@@ -259,6 +271,8 @@ class Scene3D:
             mcol=np.array(self.mcol, np.float64).reshape(-1, 3), mspec=np.array(self.mspec, np.float64),
             memit=np.array(self.memit, np.float64).reshape(-1, 3), mtex=np.array(self.mtex, np.int32),
             mtpat=np.array(self.mtpat, np.int32), mtsc=np.array(self.mtsc, np.float64).reshape(-1, 2),
+            mbump=np.array(self.mbump, np.float64),
+            pbound=np.array(self.pbound, np.float64), pbc=np.array(self.pbc, np.float64).reshape(-1, 3),
             lpos=lpos, lcol=lcol, lint=lint, lrng=lrng, nlights=len(self.lpos),
             amb=np.array(self.amb, np.float64), fogcol=np.array(self.fogcol, np.float64),
             fog_near=self.fog_near, fog_far=self.fog_far, bg=np.array(self.bg, np.float64),
@@ -596,11 +610,18 @@ def _box_hit(ox, oy, oz, dx, dy, dz, x0, x1, y0, y1, z0, z1):
 
 
 @njit(inline='always', fastmath=True)
-def _trace(ox, oy, oz, dx, dy, dz, pt, pc, pd, pr, prot, tmax):
+def _trace(ox, oy, oz, dx, dy, dz, pt, pc, pd, pr, prot, pbound, pbc, tmax):
     best = tmax; bi = -1
     bnx = 0.0; bny = 0.0; bnz = 0.0
     n = pt.shape[0]
     for i in range(n):
+        # bounding-sphere reject
+        br = pbound[i]
+        lx = pbc[i, 0] - ox; ly = pbc[i, 1] - oy; lz = pbc[i, 2] - oz
+        bq = lx * dx + ly * dy + lz * dz
+        cq = lx * lx + ly * ly + lz * lz - br * br
+        if cq > 0.0 and (bq < 0.0 or bq * bq < cq):
+            continue
         t, nx, ny, nz = _prim_hit(i, pt, pc, pd, pr, prot, ox, oy, oz, dx, dy, dz, best)
         if t > 0.0 and t < best:
             best = t; bi = i; bnx = nx; bny = ny; bnz = nz
@@ -637,7 +658,7 @@ def _occluded(ox, oy, oz, dx, dy, dz, maxd, pt, pc, pd, pr, prot, occ_idx, nocc)
     return False
 
 
-@njit(inline='always', fastmath=True)
+@njit(fastmath=True, cache=True)
 def _samp_tex(T, TWN, THN, tid, u, v):
     w = TWN[tid]; h = THN[tid]
     fu = u * w - 0.5
@@ -662,10 +683,131 @@ def _hash1(x):
     return s - math.floor(s)
 
 
+
+
+
+
+@njit(fastmath=True, cache=True)
+def _tex_l(T, TWN, THN, tid, u, v):
+    w = TWN[tid]; h = THN[tid]
+    x = int(u * w) % w
+    if x < 0: x += w
+    y = int(v * h) % h
+    if y < 0: y += h
+    return 0.35 * T[tid, y, x, 0] + 0.45 * T[tid, y, x, 1] + 0.20 * T[tid, y, x, 2]
+
+@njit(fastmath=True)
+def _shade(hx, hy, hz, px, py, nx, ny, nz, dx, dy, dz, t, tu, tv, alb_r, alb_g, alb_b, mid, spec, bump, tid, tsc_u, tsc_v,
+           face_a, er, eg, eb, T, TWN, THN,
+           lpos, lcol, lint, lrng, nlights,
+           amb_r, amb_g, amb_b, amb_i, fog_r, fog_g, fog_b, fog_near, fog_far, expo,
+           pt, pc, pd, pr, prot, occ_idx, nocc):
+    # ---------- bump mapping (perturb the shading normal from the texture gradient) ----------
+    nbx = nx; nby = ny; nbz = nz
+    if bump > 0.0 and tid >= 0:
+        tux = ny * 0.37 - nz * 0.91; tuy = nz * 0.31 - nx * 0.37; tuz = nx * 0.91 - ny * 0.31
+        tl = math.sqrt(tux * tux + tuy * tuy + tuz * tuz) + 1e-9
+        tux /= tl; tuy /= tl; tuz /= tl
+        tvx = ny * tuz - nz * tuy; tvy = nz * tux - nx * tuz; tvz = nx * tuy - ny * tux
+        du = 0.010 / (tsc_u + 1e-6); dv = 0.010 / (tsc_v + 1e-6)
+        lu0 = _tex_l(T, TWN, THN, tid, tu, tv)
+        q1 = _tex_l(T, TWN, THN, tid, tu + du, tv)
+        q2 = _tex_l(T, TWN, THN, tid, tu, tv + dv)
+        gu = (q1 - lu0) * bump
+        gv = (q2 - lu0) * bump
+        nbx = nx - gu * tux - gv * tvx
+        nby = ny - gu * tuy - gv * tvy
+        nbz = nz - gu * tuz - gv * tvz
+        bl = math.sqrt(nbx * nbx + nby * nby + nbz * nbz) + 1e-9
+        nbx /= bl; nby /= bl; nbz /= bl
+
+    # ---------- shading ----------
+    hemi = 0.55 + 0.45 * ((nby + 1.0) * 0.5)
+    cr = alb_r * amb_r * amb_i * hemi
+    cg = alb_g * amb_g * amb_i * hemi
+    cb = alb_b * amb_b * amb_i * hemi
+    vx = -dx; vy = -dy; vz = -dz
+    ndv = nbx * vx + nby * vy + nbz * vz
+    if ndv < 0.0:
+        ndv = 0.0
+    fres = (1.0 - ndv) ** 3
+    for li in range(nlights):
+        lx_ = lpos[li, 0] - hx; ly_ = lpos[li, 1] - hy; lz_ = lpos[li, 2] - hz
+        d2 = lx_ * lx_ + ly_ * ly_ + lz_ * lz_
+        dist = math.sqrt(d2)
+        if dist > lrng[li] * 1.6 or dist < 1e-4:
+            continue
+        inv = 1.0 / dist
+        lx_ *= inv; ly_ *= inv; lz_ *= inv
+        ndl = nbx * lx_ + nby * ly_ + nbz * lz_
+        wrap = (ndl + 0.42) / 1.42
+        if wrap <= 0.0:
+            continue
+        if wrap > 1.0: wrap = 1.0
+        wrap = wrap ** 1.25
+        jx = (_hash1(hx * 91.7 + hy * 13.3 + px * 0.171) - 0.5) * 0.045
+        jy = (_hash1(hy * 57.3 + hz * 17.1 + py * 0.173) - 0.5) * 0.045
+        jz = (_hash1(hz * 73.9 + hx * 11.7 + px * 0.179) - 0.5) * 0.045
+        sx2 = lx_ + jx; sy2 = ly_ + jy; sz2 = lz_ + jz
+        sn = math.sqrt(sx2 * sx2 + sy2 * sy2 + sz2 * sz2)
+        sx2 /= sn; sy2 /= sn; sz2 /= sn
+        if li < 3 and _occluded(hx + nx * 0.004, hy + ny * 0.004, hz + nz * 0.004, sx2, sy2, sz2, dist - 0.02, pt, pc, pd, pr, prot, occ_idx, nocc):
+            vis = 0.0
+        else:
+            vis = 1.0
+        xr = dist / lrng[li]
+        win = 1.0 - xr * xr
+        if win <= 0.0:
+            continue
+        win = win * win
+        att = lint[li] * win / (1.0 + 0.35 * d2)
+        lw = att * wrap * (0.16 + 0.84 * vis)
+        cr += alb_r * lcol[li, 0] * lw
+        cg += alb_g * lcol[li, 1] * lw
+        cb += alb_b * lcol[li, 2] * lw
+        graze = 0.5 + 0.5 * ndl
+        rw = att * fres * graze * (0.30 + 0.70 * vis) * 0.30
+        cr += (alb_r * 0.72 + 0.28) * lcol[li, 0] * rw
+        cg += (alb_g * 0.72 + 0.28) * lcol[li, 1] * rw
+        cb += (alb_b * 0.72 + 0.28) * lcol[li, 2] * rw
+        if spec > 0.0 and vis > 0.5:
+            hx2 = lx_ + vx; hy2 = ly_ + vy; hz2 = lz_ + vz
+            hn = math.sqrt(hx2 * hx2 + hy2 * hy2 + hz2 * hz2)
+            if hn > 1e-6:
+                ndh = (nbx * hx2 + nby * hy2 + nbz * hz2) / hn
+                if ndh > 0.0:
+                    spw = spec * ((ndh ** 110.0) * 2.2 + (ndh ** 16.0) * 0.10) * att * (0.30 + 0.55 * fres + 0.30 * wrap)
+                    if spw > 1.1: spw = 1.1
+                    cr += lcol[li, 0] * spw
+                    cg += lcol[li, 1] * spw
+                    cb += lcol[li, 2] * spw
+    if er > 0.0 or eg > 0.0 or eb > 0.0:
+        cr += er; cg += eg; cb += eb
+    if face_a > 0.01:
+        ink_r = 0.030; ink_g = 0.019; ink_b = 0.027
+        cr = cr * (1.0 - face_a) + ink_r * face_a * 1.2
+        cg = cg * (1.0 - face_a) + ink_g * face_a * 1.2
+        cb = cb * (1.0 - face_a) + ink_b * face_a * 1.2
+    if t > fog_near:
+        fk = (t - fog_near) / (fog_far - fog_near)
+        if fk > 1.0: fk = 1.0
+        cr = cr * (1 - fk) + fog_r * fk
+        cg = cg * (1 - fk) + fog_g * fk
+        cb = cb * (1 - fk) + fog_b * fk
+    cr = max(0.0, cr * expo * 0.66); cg = max(0.0, cg * expo * 0.66); cb = max(0.0, cb * expo * 0.66)
+    cr = (cr * (2.51 * cr + 0.03)) / (cr * (2.43 * cr + 0.59) + 0.14)
+    cg = (cg * (2.51 * cg + 0.03)) / (cg * (2.43 * cg + 0.59) + 0.14)
+    cb = (cb * (2.51 * cb + 0.03)) / (cb * (2.43 * cb + 0.59) + 0.14)
+    if cr > 1.0: cr = 1.0
+    if cg > 1.0: cg = 1.0
+    if cb > 1.0: cb = 1.0
+    return cr, cg, cb
+
+
 @njit(parallel=True, fastmath=True, cache=True)
 def render_kernel(ox, oy, oz, fx, fy, fz, rx, ry, rz, ux, uy, uz, tan_half, aspect, W, H,
-                  pt, pc, pd, pr, prot, pmat, occ_idx, nocc,
-                  mcol, mspec, memit, mtex, mtpat, mtsc,
+                  pt, pc, pd, pr, prot, pmat, occ_idx, nocc, pbound, pbc,
+                  mcol, mspec, memit, mtex, mtpat, mtsc, mbump,
                   lpos, lcol, lint, lrng, nlights,
                   amb_r, amb_g, amb_b, amb_i,
                   fog_r, fog_g, fog_b, fog_near, fog_far,
@@ -683,7 +825,7 @@ def render_kernel(ox, oy, oz, fx, fy, fz, rx, ry, rz, ux, uy, uz, tan_half, aspe
             dz = fz + rz * ndc_x + uz * ndc_y
             nl = math.sqrt(dx * dx + dy * dy + dz * dz)
             dx /= nl; dy /= nl; dz /= nl
-            t, i, nx, ny, nz = _trace(ox, oy, oz, dx, dy, dz, pt, pc, pd, pr, prot, BIG)
+            t, i, nx, ny, nz = _trace(ox, oy, oz, dx, dy, dz, pt, pc, pd, pr, prot, pbound, pbc, BIG)
             if i < 0:
                 out_rgb[py, px, 0] = bg_r; out_rgb[py, px, 1] = bg_g; out_rgb[py, px, 2] = bg_b
                 out_obj[py, px] = -1; out_dep[py, px] = BIG
@@ -714,6 +856,22 @@ def render_kernel(ox, oy, oz, fx, fy, fz, rx, ry, rz, ux, uy, uz, tan_half, aspe
             elif typ == 4:
                 u = math.atan2(hx - pc[i, 0], hz - pc[i, 2]) * 0.15915494 + 0.5
                 v = hy
+            elif typ == 2:
+                # capsule: cylindrical uv around the segment axis (strands flow along the lock)
+                axx = pd[i, 0] - pc[i, 0]; axy = pd[i, 1] - pc[i, 1]; axz = pd[i, 2] - pc[i, 2]
+                axl = math.sqrt(axx * axx + axy * axy + axz * axz) + 1e-9
+                axx /= axl; axy /= axl; axz /= axl
+                rx_ = hx - pc[i, 0]; ry_ = hy - pc[i, 1]; rz_ = hz - pc[i, 2]
+                v = (rx_ * axx + ry_ * axy + rz_ * axz) / axl + 0.5
+                # perpendicular basis
+                if abs(axx) < 0.9:
+                    e1x = 0.0; e1y = -axz; e1z = axy
+                else:
+                    e1x = -axz; e1y = 0.0; e1z = axx
+                e1l = math.sqrt(e1x * e1x + e1y * e1y + e1z * e1z) + 1e-9
+                e1x /= e1l; e1y /= e1l; e1z /= e1l
+                e2x = axy * e1z - axz * e1y; e2y = axz * e1x - axx * e1z; e2z = axx * e1y - axy * e1x
+                u = math.atan2(rx_ * e2x + ry_ * e2y + rz_ * e2z, rx_ * e1x + ry_ * e1y + rz_ * e1z) * 0.15915494 + 0.5
             else:
                 # world planar by dominant normal axis
                 ax = 0 if abs(nx) >= abs(ny) and abs(nx) >= abs(nz) else (1 if abs(ny) >= abs(nz) else 2)
@@ -737,7 +895,7 @@ def render_kernel(ox, oy, oz, fx, fy, fz, rx, ry, rz, ux, uy, uz, tan_half, aspe
                 elif pat == 3:    # knit: texture lum maps to chevron brightness around base colour
                     tr, tg, tb = _samp_tex(T, TWN, THN, tid, tu, tv)
                     lum = 0.35 * tr + 0.45 * tg + 0.2 * tb
-                    f = 0.30 + 1.9 * lum
+                    f = 0.42 + 1.15 * lum
                     alb_r *= f; alb_g *= f; alb_b *= f
                 elif pat == 4:    # wood
                     tr, tg, tb = _samp_tex(T, TWN, THN, tid, tu, tv)
@@ -792,80 +950,12 @@ def render_kernel(ox, oy, oz, fx, fy, fz, rx, ry, rz, ux, uy, uz, tan_half, aspe
                         face_a = face_tex[iy, ix]
                 out_face[py, px] = face_a
 
-            # ---------- shading ----------
-            hemi = 0.55 + 0.45 * ((ny + 1.0) * 0.5)
-            cr = alb_r * amb_r * amb_i * hemi
-            cg = alb_g * amb_g * amb_i * hemi
-            cb = alb_b * amb_b * amb_i * hemi
-            spec = mspec[mid]
-            vx = -dx; vy = -dy; vz = -dz
-            for li in range(nlights):
-                lx_ = lpos[li, 0] - hx; ly_ = lpos[li, 1] - hy; lz_ = lpos[li, 2] - hz
-                d2 = lx_ * lx_ + ly_ * ly_ + lz_ * lz_
-                dist = math.sqrt(d2)
-                if dist > lrng[li] * 1.6 or dist < 1e-4:
-                    continue
-                inv = 1.0 / dist
-                lx_ *= inv; ly_ *= inv; lz_ *= inv
-                ndl = nx * lx_ + ny * ly_ + nz * lz_
-                wrap = (ndl + 0.42) / 1.42
-                if wrap <= 0.0:
-                    continue
-                if wrap > 1.0: wrap = 1.0
-                wrap = wrap ** 1.25
-                # shadow (single ray, jittered a hair for softer edges)
-                jx = (_hash1(hx * 91.7 + hy * 13.3 + px * 0.171) - 0.5) * 0.035
-                jy = (_hash1(hy * 57.3 + hz * 17.1 + py * 0.173) - 0.5) * 0.035
-                jz = (_hash1(hz * 73.9 + hx * 11.7 + px * 0.179) - 0.5) * 0.035
-                sx2 = lx_ + jx; sy2 = ly_ + jy; sz2 = lz_ + jz
-                sn = math.sqrt(sx2 * sx2 + sy2 * sy2 + sz2 * sz2)
-                sx2 /= sn; sy2 /= sn; sz2 /= sn
-                if li < 3 and _occluded(hx + nx * 0.004, hy + ny * 0.004, hz + nz * 0.004, sx2, sy2, sz2, dist - 0.02, pt, pc, pd, pr, prot, occ_idx, nocc):
-                    vis = 0.0
-                else:
-                    vis = 1.0
-                xr = dist / lrng[li]
-                win = 1.0 - xr * xr
-                if win <= 0.0:
-                    continue
-                win = win * win
-                att = lint[li] * win / (1.0 + 0.35 * d2)
-                lw = att * wrap * (0.18 + 0.82 * vis)
-                cr += alb_r * lcol[li, 0] * lw
-                cg += alb_g * lcol[li, 1] * lw
-                cb += alb_b * lcol[li, 2] * lw
-                if spec > 0.0 and vis > 0.5:
-                    hx2 = lx_ + vx; hy2 = ly_ + vy; hz2 = lz_ + vz
-                    hn = math.sqrt(hx2 * hx2 + hy2 * hy2 + hz2 * hz2)
-                    if hn > 1e-6:
-                        ndh = (nx * hx2 + ny * hy2 + nz * hz2) / hn
-                        if ndh > 0.0:
-                            spw = spec * (ndh ** 48.0) * att * 2.2
-                            cr += lcol[li, 0] * spw
-                            cg += lcol[li, 1] * spw
-                            cb += lcol[li, 2] * spw
-            # emissive
-            er = memit[mid, 0]; eg = memit[mid, 1]; eb = memit[mid, 2]
-            if er > 0.0 or eg > 0.0 or eb > 0.0:
-                cr += er; cg += eg; cb += eb
-            # face ink over shading
-            if face_a > 0.01:
-                ink_r = 0.045; ink_g = 0.028; ink_b = 0.040
-                cr = cr * (1.0 - face_a) + ink_r * face_a * 1.2
-                cg = cg * (1.0 - face_a) + ink_g * face_a * 1.2
-                cb = cb * (1.0 - face_a) + ink_b * face_a * 1.2
-            # fog
-            if t > fog_near:
-                fk = (t - fog_near) / (fog_far - fog_near)
-                if fk > 1.0: fk = 1.0
-                cr = cr * (1 - fk) + fog_r * fk
-                cg = cg * (1 - fk) + fog_g * fk
-                cb = cb * (1 - fk) + fog_b * fk
-            # exposure + soft filmic
-            cr *= expo; cg *= expo; cb *= expo
-            cr = 1.0 - math.exp(-cr) if cr > 0.0 else 0.0
-            cg = 1.0 - math.exp(-cg) if cg > 0.0 else 0.0
-            cb = 1.0 - math.exp(-cb) if cb > 0.0 else 0.0
+            cr, cg, cb = _shade(hx, hy, hz, px, py, nx, ny, nz, dx, dy, dz, t, tu, tv, alb_r, alb_g, alb_b,
+                                mid, mspec[mid], mbump[mid], tid, mtsc[mid, 0], mtsc[mid, 1],
+                                face_a, memit[mid, 0], memit[mid, 1], memit[mid, 2], T, TWN, THN,
+                                lpos, lcol, lint, lrng, nlights,
+                                amb_r, amb_g, amb_b, amb_i, fog_r, fog_g, fog_b, fog_near, fog_far, expo,
+                                pt, pc, pd, pr, prot, occ_idx, nocc)
             out_rgb[py, px, 0] = cr; out_rgb[py, px, 1] = cg; out_rgb[py, px, 2] = cb
             out_obj[py, px] = i
             out_dep[py, px] = t
@@ -958,8 +1048,10 @@ def raster_fill_kernel(pxs, pys, pzs, faces, rpx, rpy, rpz, fwd_x, fwd_y, fwd_z,
         cr0 = mcol[mi, 0] * amb_r * amb_i * 0.75 + er
         cg0 = mcol[mi, 1] * amb_g * amb_i * 0.75 + eg
         cb0 = mcol[mi, 2] * amb_b * amb_i * 0.75 + eb
-        cr0 *= expo; cg0 *= expo; cb0 *= expo
-        cr0 = 1.0 - math.exp(-cr0); cg0 = 1.0 - math.exp(-cg0); cb0 = 1.0 - math.exp(-cb0)
+        cr0 = max(0.0, cr0 * expo * 0.66); cg0 = max(0.0, cg0 * expo * 0.66); cb0 = max(0.0, cb0 * expo * 0.66)
+        cr0 = (cr0 * (2.51 * cr0 + 0.03)) / (cr0 * (2.43 * cr0 + 0.59) + 0.14)
+        cg0 = (cg0 * (2.51 * cg0 + 0.03)) / (cg0 * (2.43 * cg0 + 0.59) + 0.14)
+        cb0 = (cb0 * (2.51 * cb0 + 0.03)) / (cb0 * (2.43 * cb0 + 0.59) + 0.14)
         for py in range(miny, maxy):
             for px in range(minx, maxx):
                 fx_ = px + 0.5; fy_ = py + 0.5
@@ -1063,7 +1155,8 @@ def render(scene: Scene3D, cam_pos, cam_target, fov=38.0, W=1920, H=1080, roll=0
                   float(r[0]), float(r[1]), float(r[2]), float(u[0]), float(u[1]), float(u[2]),
                   float(tan_half), float(aspect), int(W), int(H),
                   pk['pt'], pk['pc'], pk['pd'], pk['pr'], pk['prot'], pk['pmat'], pk['occ_idx'], int(pk['nocc']),
-                  pk['mcol'], pk['mspec'], pk['memit'], pk['mtex'], pk['mtpat'], pk['mtsc'],
+                  pk['pbound'], pk['pbc'],
+                  pk['mcol'], pk['mspec'], pk['memit'], pk['mtex'], pk['mtpat'], pk['mtsc'], pk['mbump'],
                   pk['lpos'], pk['lcol'], pk['lint'], pk['lrng'], int(pk['nlights']),
                   float(pk['amb'][0]), float(pk['amb'][1]), float(pk['amb'][2]), float(pk['amb'][3]),
                   float(pk['fogcol'][0]), float(pk['fogcol'][1]), float(pk['fogcol'][2]), float(pk['fog_near']), float(pk['fog_far']),

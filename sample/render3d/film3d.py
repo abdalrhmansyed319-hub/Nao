@@ -175,6 +175,26 @@ def _vignette():
     return vignette_mask(W, H, 0.30, 2.4)
 
 
+@lru_cache(maxsize=4)
+def _bloom_kernels():
+    from PIL import ImageFilter
+    return None
+
+
+def _bloom(fr, thresh=0.80, strength=0.34):
+    """Soft highlight bloom: blur the bright pass and add it back (cheap PIL Gaussian)."""
+    lum = fr[..., 0] * 0.3 + fr[..., 1] * 0.55 + fr[..., 2] * 0.15
+    mask = np.clip((lum - thresh) / (1.0 - thresh), 0.0, 1.0) ** 1.4
+    if mask.max() <= 0.0:
+        return fr
+    bright = fr * mask[..., None]
+    small = Image.fromarray((np.clip(bright, 0, 1) * 255).astype(np.uint8)).resize((W // 4, H // 4), Image.BILINEAR)
+    from PIL import ImageFilter as _IF
+    small = small.filter(_IF.GaussianBlur(6))
+    big = np.asarray(small.resize((W, H), Image.BILINEAR), np.float32) / 255.0
+    return np.clip(fr + big * strength, 0, 1)
+
+
 @lru_cache(maxsize=8)
 def _grain_fields():
     rng = np.random.default_rng(1234)
@@ -241,6 +261,8 @@ class Film3D:
         fr = np.clip(fr, 0, 1)
         # gentle contrast curve + warm lift
         fr = np.clip((fr - 0.5) * 1.06 + 0.5 + 0.012, 0, 1)
+        # soft highlight bloom (window, bulbs, specular glints)
+        fr = _bloom(fr, thresh=0.78, strength=0.30)
         eff_crisis = max(crisis, 0.32 if is_crisis_room else 0.0)
         if eff_crisis > 0.001:
             grade_crimson(fr, eff_crisis)
