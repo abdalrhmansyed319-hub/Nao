@@ -1,0 +1,205 @@
+[
+ {
+  "label": "SALEM_1_hajji_cartoon",
+  "voice": "c27c6866fb52493ab69df3bab93e4e64",
+  "language": "ar",
+  "text": "[old man, calm, warm, slow, quiet] منذ سبع سنين. ولا أحدَ يعلم. ولن يعلم.",
+  "outdir": "out2"
+ },
+ {
+  "label": "SALEM_2_roshi",
+  "voice": "65ea4253f9ea46a99deccabdfd4fb677",
+  "language": "ar",
+  "text": "[old man, calm, warm, slow, quiet] منذ سبع سنين. ولا أحدَ يعلم. ولن يعلم.",
+  "outdir": "out2"
+ },
+ {
+  "label": "SALEM_3_uncle_grandpa",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "text": "[old man, calm, warm, slow, quiet] منذ سبع سنين. ولا أحدَ يعلم. ولن يعلم.",
+  "outdir": "out2"
+ },
+ {
+  "label": "SALEM_4_ziad_alrifai",
+  "voice": "0e3d9ffd38354316a3ac5f18647630b3",
+  "language": "ar",
+  "text": "[old man, calm, warm, slow, quiet] منذ سبع سنين. ولا أحدَ يعلم. ولن يعلم.",
+  "outdir": "out2"
+ },
+ {
+  "label": "SALEM_5_hysoka",
+  "voice": "496528b1a6ff4302b8468bf969316b46",
+  "language": "ar",
+  "text": "[old man, calm, warm, slow, quiet] منذ سبع سنين. ولا أحدَ يعلم. ولن يعلم.",
+  "outdir": "out2"
+ },
+ {
+  "label": "SALEM_6_optimus",
+  "voice": "221d9eb3c0eb407fa972de6a8fee9d36",
+  "language": "ar",
+  "text": "[old man, calm, warm, slow, quiet] منذ سبع سنين. ولا أحدَ يعلم. ولن يعلم.",
+  "outdir": "out2"
+ },
+ {
+  "label": "SALEM_7_uncle_grandpa_mid",
+  "voice": "823058a7d7bb433d90cca331fb085470",
+  "language": "ar",
+  "text": "[old man, calm, warm, slow, quiet] منذ سبع سنين. ولا أحدَ يعلم. ولن يعلم.",
+  "outdir": "out2"
+ },
+ {
+  "label": "SALEM_8_hajji_whisper",
+  "voice": "c27c6866fb52493ab69df3bab93e4e64",
+  "language": "ar",
+  "text": "[whispering, worried, quiet] أين فتحي؟",
+  "outdir": "out2"
+ },
+ {
+  "label": "SALEM_9_uncle_line2",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "text": "[old man, calm, wise, soft] غداً... قالت الرسالة: غداً.",
+  "outdir": "out2"
+ },
+ {
+  "label": "RUSHDI_1_richard_watterson",
+  "voice": "4d7b2b32fa3145a7bc7056168910370d",
+  "language": "ar",
+  "text": "[nervous young official, formal, tense] رشدي منصور، هيئة الموانئ. أعتذر؛ قدّمتُ الزيارة يوماً.",
+  "outdir": "out2"
+ },
+ {
+  "label": "RUSHDI_2_naruto",
+  "voice": "910e734791c649b2966792b704ec676f",
+  "language": "ar",
+  "text": "[nervous young official, formal, tense] رشدي منصور، هيئة الموانئ. أعتذر؛ قدّمتُ الزيارة يوماً.",
+  "outdir": "out2"
+ },
+ {
+  "label": "RUSHDI_3_cn_announcer",
+  "voice": "d24ed884f7f84c32afb4a9f86659764a",
+  "language": "ar",
+  "text": "[nervous young official, formal, tense] رشدي منصور، هيئة الموانئ. أعتذر؛ قدّمتُ الزيارة يوماً.",
+  "outdir": "out2"
+ },
+ {
+  "label": "RUSHDI_4_darwin",
+  "voice": "81dc84b98d694875a5391242f29635bf",
+  "language": "ar",
+  "text": "[nervous young official, formal, tense] رشدي منصور، هيئة الموانئ. أعتذر؛ قدّمتُ الزيارة يوماً.",
+  "outdir": "out2"
+ },
+ {
+  "label": "RUSHDI_5_kakashi_dub",
+  "voice": "5daeb29e243143dc974f4ac162a62b30",
+  "language": "ar",
+  "text": "[nervous young official, formal, tense] رشدي منصور، هيئة الموانئ. أعتذر؛ قدّمتُ الزيارة يوماً.",
+  "outdir": "out2"
+ },
+ {
+  "label": "RUSHDI_6_robin_tt",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "text": "[nervous young official, formal, tense] رشدي منصور، هيئة الموانئ. أعتذر؛ قدّمتُ الزيارة يوماً.",
+  "outdir": "out2"
+ },
+ {
+  "label": "RUSHDI_7_sonic",
+  "voice": "1a76db45eb7b426d96d574eb905006e5",
+  "language": "ar",
+  "text": "[nervous young official, formal, tense] رشدي منصور، هيئة الموانئ. أعتذر؛ قدّمتُ الزيارة يوماً.",
+  "outdir": "out2"
+ },
+ {
+  "label": "RUSHDI_8_robin_deep",
+  "voice": "b5e816f8bb7142149b5f978c18d3e03a",
+  "language": "ar",
+  "text": "[nervous young official, formal, tense] رشدي منصور، هيئة الموانئ. أعتذر؛ قدّمتُ الزيارة يوماً.",
+  "outdir": "out2"
+ },
+ {
+  "label": "RUSHDI_9_richard_panic",
+  "voice": "4d7b2b32fa3145a7bc7056168910370d",
+  "language": "ar",
+  "text": "[panicked, shouting, terrified] سيدي! لا أرى شيئاً! أين...؟",
+  "outdir": "out2"
+ },
+ {
+  "label": "FATHY_1_optimus",
+  "voice": "221d9eb3c0eb407fa972de6a8fee9d36",
+  "language": "ar",
+  "text": "[huge man, very low voice, slow, calm] أنا فتحي.",
+  "outdir": "out2"
+ },
+ {
+  "label": "FATHY_2_beerus",
+  "voice": "9309282ee23a4394a8d9ce7b61185bc0",
+  "language": "ar",
+  "text": "[huge man, very low voice, slow, calm] أنا فتحي.",
+  "outdir": "out2"
+ },
+ {
+  "label": "FATHY_3_madara",
+  "voice": "6ea1202ba1e04de08454d82c36ed8b6b",
+  "language": "ar",
+  "text": "[huge man, very low voice, slow, calm] أنا فتحي.",
+  "outdir": "out2"
+ },
+ {
+  "label": "FATHY_4_jake_deep",
+  "voice": "65f5ab2bb67148e89efd81f48b2e7f37",
+  "language": "ar",
+  "text": "[huge man, very low voice, slow, calm] أنا فتحي.",
+  "outdir": "out2"
+ },
+ {
+  "label": "FATHY_5_jake_adventure",
+  "voice": "22fee6f4448a46838c90729cca8d96a5",
+  "language": "ar",
+  "text": "[huge man, very low voice, slow, calm] أنا فتحي.",
+  "outdir": "out2"
+ },
+ {
+  "label": "FATHY_6_batman",
+  "voice": "5ff140aca8c440679b1af7a7482e661c",
+  "language": "ar",
+  "text": "[huge man, very low voice, slow, calm] أنا فتحي.",
+  "outdir": "out2"
+ },
+ {
+  "label": "FATHY_7_vegeta",
+  "voice": "796b557bb7fa496f893cd0144999e3e5",
+  "language": "ar",
+  "text": "[huge man, very low voice, slow, calm] أنا فتحي.",
+  "outdir": "out2"
+ },
+ {
+  "label": "FATHY_8_cell_spacetoon",
+  "voice": "88fae13024a64b559159f539a646163d",
+  "language": "ar",
+  "text": "[huge man, very low voice, slow, calm] أنا فتحي.",
+  "outdir": "out2"
+ },
+ {
+  "label": "FATHY_9_samer_digimon",
+  "voice": "7d97dbd924414c1fb5dafdbf37f463a8",
+  "language": "ar",
+  "text": "[huge man, very low voice, slow, calm] أنا فتحي.",
+  "outdir": "out2"
+ },
+ {
+  "label": "FATHY_10_optimus_warm",
+  "voice": "221d9eb3c0eb407fa972de6a8fee9d36",
+  "language": "ar",
+  "text": "[tired, warm, gentle smile] وجدتُ من يمسك لي الضوء.",
+  "outdir": "out2"
+ },
+ {
+  "label": "FATHY_11_madara_warm",
+  "voice": "6ea1202ba1e04de08454d82c36ed8b6b",
+  "language": "ar",
+  "text": "[tired, warm, gentle smile] وجدتُ من يمسك لي الضوء.",
+  "outdir": "out2"
+ }
+]
