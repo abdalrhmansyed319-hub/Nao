@@ -87,6 +87,15 @@ def cmd_audition(plan_path):
             body['prosody'] = {'speed': float(it['speed']), 'volume': 0}
         if it.get('language'):
             body['language'] = it['language']
+        # sampling stability (keep the same voice identity across lines)
+        if it.get('temperature') is not None:
+            body['temperature'] = float(it['temperature'])
+        if it.get('top_p') is not None:
+            body['top_p'] = float(it['top_p'])
+        if it.get('seed') is not None:
+            body['seed'] = int(it['seed'])
+        if it.get('repetition_penalty') is not None:
+            body['repetition_penalty'] = float(it['repetition_penalty'])
         ok = False
         for attempt in range(3):
             try:
