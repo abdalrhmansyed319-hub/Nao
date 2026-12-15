@@ -1,73 +1,10 @@
-cmd json: {'cmd': 'audition', 'plan': 'plan_lead2.json'}
-OK lead2/salem_s01_01.mp3 51826 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/salem_s01_02.mp3 98638 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/fathy_s02_01.mp3 16300 bytes  voice=5ff140aca8c440679b1af7a7482e661c
-OK lead2/fathy_s02_02.mp3 73978 bytes  voice=5ff140aca8c440679b1af7a7482e661c
-OK lead2/salem_s02_01.mp3 15464 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/rushdi_s02_01.mp3 75650 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
-OK lead2/salem_s02_02.mp3 43885 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/rushdi_s02_02.mp3 144195 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
-OK lead2/salem_s02_03.mp3 56424 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/rushdi_s02_03.mp3 11702 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
-OK lead2/rushdi_s02_04.mp3 19226 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
-OK lead2/salem_s02_04.mp3 19226 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/fathy_s02_03.mp3 34690 bytes  voice=5ff140aca8c440679b1af7a7482e661c
-OK lead2/rushdi_s03_01.mp3 30929 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
-OK lead2/salem_s03_01.mp3 38452 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/salem_s03_02.mp3 84427 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/rushdi_s03_02.mp3 31764 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
-OK lead2/salem_s03_03.mp3 73560 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/rushdi_s03_03.mp3 13374 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
-OK lead2/salem_s03_04.mp3 11702 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/rushdi_s03_04.mp3 17554 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
-OK lead2/salem_s03_05.mp3 30511 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/rushdi_s04_01.mp3 76486 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
-OK lead2/rushdi_s04_01b.mp3 59350 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
-OK lead2/salem_s04_01.mp3 29675 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/rushdi_s04_02.mp3 43885 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
-OK lead2/salem_s04_02.mp3 31764 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/salem_s04_03.mp3 40124 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/rushdi_s04_03.mp3 40124 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
-OK lead2/salem_s04_04.mp3 109087 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/rushdi_s04_04.mp3 28839 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
-OK lead2/salem_s04_05.mp3 83173 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/rushdi_s04_05.mp3 16300 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
-OK lead2/salem_s04_06.mp3 91951 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/salem_s05_01.mp3 48901 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/salem_s05_01b.mp3 49737 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/salem_s05_02.mp3 21315 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/rushdi_s05_01.mp3 35526 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
-OK lead2/salem_s05_03.mp3 18390 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/rushdi_s05_02.mp3 14628 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
-OK lead2/salem_s05_04.mp3 70635 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/rushdi_s05_03.mp3 116610 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
-OK lead2/salem_s05_05.mp3 78576 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/salem_s05_06.mp3 65201 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/rushdi_s05_04.mp3 17136 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
-OK lead2/salem_s05_07.mp3 49737 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/rushdi_s05_05.mp3 29675 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
-OK lead2/salem_s05_08.mp3 15464 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/rushdi_s05_06.mp3 13792 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
-OK lead2/salem_s05_09.mp3 15464 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/rushdi_s05_07.mp3 17554 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
-OK lead2/salem_s05_10.mp3 15464 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/rushdi_s05_08.mp3 40124 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
-OK lead2/salem_s05_11.mp3 73560 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/rushdi_s05_09.mp3 12538 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
-OK lead2/salem_s05_12.mp3 28003 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/salem_s05_13.mp3 18390 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/rushdi_s05_10.mp3 37616 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
-OK lead2/salem_s05_14.mp3 18390 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/salem_s05_15.mp3 53916 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/salem_s05_16.mp3 40124 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/rushdi_s05_11.mp3 17136 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
-OK lead2/salem_s05_18.mp3 23823 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/salem_s05_17.mp3 37198 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/rushdi_s05_12.mp3 45975 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
-OK lead2/salem_s06_01.mp3 25077 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/salem_s06_02.mp3 22151 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/salem_s06_03.mp3 40124 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/fathy_s06_01.mp3 15464 bytes  voice=5ff140aca8c440679b1af7a7482e661c
-OK lead2/salem_s06_07.mp3 20480 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
-OK lead2/fathy_s06_02.mp3 33854 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+cmd json: {'cmd': 'audition', 'plan': 'plan_drama_test.json'}
+FAIL d_salem_whisper attempt 1: HTTP 402 on /v1/tts: {"status":402,"message":"Insufficient API credit for this model. For text-to-speech you can generate for free right now with the model s2.1-pro-free (send the header `model: s2.1-pro-free`). To use paid models, add API credit at https://fish.audio/app/developers/billing (API credit is separate from your subscription credits). Pricing and models: https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits"}
+OK test_drama/d_salem_whisper.mp3 21315 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+FAIL d_salem_calm attempt 1: HTTP 402 on /v1/tts: {"status":402,"message":"Insufficient API credit for this model. For text-to-speech you can generate for free right now with the model s2.1-pro-free (send the header `model: s2.1-pro-free`). To use paid models, add API credit at https://fish.audio/app/developers/billing (API credit is separate from your subscription credits). Pricing and models: https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits"}
+OK test_drama/d_salem_calm.mp3 78576 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+FAIL d_rushdi_panic attempt 1: HTTP 402 on /v1/tts: {"status":402,"message":"Insufficient API credit for this model. For text-to-speech you can generate for free right now with the model s2.1-pro-free (send the header `model: s2.1-pro-free`). To use paid models, add API credit at https://fish.audio/app/developers/billing (API credit is separate from your subscription credits). Pricing and models: https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits"}
+OK test_drama/d_rushdi_panic.mp3 45975 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+FAIL d_fathy_warm attempt 1: HTTP 402 on /v1/tts: {"status":402,"message":"Insufficient API credit for this model. For text-to-speech you can generate for free right now with the model s2.1-pro-free (send the header `model: s2.1-pro-free`). To use paid models, add API credit at https://fish.audio/app/developers/billing (API credit is separate from your subscription credits). Pricing and models: https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits"}
+OK test_drama/d_fathy_warm.mp3 32600 bytes  voice=5ff140aca8c440679b1af7a7482e661c
 done
