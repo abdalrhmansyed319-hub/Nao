@@ -14,3 +14,7 @@ __pycache__/
 *.pyc
 # large rendered deliverable stays in the workspace, not in git
 sample/deliver/*.mp4
+
+# intermediates for the 3D render (regenerate with sample/render3d/film3d.py)
+sample/build3d/
+sample/render2/

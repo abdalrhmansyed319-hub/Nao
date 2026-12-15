@@ -47,6 +47,22 @@ sample/
   deliver/           الناتج النهائي khayal_sample.mp4
 ```
 
+## نسخة 3D الحقيقية (v2 — بعد ملاحظات المراجعة)
+النسخة الأولى (2.5D) رُفضت بصريًا؛ لذلك أُعيد بناء العيّنة كاملة كمشاهد **ثلاثية الأبعاد حقيقية**:
+- محرّك ray-tracing برمجي بـ numba (`sample/render3d/tracer.py`): كرات/بيضاويات/كبسولات/صناديق/أسطوانات، ظلال مُسقطة من 5 مصادر ضوء، ضباب، حبيبات فيلم، وتحديد أسود (outline) حقيقي عبر كشف الحواف.
+- غرفة 3D كاملة (`room.py`): جدران جصّية دافئة، نافذة مضيئة، ملصق كوكب، مكتب + شاشة + مصباح + صبّار + كوب أحمر + كرسي + مكتبة كتب ملوّنة + سجادة + مصباح معلّق.
+- شخصية chibi ثلاثية الأبعاد (`character.py`): رأس كرة أبيض ضخم بوجه مرسوم يُسقط على الكرة، شعر بني غامق متشعّب (خصلات + فرقة + قمم)، جسم بيضاوي بكنزة خضراء محبوكة، ذراعان حبريتان وسندان أسودان (Mitten)، 9 تعبيرات وجه.
+- 11 مشهداً: 6 مشاهد غرفة 3D بحركة كاميرا 3D حقيقية + 5 لقطات UI مسطّحة (كما في المرجع) + تايتل.
+- الملف النهائي: `sample/deliver/khayal_sample3d.mp4` — 78 MB، 1920×1080، 30 fps، 1425 إطاراً، 47.50 s، H.264 High yuv420p، AAC 192k 48 kHz stereo، −16.09 LUFS، true peak −2.05 dBTP (24.3 دقيقة رندر على نواتين، ~1.0 fps).
+- لقطات: `sample/deliver/stills3d/` وورقة لقطات `sample/deliver/khayal3d_contact_sheet.jpg`.
+
+### تشغيل نسخة 3D
+```bash
+python3 sample/render3d/film3d.py --stills 3.0,20.0,37.2 --scale 0.5 --out /tmp   # لقطات سريعة
+python3 sample/render3d/film3d.py --video sample/build3d/khayal_sample3d.mp4 --audio sample/build/audio/mix.wav
+python3 sample/render3d/qa3d.py sample/build3d/khayal_sample3d.mp4 sample/build3d   # فحص + ورقة لقطات
+```
+
 ## ملاحظات تقنية
 - لا يعتمد على Chromium/Remotion: الرسم كله بـ numpy/Pillow، وتشكيل العربية عبر **HarfBuzz** (uharfbuzz) + FreeType.
 - الشخصيات لديها وضعيات/تعبيرات: neutral, talk, shock, worried, angry, happy, smug, sleepy + رمش كل ~4.2 ثانية + كلام متزامن.
