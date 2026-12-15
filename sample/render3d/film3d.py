@@ -31,6 +31,7 @@ sys.path.insert(0, str(HERE.parent / 'render'))
 from tracer import Scene3D, render as rt_render  # noqa: E402
 from room import build_room, rot_xyz  # noqa: E402
 from character import Character3D  # noqa: E402
+import motion as MOT  # noqa: E402
 
 from khayal import captions as CAP, title as TITLE, ui as UI  # noqa: E402
 from khayal import fx as FX  # noqa: E402
@@ -131,17 +132,20 @@ def _key_lerp(keys, tl):
 
 
 def _set_char(ch, shot, t_local, dur, t_abs):
-    c = shot['char']
-    expr = c.get('expr', 'neutral')
-    blink = ((t_abs + 1.7) % 4.3) < 0.13
-    turn = _key_lerp(c.get('turn_keys', [(0.0, 0.0), (dur, 0.0)]), t_local)
-    nod = c.get('nod', 0.0) + math.sin(t_abs * 1.1) * 1.2
-    tilt = math.sin(t_abs * 0.8 + 0.5) * 2.0
-    bob = math.sin(t_abs * math.tau / 4.0) * 0.006
-    float_y = c.get('float', 0.0) * prog(t_local, 0.2, dur, 'inOut') * 0.55
-    arm = 'type' if c.get('typing', False) else 'lap'
-    return ch.build(expression=expr, mouth=0.0, blink=blink, look=c.get('look', (0.0, 0.0)), arm_pose=arm,
-                    head_turn=turn, head_nod=nod, head_tilt=(tilt, 0.0), bob=bob, float_y=float_y)
+    """Evaluate the fluid motion state for this shot/time and push it into the character."""
+    st = MOT.motion(shot['id'], t_local, dur, t_abs)
+    fp = {}
+    if 'brow_lift' in st:
+        fp['brow_lift'] = st['brow_lift']
+    if st.get('expr_squint'):
+        fp['eye_squint'] = st['expr_squint']
+    return ch.build(expression=st['expr'], mouth=0.0, blink=st['blink'], look=st['look'], arm_pose='type',
+                    head_turn=st['turn'], head_nod=st['nod'], head_tilt=(st['tilt'], 0.0),
+                    bob=0.0, float_y=st.get('float_y', 0.0),
+                    viseme=st.get('viseme', 'rest'), mouth_open=st.get('mouth_open', 0.0),
+                    expr2=st.get('expr2'), expr_w=st.get('expr_w', 0.0), face_params=fp or None,
+                    sway=st.get('sway', (0.0, 0.0)), breath=st.get('breath', 0.5), twist=st.get('twist', 0.0),
+                    typing=st.get('typing'), arms=st.get('arms'), arm_spread=min(1.0, st.get('float_y', 0.0) / 0.05) if st.get('arms') == 'float' else 0.0)
 
 
 @lru_cache(maxsize=1)

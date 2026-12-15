@@ -8,7 +8,7 @@ from functools import lru_cache
 from pathlib import Path
 
 import numpy as np
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageChops
 
 from tracer import Scene3D
 from room import rot_xyz, mat_mul
@@ -26,151 +26,238 @@ def _tex(name, size=(256, 256)):
     return np.asarray(im, dtype=np.float32) / 255.0
 
 
-@lru_cache(maxsize=128)
-def face_texture(expression='neutral', mouth=0.0, blink=False, look=(0.0, 0.0), style='hero', size=384):
-    """Ink alpha map (float32 H×W in [0,1]) for the head sphere. u: az -AZ_W..+AZ_W (left→right on texture),
-    v: el EL_TOP..EL_BOT (top→bottom)."""
+# ----------------------------------------------------------------------------------------------
+#  FACE SYSTEM v2 — continuous eyelid blink, viseme mouth shapes, rich expression params
+# ----------------------------------------------------------------------------------------------
+EXPR = {
+    'neutral': dict(brow_y=0.0, brow_tilt=0.12, brow_arch=0.55, brow_thick=1.0, brow_asym=0.0,
+                    eye_open=0.88, eye_w=1.0, eye_h=1.0, lid_tilt=0.0, happy=0.0, look_gain=1.0,
+                    mouth='line', mouth_curve=0.0, mouth_w=1.0),
+    'talk': dict(brow_y=0.10, brow_tilt=-0.08, brow_arch=0.62, brow_thick=1.0, brow_asym=0.0,
+                 eye_open=0.86, eye_w=1.0, eye_h=1.0, lid_tilt=0.0, happy=0.0, look_gain=1.0,
+                 mouth='talk', mouth_curve=0.15, mouth_w=1.0),
+    'smug': dict(brow_y=0.04, brow_tilt=-0.30, brow_arch=0.50, brow_thick=1.02, brow_asym=1.0,
+                 eye_open=0.50, eye_w=1.0, eye_h=1.0, lid_tilt=-0.10, happy=0.0, look_gain=1.0,
+                 mouth='smirk', mouth_curve=1.0, mouth_w=1.0),
+    'happy': dict(brow_y=0.14, brow_tilt=0.25, brow_arch=0.85, brow_thick=1.0, brow_asym=0.0,
+                  eye_open=1.0, eye_w=1.0, eye_h=1.0, lid_tilt=0.0, happy=1.0, look_gain=0.0,
+                  mouth='smile', mouth_curve=1.0, mouth_w=1.05),
+    'sleepy': dict(brow_y=-0.02, brow_tilt=0.16, brow_arch=0.45, brow_thick=0.95, brow_asym=0.0,
+                   eye_open=0.32, eye_w=1.0, eye_h=1.0, lid_tilt=0.0, happy=0.0, look_gain=1.0,
+                   mouth='line', mouth_curve=-0.15, mouth_w=0.9),
+    'closed': dict(brow_y=0.02, brow_tilt=0.10, brow_arch=0.55, brow_thick=0.95, brow_asym=0.0,
+                   eye_open=0.0, eye_w=1.0, eye_h=1.0, lid_tilt=0.0, happy=0.0, look_gain=0.0,
+                   mouth='line', mouth_curve=0.05, mouth_w=0.95),
+    'worried': dict(brow_y=0.08, brow_tilt=0.85, brow_arch=0.75, brow_thick=0.95, brow_asym=0.0,
+                    eye_open=0.90, eye_w=0.97, eye_h=1.02, lid_tilt=0.0, happy=0.0, look_gain=1.0,
+                    mouth='frown', mouth_curve=-1.0, mouth_w=0.95),
+    'angry': dict(brow_y=-0.06, brow_tilt=-0.85, brow_arch=0.35, brow_thick=1.15, brow_asym=0.0,
+                  eye_open=0.62, eye_w=1.0, eye_h=1.0, lid_tilt=0.18, happy=0.0, look_gain=1.0,
+                  mouth='frown', mouth_curve=-0.8, mouth_w=1.0),
+    'shock': dict(brow_y=0.22, brow_tilt=0.35, brow_arch=0.95, brow_thick=1.0, brow_asym=0.0,
+                  eye_open=1.0, eye_w=1.10, eye_h=1.12, lid_tilt=0.0, happy=0.0, look_gain=0.7,
+                  mouth='o', mouth_curve=0.0, mouth_w=0.85),
+}
+
+
+@lru_cache(maxsize=512)
+def face_texture(expression='neutral', mouth=0.0, blink=0.0, look=(0.0, 0.0), style='hero', size=384,
+                 viseme='rest', brow_lift=0.0, brow_tilt_add=0.0, eye_squint=0.0, mouth_curve=0.0, mouth_open=0.0,
+                 params=None):
+    """Ink alpha map (float32 H×W in [0,1]) for the head sphere.
+    u: az -AZ_W..+AZ_W (left→right on texture), v: el EL_TOP..EL_BOT (top→bottom).
+    blink: 0 = open, 1 = fully closed (continuous eyelid animation).
+    viseme: rest|a|e|o|u|m|f — mouth shape for lip-sync; mouth_open 0..1 adds lip separation.
+    """
     ss = 3
     S = size * ss
     img = Image.new('L', (S, S), 0)
     d = ImageDraw.Draw(img)
-    # px per radian (horizontal / vertical)
     prh = S / (2 * AZ_W)
     prv = S / (EL_TOP - EL_BOT)
     lw = max(2, int(0.060 * prh * 0.82))
+
+    ex = dict(EXPR.get(expression, EXPR['neutral']))
+    if params:
+        ex.update(dict(params))
+    blink = min(1.0, max(0.0, float(blink)))
 
     def P(az, el):
         return ((az + AZ_W) / (2 * AZ_W) * S, (EL_TOP - el) / (EL_TOP - EL_BOT) * S)
 
     def stroke(pts, width, fill=255):
-        w = max(2, int(width))
+        w = max(2, int(round(width)))
         d.line([P(a, e) for a, e in pts], fill=fill, width=w, joint='curve')
         for a, e in (pts[0], pts[-1]):
             x, y = P(a, e)
             d.ellipse([x - w / 2, y - w / 2, x + w / 2, y + w / 2], fill=fill)
 
-    def ellipse(az, el, rx, ry, fill=255):
+    def ellipse(az, el, rx, ry, fill=255, outline=None, width=0):
         x, y = P(az, el)
-        d.ellipse([x - rx * prh, y - ry * prv, x + rx * prh, y + ry * prv], fill=fill)
+        if outline is not None:
+            d.ellipse([x - rx * prh, y - ry * prv, x + rx * prh, y + ry * prv], outline=outline, width=width)
+        else:
+            d.ellipse([x - rx * prh, y - ry * prv, x + rx * prh, y + ry * prv], fill=fill)
 
-    def brow(side, tilt=0.0, lift=0.0, thick=1.0, arch=0.5):
-        ex = side * EYE_DX
+    def bez(p0, p1, p2, n=12):
+        return [((1 - t) ** 2 * p0[0] + 2 * (1 - t) * t * p1[0] + t * t * p2[0],
+                 (1 - t) ** 2 * p0[1] + 2 * (1 - t) * t * p1[1] + t * t * p2[1]) for t in np.linspace(0, 1, n)]
+
+    # ---- brows: one continuous ribbon per brow, tilt/thickness/asymmetry driven by the expression ----
+    def brow(side):
+        tilt = (ex['brow_tilt'] + brow_tilt_add) * (1.0 if side < 0 else -1.0)
+        if ex['brow_asym'] > 0 and side > 0:
+            tilt *= 0.35            # smug: one brow relaxed, the other cocked
+        lift = ex['brow_y'] + brow_lift + (0.075 * ex['brow_asym'] if side > 0 else 0.0)
         by = BROW_Y + lift
-        L = 0.27
-        outer = tilt * (1.0 if side < 0 else -1.0) * 0.135
-        p0 = (ex - L, by + outer)
-        p1 = (ex, by + arch * 0.075)
-        p2 = (ex + L, by - outer * 0.35)
-        pts = []
-        for t in np.linspace(0, 1, 9):
-            pts.append(((1 - t) ** 2 * p0[0] + 2 * (1 - t) * t * p1[0] + t * t * p2[0],
-                        (1 - t) ** 2 * p0[1] + 2 * (1 - t) * t * p1[1] + t * t * p2[1]))
-        stroke(pts, lw * 2.1 * thick)
+        L = 0.255
+        cx = side * EYE_DX
+        tilt_amt = tilt * 0.145
+        # outer end (away from nose) and inner end (near nose)
+        o = (cx + side * L, by + tilt_amt)
+        inn = (cx - side * L, by - tilt_amt * 0.55)
+        arch = ex['brow_arch'] * 0.075
+        mid = (cx, by + arch + tilt_amt * 0.15)
+        pts = bez(o, (cx + side * L * 0.45, mid[1] + arch * 0.25), mid, 8)
+        pts += bez(mid, (cx - side * L * 0.45, mid[1] + arch * 0.25), inn, 8)[1:]
+        wid = lw * 2.05 * ex['brow_thick']
+        w = max(2, int(round(wid)))
+        d.line([P(a, e) for a, e in pts], fill=255, width=w, joint='curve')
+        for a, e in (pts[0], pts[-1]):
+            x, y = P(a, e)
+            d.ellipse([x - w / 2, y - w / 2, x + w / 2, y + w / 2], fill=255)
 
-    def ring_eye(side, rx=0.165, ry=0.195, pupil=0.062, lift=0.0, dx=0.0):
-        ex = side * EYE_DX + dx
-        ey = EYE_Y + lift
-        ellipse(ex, ey, rx, ry, fill=0)
-        # ring
-        x, y = P(ex, ey)
-        d.ellipse([x - rx * prh, y - ry * prv, x + rx * prh, y + ry * prv], outline=255, width=int(max(2, lw * 1.35)))
-        # pupil + highlight
-        px_ = ex + look[0] * rx * 0.35 + 0.015
-        py_ = ey - 0.02 + look[1] * ry * 0.3
-        ellipse(px_, py_, pupil, pupil)
-        ellipse(px_ - 0.025, py_ + 0.028, pupil * 0.34, pupil * 0.34, fill=0)
+    # ---- eyes: eyeball ring+pupil on a layer, clipped by eyelids that hug the ring when open and meet when closed ----
+    def eye(side):
+        cxe = side * EYE_DX
+        cye = EYE_Y
+        rx = 0.170 * ex['eye_w']
+        ry = 0.198 * ex['eye_h']
+        open_amt = max(0.0, min(1.0, ex['eye_open'] * (1.0 - blink) * (1.0 - 0.40 * eye_squint)))
+        lt = ex['lid_tilt'] + 0.45 * eye_squint
+        if ex['happy'] > 0.5:
+            pts = [(cxe - rx * 0.95, cye + 0.045), (cxe - rx * 0.45, cye - 0.070), (cxe, cye - 0.092),
+                   (cxe + rx * 0.45, cye - 0.070), (cxe + rx * 0.95, cye + 0.045)]
+            stroke(pts, lw * 2.05)
+            return
+        if open_amt < 0.07:
+            pts = [(cxe - rx * 0.98, cye + 0.010), (cxe - rx * 0.45, cye - 0.048), (cxe, cye - 0.058),
+                   (cxe + rx * 0.45, cye - 0.048), (cxe + rx * 0.98, cye + 0.010)]
+            stroke(pts, lw * 1.95)
+            return
 
-    def lid_eye(side, drop=0.35, lift=0.0):
-        ex = side * EYE_DX
-        ey = EYE_Y + lift
-        rx, ry = 0.17, 0.175
-        # white below the lid (cleared hole) + lid line + pupil
-        ellipse(ex, ey - ry * 0.42, rx, ry * 0.62, fill=0)
-        ellipse(ex + 0.02 + look[0] * 0.05, ey - ry * 0.30, 0.058, 0.062)
-        y_lid = ey + ry * (0.25 + drop * 0.42)
-        stroke([(ex - rx * 1.08, y_lid + 0.012), (ex, y_lid), (ex + rx * 1.08, y_lid + 0.012)], lw * 2.3)
+        def lid_el(t, sign):
+            """elevation of the lid at normalised x t∈[-1,1]; sign=+1 upper, -1 lower"""
+            circ = math.sqrt(max(0.0, 1.0 - t * t))
+            base = (-0.045 if sign > 0 else -0.055) * (1.0 - 0.25 * circ)
+            return cye + lt * t * ry * 0.85 + ry * (base * (1.0 - open_amt) + sign * circ * open_amt)
 
-    def closed_eye(side, lift=0.0):
-        ex = side * EYE_DX
-        ey = EYE_Y + lift
-        rx = 0.165
-        stroke([(ex - rx, ey + 0.012), (ex - rx * 0.4, ey - 0.048), (ex + rx * 0.4, ey - 0.048), (ex + rx, ey + 0.012)], lw * 1.85)
+        # ---- eye layer (ring + pupil + highlight), clipped by the lids ----
+        lay = Image.new('L', (S, S), 0)
+        ld = ImageDraw.Draw(lay)
+        ring_w = max(2, int(round(lw * 1.32)))
+        x0, y0 = P(cxe, cye)
+        ld.ellipse([x0 - rx * prh, y0 - ry * prv, x0 + rx * prh, y0 + ry * prv], outline=255, width=ring_w)
+        pup = 0.064 * (0.72 + 0.28 * ex['eye_w'])
+        px_ = cxe + look[0] * rx * 0.36 * ex['look_gain'] + 0.008
+        py_ = cye - 0.012 + look[1] * ry * 0.30 * ex['look_gain']
+        X, Y = P(px_, py_)
+        ld.ellipse([X - pup * prh, Y - pup * prv, X + pup * prh, Y + pup * prv], fill=255)
+        hx_, hy_ = P(px_ - pup * 0.42, py_ + pup * 0.46)
+        hr_ = pup * 0.30
+        ld.ellipse([hx_ - hr_ * prh, hy_ - hr_ * prv, hx_ + hr_ * prh, hy_ + hr_ * prv], fill=0)
+        la = np.asarray(lay, dtype=np.uint8).copy()
+        # clip mask: per-column lid curves in texture px
+        cols = (np.arange(S, dtype=np.float32) + 0.5) / S * 2.0 * AZ_W - AZ_W     # az per column
+        tc = (cols - cxe) / rx
+        tc = np.clip(tc, -1.0, 1.0)
+        # vectorised lid elevation
+        circ = np.sqrt(np.maximum(0.0, 1.0 - tc * tc))
+        base_u = -0.045 * (1.0 - 0.25 * circ)
+        base_l = -0.055 * (1.0 - 0.25 * circ)
+        f = min(1.0, open_amt * 1.06)
+        el_up = cye + lt * tc * ry * 0.85 + ry * (base_u * (1.0 - f) + circ * f * 1.02)
+        el_lo = cye + lt * tc * ry * 0.85 + ry * (base_l * (1.0 - f) - circ * f * 1.02)
+        row_of = lambda el: (EL_TOP - el) / (EL_TOP - EL_BOT) * S
+        y_up_cols = row_of(el_up).astype(np.float32)
+        y_lo_cols = row_of(el_lo).astype(np.float32)
+        rows = np.arange(S, dtype=np.float32)[:, None]
+        in_x = np.abs(cols - cxe) <= rx * 1.02
+        mask = (rows >= y_up_cols[None, :]) & (rows <= y_lo_cols[None, :]) & in_x[None, :]
+        la = np.where(mask, la, 0).astype(np.uint8)
+        ia = np.asarray(img, dtype=np.uint8)
+        img.paste(Image.fromarray(np.maximum(ia, la)))
 
-    def mouth_shape(kind, open_amt=0.0):
+        # ---- lid strokes (hugging the ring when open, meeting near centre when closed) ----
+        if open_amt < 0.80:
+            ts = np.linspace(-1.0, 1.0, 15)
+            up_pts = [(cxe + float(tv) * rx, lid_el(float(tv), +1)) for tv in ts]
+            stroke(up_pts, lw * 2.05)
+            if open_amt > 0.22:
+                lo_pts = [(cxe + float(tv) * rx, lid_el(float(tv), -1)) for tv in ts]
+                stroke(lo_pts, lw * 1.25)
+
+    # ---- mouth: continuous curve + viseme shapes + lip separation ----
+    def mouth():
         mx, my = 0.0, MOUTH_Y
-        w = 0.16
-        if kind == 'dot':
-            ellipse(mx + 0.02, my + 0.01, 0.052, 0.036, 0.3) if False else ellipse(mx + 0.02, my + 0.01, 0.052, 0.034)
-        elif kind == 'flat':
-            stroke([(mx - w, my), (mx + w, my)], lw * 1.5)
-        elif kind == 'smile':
-            stroke([(mx - w, my + 0.03), (mx, my - 0.065), (mx + w, my + 0.03)], lw * 1.6)
-        elif kind == 'smirk':
-            stroke([(mx - w, my - 0.01), (mx, my - 0.05), (mx + w * 0.9, my + 0.045)], lw * 1.6)
-        elif kind == 'frown':
-            stroke([(mx - w * 0.9, my - 0.05), (mx, my + 0.03), (mx + w * 0.9, my - 0.05)], lw * 1.6)
-        elif kind == 'o':
-            ellipse(mx, my, 0.062, 0.085)
-        elif kind == 'open':
-            ry = 0.05 + 0.095 * open_amt
-            rx = 0.085 + 0.035 * open_amt
-            ellipse(mx, my, rx, ry)
-            if open_amt > 0.45:
-                ellipse(mx, my - ry * 0.35, rx * 0.55, ry * 0.32, fill=0)
+        w = 0.175 * ex['mouth_w']
+        curve = (ex['mouth_curve'] + mouth_curve)      # -1 frown .. 0 line .. +1 smile/smirk
+        open_v = max(0.0, float(mouth_open))
+        kind = viseme if viseme and viseme != 'rest' else None
+        if kind in ('talk', None) and ex['mouth'] in ('line', 'talk') and (open_v > 0.06 or kind in ('a', 'e', 'o', 'u', 'f')):
+            kind = kind or 'a'
+        # --- visemes: smooth dark lens between an upper lip curve and a lower lip curve ---
+        if kind == 'm':
+            stroke([(mx - w * 0.82, my), (mx, my - 0.010), (mx + w * 0.82, my)], lw * 1.55)
+            return
+        if kind in ('a', 'e', 'o', 'u', 'f'):
+            spec = {  # (width mult, open mult, roundness)
+                'a': (1.02, 1.00, 0.35), 'e': (1.08, 0.60, 0.18), 'o': (0.80, 0.92, 0.85),
+                'u': (0.68, 0.68, 0.92), 'f': (0.98, 0.26, 0.06),
+            }[kind]
+            wv = w * spec[0] * (0.85 + 0.18 * open_v)
+            op = max(0.030, (0.030 + 0.105 * open_v) * spec[1])
+            rnd = spec[2]
+            ts = np.linspace(-1.0, 1.0, 25)
+            up = [(mx + t * wv, my + op * (0.30 + 0.16 * (1.0 - t * t))) for t in ts]
+            depth = 0.55 + 0.55 * rnd + 0.0
+            lo = [(mx + t * wv * (1.0 - 0.06 * rnd), my - op * (0.25 + depth * (1.0 - t * t) ** (0.55 + 0.45 * rnd))) for t in ts[::-1]]
+            poly = up + lo
+            d.polygon([P(a, e) for a, e in poly], fill=255)
+            if kind == 'a' and open_v > 0.50:
+                # tongue hint: small cleared oval near the bottom
+                tl = [(mx + t * wv * 0.52, my - op * 0.62 - 0.012 * (1.0 - t * t)) for t in np.linspace(-1, 1, 9)]
+                tb = [(mx + t * wv * 0.46, my - op * 0.98) for t in np.linspace(1, -1, 9)]
+                d.polygon([P(a, e) for a, e in (tl + tb)], fill=0)
+            return
+        # --- curved line mouths (smirk / smile / frown / neutral) ---
+        k = 0.070
+        if ex['mouth'] == 'smirk':
+            ts = np.linspace(-1.0, 1.0, 15)
+            # asymmetric: left corner low, right corner pulled up
+            pts = [(mx + float(tv) * w, my - 0.052 + 0.030 * float(tv) + 0.026 * float(tv) ** 2 * (1.0 + curve)) for tv in ts]
+            stroke(pts, lw * 1.70)
+        else:
+            ts = np.linspace(-1.0, 1.0, 21)
+            pts = [(mx + float(tv) * w, my + curve * k * (float(tv) ** 2) - 0.010 * (1.0 - abs(curve)) * (1.0 - float(tv) ** 2)) for tv in ts]
+            stroke(pts, lw * 1.65)
+            # when talking on a line/smile: small lip separation under the line
+            if open_v > 0.34 and ex['mouth'] in ('talk',):
+                op = 0.020 + 0.060 * open_v
+                ellipse(mx, my - op * 0.80, w * 0.42, op, fill=255)
+                ellipse(mx, my - op * 0.50, w * 0.30, op * 0.42, fill=0)
 
-    expr = expression
-    if expr == 'shock':
-        brow(-1, -0.5, lift=0.12); brow(1, -0.5, lift=0.12)
-        if blink: closed_eye(-1); closed_eye(1)
-        else: ring_eye(-1, rx=0.185, ry=0.215, pupil=0.058); ring_eye(1, rx=0.185, ry=0.215, pupil=0.058)
-        mouth_shape('o' if mouth < 0.3 else 'open', mouth)
-    elif expr == 'worried':
-        brow(-1, 0.65, lift=0.02, thick=0.95); brow(1, 0.65, lift=0.02, thick=0.95)
-        if blink: closed_eye(-1); closed_eye(1)
-        else: ring_eye(-1, rx=0.155, ry=0.175, pupil=0.07); ring_eye(1, rx=0.155, ry=0.175, pupil=0.07)
-        mouth_shape('frown')
-    elif expr == 'angry':
-        brow(-1, -0.8, lift=0.02, thick=1.15); brow(1, -0.8, lift=0.02, thick=1.15)
-        lid_eye(-1, drop=0.45); lid_eye(1, drop=0.45)
-        mouth_shape('flat')
-    elif expr == 'happy':
-        brow(-1, 0.2, lift=0.08); brow(1, 0.2, lift=0.08)
-        for side in (-1, 1):
-            ex = side * EYE_DX
-            stroke([(ex - 0.16, EYE_Y + 0.06), (ex, EYE_Y - 0.075), (ex + 0.16, EYE_Y + 0.06)], lw * 1.9)
-        mouth_shape('smile')
-    elif expr == 'smug':
-        brow(-1, -0.15, lift=0.02); brow(1, -0.45, lift=0.09)
-        if blink: closed_eye(-1); closed_eye(1)
-        else: lid_eye(-1, drop=0.25); lid_eye(1, drop=0.40)
-        mouth_shape('smirk')
-    elif expr == 'sleepy':
-        brow(-1, 0.15, lift=0.02); brow(1, 0.15, lift=0.02)
-        if blink: closed_eye(-1); closed_eye(1)
-        else: lid_eye(-1, drop=0.62); lid_eye(1, drop=0.62)
-        mouth_shape('dot' if mouth < 0.15 else 'open', mouth)
-    elif expr == 'closed':   # eyes fully closed, content (the "everything/heavy" beat)
-        brow(-1, 0.1, lift=0.04); brow(1, 0.1, lift=0.04)
-        closed_eye(-1, lift=-0.04); closed_eye(1, lift=-0.04)
-        mouth_shape('flat' if mouth < 0.15 else 'open', mouth)
-    elif expr == 'talk':
-        brow(-1, -0.15, lift=0.05); brow(1, -0.15, lift=0.05)
-        if blink: closed_eye(-1); closed_eye(1)
-        else: ring_eye(-1, rx=0.155, ry=0.18, pupil=0.062); ring_eye(1, rx=0.155, ry=0.18, pupil=0.062)
-        mouth_shape('open', max(0.12, mouth))
-    else:  # neutral
-        brow(-1, 0.08); brow(1, 0.08)
-        if blink: closed_eye(-1); closed_eye(1)
-        else: ring_eye(-1); ring_eye(1)
-        mouth_shape('flat' if mouth < 0.15 else 'open', mouth)
+    # ---- draw in order: brow, eye, mouth ----
+    brow(-1); brow(1)
+    eye(-1); eye(1)
+    mouth()
 
     if style == 'friend':
         for side in (-1, 1):
-            ex = side * EYE_DX
-            ellipse(ex - side * 0.02, EYE_Y - 0.27, 0.115, 0.07, 0)  # (blush handled via alpha 0 no-op)
+            ex_ = side * EYE_DX
             for k in range(3):
-                lx = ex + side * (0.17 + 0.012 * k)
-                stroke([(lx, EYE_Y + 0.14), (lx + side * 0.055, EYE_Y + 0.22 + 0.02 * k)], lw * 0.9)
+                lx = ex_ + side * (0.185 + 0.014 * k)
+                stroke([(lx, EYE_Y + 0.15), (lx + side * 0.055, EYE_Y + 0.235 + 0.02 * k)], lw * 0.9)
 
     out = np.asarray(img.resize((size, size), Image.LANCZOS), dtype=np.float32) / 255.0
     return out
@@ -213,17 +300,38 @@ class Character3D:
         self.R = 0.60
 
     def build(self, expression='neutral', mouth=0.0, blink=False, look=(0.0, 0.0), arm_pose='type',
-              head_turn=0.0, head_nod=0.0, hand_l=None, hand_r=None, bob=0.0, float_y=0.0, head_tilt=(0.0, 0.0)):
-        """Add the primitives to the scene. Returns dict(face_prim, face_frame, anchor=(x,y,z))."""
+              head_turn=0.0, head_nod=0.0, hand_l=None, hand_r=None, bob=0.0, float_y=0.0, head_tilt=(0.0, 0.0),
+              viseme='rest', mouth_open=0.0, expr2=None, expr_w=0.0, face_params=None,
+              sway=(0.0, 0.0), breath=0.0, twist=0.0, lean_back=0.0, head_lead=(0.0, 0.0), typing=None,
+              arms=None, arm_spread=0.0):
+        """Add the primitives to the scene. Returns dict(face_prim, face_frame, anchor=(x,y,z)).
+
+        Fluidity inputs (all continuous, driven per frame):
+          blink: 0=open .. 1=closed      viseme/mouth_open: lip-sync
+          expr2/expr_w: blend between two expressions 0..1
+          sway (x,z): degrees of body sway around the hips; breath: 0..1 chest expansion;
+          twist: degrees of shoulder twist; lean_back: degrees torso lean; typing: (phase, amp) hand motion.
+        """
         sc = self.sc
         yaw = self.yaw
         # unit vectors in world: forward (facing dir) and right
         fyaw = math.radians(yaw)
         fx, fz = math.sin(fyaw), math.cos(fyaw)
         rx_, rz_ = math.cos(fyaw), -math.sin(fyaw)
-        px, py, pz = self.px, self.py + float(bob) + float(float_y), self.pz
         R = self.R
         self.head_tilt = (float(head_tilt[0]), float(head_tilt[1]))
+        # ---- breathing: chest rises a hair and the whole body lifts by ~1 cm at the peak ----
+        breathe_y = 0.012 * float(breath)
+        px, py, pz = self.px, self.py + float(bob) + float(float_y) + breathe_y, self.pz
+        # ---- sway / twist: rotate shoulders around the hip pivot (continuous, no hinges) ----
+        sw_r = math.radians(float(sway[0]))
+        sw_f = math.radians(float(sway[1]))
+        tw = math.radians(float(twist))
+        lb = math.radians(float(lean_back))
+        # shoulder line offset (lateral sway + forward sway + twist)
+        sh_dx = math.sin(sw_r) * 0.22 + math.sin(tw) * 0.05
+        sh_dz = math.sin(sw_f) * 0.22 + math.sin(lb) * 0.10
+        sh_dy = -0.012 * float(twist) * 0.0
 
         if self.pose == 'sit':
             body_bot = 0.04
@@ -252,31 +360,55 @@ class Character3D:
                 sc.ellip((foot[0] + fx * 0.06, 0.065, foot[2] + fz * 0.06), (0.12, 0.07, 0.15), self.m_shoe,
                          rot=rot_xyz(0, yaw, 0))
 
-        # ---------- body (knit egg) ----------
-        sc.ellip((px, body_cy, pz), (0.44, body_h / 2 + 0.06, 0.40), self.m_body, rot=rot_xyz(0, yaw, 0))
+        # ---------- body (knit egg): breathes, leans and twists continuously ----------
+        by = 1.0 + 0.018 * float(breath)
+        bxz = 1.0 + 0.010 * float(breath)
+        body_rot = rot_xyz(-math.degrees(lb) * 0.6, yaw + math.degrees(tw) * 0.55, math.degrees(sw_r) * 0.35)
+        body_c = (px + math.sin(sw_r) * 0.06 + sh_dx * 0.25, body_cy + math.sin(lb) * 0.03, pz + sh_dz * 0.25)
+        sc.ellip(body_c, (0.44 * bxz, (body_h / 2 + 0.06) * by, 0.40 * bxz), self.m_body, rot=body_rot)
 
-        # ---------- ribbed knit collar + cream shirt collar ----------
-        col_y = py + body_bot + body_h - 0.02
-        sc.cyl(px + fx * 0.02, pz + fz * 0.02, col_y - 0.06, col_y + 0.075, 0.315, 0.245, self.m_knit)
-        sc.cyl(px + fx * 0.02, pz + fz * 0.02, col_y + 0.06, col_y + 0.115, 0.235, 0.215, self.m_collar)
+        # ---------- ribbed knit collar + cream shirt collar (ride on the breathing/leaning chest) ----------
+        col_y = py + body_bot + body_h - 0.02 + 0.010 * float(breath)
+        col_x = px + fx * 0.02 + sh_dx * 0.70
+        col_z = pz + fz * 0.02 + sh_dz * 0.70
+        sc.cyl(col_x, col_z, col_y - 0.06, col_y + 0.075, 0.315, 0.245, self.m_knit)
+        sc.cyl(col_x, col_z, col_y + 0.06, col_y + 0.115, 0.235, 0.215, self.m_collar)
 
         # ---------- arms ----------
-        sh_y = py + body_bot + body_h * 0.80
+        sh_y = py + body_bot + body_h * 0.80 + 0.010 * float(breath)
         sx = 0.36
-        defaults_l = (px - rx_ * (sx + 0.14) + fx * 0.30, sh_y - 0.48, pz - rz_ * (sx + 0.14) + fz * 0.30)
-        defaults_r = (px + rx_ * (sx + 0.14) + fx * 0.30, sh_y - 0.48, pz + rz_ * (sx + 0.14) + fz * 0.30)
+        sh_cx = px + sh_dx
+        sh_cz = pz + sh_dz
+        defaults_l = (sh_cx - rx_ * (sx + 0.14) + fx * 0.30, sh_y - 0.48, sh_cz - rz_ * (sx + 0.14) + fz * 0.30)
+        defaults_r = (sh_cx + rx_ * (sx + 0.14) + fx * 0.30, sh_y - 0.48, sh_cz + rz_ * (sx + 0.14) + fz * 0.30)
         if self.pose == 'stand':
-            defaults_l = (px - rx_ * (sx + 0.20), sh_y - 0.62, pz - rz_ * (sx + 0.20))
-            defaults_r = (px + rx_ * (sx + 0.20), sh_y - 0.62, pz + rz_ * (sx + 0.20))
+            defaults_l = (sh_cx - rx_ * (sx + 0.20), sh_y - 0.62, sh_cz - rz_ * (sx + 0.20))
+            defaults_r = (sh_cx + rx_ * (sx + 0.20), sh_y - 0.62, sh_cz + rz_ * (sx + 0.20))
         hl = hand_l if hand_l is not None else defaults_l
         hr = hand_r if hand_r is not None else defaults_r
         if arm_pose == 'type':
             # hands reach forward onto the keyboard (which sits slightly to the character's left: local right = -0.44)
-            hl = (px + fx * 1.18 - rx_ * 0.59, sh_y - 0.47, pz + fz * 1.18 - rz_ * 0.59)
-            hr = (px + fx * 1.18 - rx_ * 0.29, sh_y - 0.47, pz + fz * 1.18 - rz_ * 0.29)
+            hl = (sh_cx + fx * 1.18 - rx_ * 0.59, sh_y - 0.47, sh_cz + fz * 1.18 - rz_ * 0.59)
+            hr = (sh_cx + fx * 1.18 - rx_ * 0.29, sh_y - 0.47, sh_cz + fz * 1.18 - rz_ * 0.29)
+        if typing is not None:
+            # (phase, amp): fingers tap — small alternating lift + sideways scatter, continuous
+            tp, ta = float(typing[0]), float(typing[1])
+            tl_ = 0.018 * ta * math.sin(tp * 7.1 + 0.4) + 0.012 * ta * math.sin(tp * 2.3)
+            tr_ = 0.018 * ta * math.sin(tp * 7.1 + 2.6) + 0.012 * ta * math.sin(tp * 2.3 + 0.7)
+            sx_l = 0.045 * ta * math.sin(tp * 3.4 + 1.1)
+            sx_r = 0.045 * ta * math.sin(tp * 3.7 + 3.0)
+            hl = (hl[0] + rx_ * sx_l, hl[1] + tl_, hl[2] + rz_ * sx_l + fz * 0.010 * ta * math.sin(tp * 3.4))
+            hr = (hr[0] + rx_ * sx_r, hr[1] + tr_, hr[2] + rz_ * sx_r + fz * 0.010 * ta * math.sin(tp * 3.7 + 1.2))
+        if arms == 'float':
+            # hands drift up and outward as the body levitates (continuous, caller passes arm_spread 0..1)
+            k = float(arm_spread)
+            hl = (sh_cx - rx_ * (0.62 + 0.16 * k) + fx * 0.42, sh_y - 0.62 + 0.30 * k, sh_cz - rz_ * (0.62 + 0.16 * k) + fz * 0.42)
+            hr = (sh_cx + rx_ * (0.62 + 0.16 * k) + fx * 0.42, sh_y - 0.62 + 0.30 * k, sh_cz + rz_ * (0.62 + 0.16 * k) + fz * 0.42)
         for side, hand in ((-1, hl), (1, hr)):
-            sh = (px + rx_ * side * sx, sh_y, pz + rz_ * side * sx)
-            elbow = ((sh[0] + hand[0]) / 2 - rx_ * side * 0.08, (sh[1] + hand[1]) / 2 + 0.02, (sh[2] + hand[2]) / 2 - rz_ * side * 0.08)
+            sh = (sh_cx + rx_ * side * sx, sh_y, sh_cz + rz_ * side * sx)
+            # elbow: bowed outward + slightly down (natural arm arc, not a hinge)
+            bow = 0.115
+            elbow = ((sh[0] + hand[0]) / 2 - rx_ * side * bow, (sh[1] + hand[1]) / 2 - 0.055, (sh[2] + hand[2]) / 2 - rz_ * side * bow)
             sc.caps(sh, elbow, 0.060, self.m_ink)
             sc.caps(elbow, hand, 0.056, self.m_ink)
             # sleeve cuff near the wrist
@@ -303,12 +435,12 @@ class Character3D:
             sc.ellip(th, (0.060, 0.050, 0.085), self.m_hand, rot=hr, occ=0)
 
         # ---------- head ----------
-        hx = px + fx * 0.10 + rx_ * 0.0
-        hz = pz + fz * 0.10
-        hy = head_cy
-        # face orientation: local +Z -> facing dir, plus head_turn / nod / tilt
-        face_yaw = yaw + head_turn
-        rot = rot_xyz(-head_nod, face_yaw, self.head_tilt[1])
+        hx = px + fx * 0.10 + sh_dx * 0.55 + rx_ * float(head_lead[0]) + fx * float(head_lead[1])
+        hz = pz + fz * 0.10 + sh_dz * 0.55 + rz_ * float(head_lead[0]) + fz * float(head_lead[1])
+        hy = head_cy + breathe_y * 0.5 - 0.018 * float(breath) + 0.0
+        # face orientation: local +Z -> facing dir, plus head_turn / nod / tilt (+ body twist carried through)
+        face_yaw = yaw + head_turn + math.degrees(tw) * 0.45
+        rot = rot_xyz(-head_nod - math.degrees(lb) * 0.35, face_yaw, self.head_tilt[1] + math.degrees(sw_r) * 0.6)
         # head sphere slightly oblate; tilt applied in the head's own frame (local z)
         Rl_tilt = rot_xyz(0, 0, self.head_tilt[0])
         head_rot = mat_mul(rot, Rl_tilt)
@@ -439,6 +571,30 @@ class Character3D:
         self.face_frame = dict(c=(hx, hy, hz), R=R, rot=head_rot)
         self.head_center = (hx, hy, hz)
         sc.face_prim = self.face_prim
-        self.face_tex = face_texture(expression, round(mouth * 3) / 3.0, blink, look, self.style)
+        # ---- expression blending: lerp every EXPR key between expr and expr2 by expr_w ----
+        e1 = EXPR.get(expression, EXPR['neutral'])
+        fp = dict(face_params or {})
+        if expr2 is not None and float(expr_w) > 0.001:
+            e2 = EXPR.get(expr2, EXPR['neutral'])
+            w = float(expr_w)
+            blended = {}
+            for k in e1:
+                v1, v2 = e1[k], e2.get(k, e1[k])
+                if isinstance(v1, (int, float)) and isinstance(v2, (int, float)) and k not in ('mouth',):
+                    blended[k] = v1 + (v2 - v1) * w
+            if 'mouth' in e1 and e1['mouth'] == e2.get('mouth'):
+                blended['mouth'] = e1['mouth']
+            elif w > 0.5:
+                blended['mouth'] = e2.get('mouth', e1['mouth'])
+            fp = {**blended, **fp}
+            if w > 0.92:
+                expression = expr2
+                fp.pop('mouth', None)
+        # blink is continuous 0..1 (or bool -> boosted to a crisp 0.14 s event by the caller)
+        bl = float(blink) if not isinstance(blink, bool) else (1.0 if blink else 0.0)
+        fp_key = tuple(sorted(fp.items())) if fp else None
+        self.face_tex = face_texture(expression, 0.0, bl, look, self.style, 384, viseme=viseme,
+                                     mouth_open=float(mouth_open) if mouth_open else float(mouth),
+                                     params=fp_key)
         return dict(face_prim=self.face_prim, face_frame=self.face_frame, face_tex=self.face_tex,
                     anchor=(px, py, pz), head=(hx, hy, hz), head_r=R)
