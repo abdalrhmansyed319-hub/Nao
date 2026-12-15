@@ -18,3 +18,7 @@ sample/deliver/*.mp4
 # intermediates for the 3D render (regenerate with sample/render3d/film3d.py)
 sample/build3d/
 sample/render2/
+
+# seven over seven: build artefacts + the big mp4 stay out of git
+seven_over_seven/build/
+seven_over_seven/deliver/*.mp4
