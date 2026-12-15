@@ -1,1 +1,4 @@
-FISH_API_KEY not set
+cmd json: {'cmd': 'probe'}
+model: s3-pro-free
+self voices total: 0
+OK
