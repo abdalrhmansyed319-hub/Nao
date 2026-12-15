@@ -8,3 +8,95 @@ OK test_drama/d_rushdi_panic.mp3 45975 bytes  voice=8398b960c4fc45e48f41b6adb821
 FAIL d_fathy_warm attempt 1: HTTP 402 on /v1/tts: {"status":402,"message":"Insufficient API credit for this model. For text-to-speech you can generate for free right now with the model s2.1-pro-free (send the header `model: s2.1-pro-free`). To use paid models, add API credit at https://fish.audio/app/developers/billing (API credit is separate from your subscription credits). Pricing and models: https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits"}
 OK test_drama/d_fathy_warm.mp3 32600 bytes  voice=5ff140aca8c440679b1af7a7482e661c
 done
+cmd json: {'cmd': 'audition', 'plan': 'plan_lead.json'}
+SKIP lead/salem_s01_01.mp3 (exists)
+SKIP lead/salem_s01_02.mp3 (exists)
+SKIP lead/fathy_s02_01.mp3 (exists)
+SKIP lead/fathy_s02_02.mp3 (exists)
+SKIP lead/salem_s02_01.mp3 (exists)
+SKIP lead/rushdi_s02_01.mp3 (exists)
+SKIP lead/salem_s02_02.mp3 (exists)
+SKIP lead/rushdi_s02_02.mp3 (exists)
+SKIP lead/salem_s02_03.mp3 (exists)
+SKIP lead/rushdi_s02_03.mp3 (exists)
+SKIP lead/rushdi_s02_04.mp3 (exists)
+SKIP lead/salem_s02_04.mp3 (exists)
+SKIP lead/fathy_s02_03.mp3 (exists)
+SKIP lead/rushdi_s03_01.mp3 (exists)
+SKIP lead/salem_s03_01.mp3 (exists)
+SKIP lead/salem_s03_02.mp3 (exists)
+SKIP lead/rushdi_s03_02.mp3 (exists)
+SKIP lead/salem_s03_03.mp3 (exists)
+SKIP lead/rushdi_s03_03.mp3 (exists)
+SKIP lead/salem_s03_04.mp3 (exists)
+SKIP lead/rushdi_s03_04.mp3 (exists)
+SKIP lead/salem_s03_05.mp3 (exists)
+SKIP lead/rushdi_s04_01.mp3 (exists)
+SKIP lead/rushdi_s04_01b.mp3 (exists)
+SKIP lead/salem_s04_01.mp3 (exists)
+SKIP lead/rushdi_s04_02.mp3 (exists)
+SKIP lead/salem_s04_02.mp3 (exists)
+SKIP lead/salem_s04_03.mp3 (exists)
+SKIP lead/rushdi_s04_03.mp3 (exists)
+SKIP lead/salem_s04_04.mp3 (exists)
+SKIP lead/rushdi_s04_04.mp3 (exists)
+SKIP lead/salem_s04_05.mp3 (exists)
+SKIP lead/rushdi_s04_05.mp3 (exists)
+SKIP lead/salem_s04_06.mp3 (exists)
+SKIP lead/salem_s05_01.mp3 (exists)
+SKIP lead/salem_s05_01b.mp3 (exists)
+SKIP lead/salem_s05_02.mp3 (exists)
+SKIP lead/rushdi_s05_01.mp3 (exists)
+SKIP lead/salem_s05_03.mp3 (exists)
+SKIP lead/rushdi_s05_02.mp3 (exists)
+SKIP lead/salem_s05_04.mp3 (exists)
+SKIP lead/rushdi_s05_03.mp3 (exists)
+SKIP lead/salem_s05_05.mp3 (exists)
+SKIP lead/salem_s05_06.mp3 (exists)
+SKIP lead/rushdi_s05_04.mp3 (exists)
+SKIP lead/salem_s05_07.mp3 (exists)
+SKIP lead/rushdi_s05_05.mp3 (exists)
+SKIP lead/salem_s05_08.mp3 (exists)
+SKIP lead/rushdi_s05_06.mp3 (exists)
+SKIP lead/salem_s05_09.mp3 (exists)
+SKIP lead/rushdi_s05_07.mp3 (exists)
+SKIP lead/salem_s05_10.mp3 (exists)
+SKIP lead/rushdi_s05_08.mp3 (exists)
+SKIP lead/salem_s05_11.mp3 (exists)
+SKIP lead/rushdi_s05_09.mp3 (exists)
+SKIP lead/salem_s05_12.mp3 (exists)
+SKIP lead/salem_s05_13.mp3 (exists)
+SKIP lead/rushdi_s05_10.mp3 (exists)
+SKIP lead/salem_s05_14.mp3 (exists)
+SKIP lead/salem_s05_15.mp3 (exists)
+SKIP lead/salem_s05_16.mp3 (exists)
+SKIP lead/rushdi_s05_11.mp3 (exists)
+SKIP lead/salem_s05_18.mp3 (exists)
+SKIP lead/salem_s05_17.mp3 (exists)
+SKIP lead/rushdi_s05_12.mp3 (exists)
+SKIP lead/salem_s06_01.mp3 (exists)
+SKIP lead/salem_s06_02.mp3 (exists)
+SKIP lead/salem_s06_03.mp3 (exists)
+SKIP lead/fathy_s06_01.mp3 (exists)
+SKIP lead/salem_s06_07.mp3 (exists)
+SKIP lead/fathy_s06_02.mp3 (exists)
+done
+cmd json: {'cmd': 'audition', 'plan': 'plan_fixedtest.json'}
+OK test_fixed/salem_end.mp3 79412 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK test_fixed/salem_q.mp3 19226 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK test_fixed/salem_worry.mp3 20480 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK test_fixed/salem_call.mp3 19226 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK test_fixed/salem_short.mp3 14628 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK test_fixed/rushdi_formal.mp3 72724 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK test_fixed/rushdi_panic.mp3 45139 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK test_fixed/rushdi_short.mp3 10866 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK test_fixed/rushdi_count.mp3 31764 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK test_fixed/fathy_name.mp3 17554 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+OK test_fixed/fathy_warm.mp3 39288 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+OK test_fixed/fathy_whisper.mp3 90697 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+OK test_fixed/fathy_dawn.mp3 40124 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+done
+cmd json: {'cmd': 'probe'}
+model: s3-pro-free
+self voices total: 0
+OK
