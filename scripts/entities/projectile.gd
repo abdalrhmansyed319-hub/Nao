@@ -71,6 +71,7 @@ func _hostile(s: Ship) -> bool:
 	return true
 
 func _hit_ship(s: Ship) -> void:
+	s.credit_kill(faction)
 	if kind == "harpoon":
 		EventBus.notify("Harpoon strikes home!", "good")
 		s.take_damage(damage, "harpoon")

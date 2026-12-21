@@ -18,6 +18,7 @@ var dialogue_payload := {}
 
 func _ready() -> void:
 	z_index = 0
+	add_to_group("npcs")
 	home = position
 	_build_visual()
 	_pick_wander()

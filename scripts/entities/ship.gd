@@ -18,6 +18,7 @@ var wake_timer := 0.0
 var bob_t := 0.0
 var invuln := 0.0
 var anchor_held := false
+var last_hit_by := ""          # faction that last damaged us
 var sprite_root: Node2D
 var hull_sprite: Sprite2D
 var sail_sprite: Sprite2D
@@ -208,17 +209,33 @@ func take_damage(amount: int, source = "cannon") -> void:
 	if hull <= 0:
 		_sink()
 
+func credit_kill(faction_of_attacker: String) -> void:
+	last_hit_by = faction_of_attacker
+
 func repair_to(amount: int) -> void:
 	hull = mini(hull + amount, max_hull)
 
 func _sink() -> void:
-	EventBus.notify("The %s goes down!" % str(ship_def().get("name", ship_id)), "bad")
+	EventBus.notify("The %s goes down!" % str(ship_def().get("name", ship_id)), "bad" if is_player else "info")
 	AudioSys.play_at("splash", global_position, -4.0)
 	destroyed.emit()
 	if is_player:
 		GameState.ship_sunk()
 	else:
+		if last_hit_by == "player":
+			_reward_sinker()
 		queue_free()
+
+func _reward_sinker() -> void:
+	## You sank it — coin, combat xp, reputation, quest hooks.
+	var bounty: int = int(ship_def().get("price", 360)) / 12 + 20
+	GameState.kills += 1
+	GameState.add_money(bounty)
+	GameState.add_skill_xp("combat", 25)
+	GameState.reputation.on_enemy_sunk(faction)
+	GameState.quest_log.on_event("enemy_sunk", {"faction": faction})
+	EventBus.enemy_defeated.emit(str(ship_def().get("name", ship_id)), bounty)
+	EventBus.notify("%s sunk — %d gold in bounty." % [str(ship_def().get("name", ship_id)), bounty], "good")
 
 func is_hostile_to(other: Ship) -> bool:
 	if faction == other.faction:

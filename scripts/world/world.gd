@@ -300,6 +300,10 @@ func _update_prompts() -> void:
 			if nearest != null:
 				new_prompt = str(nearest.get("label", ""))
 				action = "interact"
+			elif _nearest_npc(52.0) != null:
+				var npc_talk: NPC = _nearest_npc(52.0)
+				new_prompt = "Talk to %s [E]" % npc_talk.npc_name
+				action = "talk"
 			else:
 				# treasure dig?
 				var t: Dictionary = GameState.quest_log.dig_at(player.global_position)
@@ -327,7 +331,13 @@ func _do_interact() -> void:
 			elif pending_prompt_action.begins_with("dive:"):
 				start_dive(pending_prompt_action.substr(5))
 		"island":
-			if pending_prompt_action == "undock":
+			if pending_prompt_action == "talk":
+				var npc: NPC = _nearest_npc(52.0)
+				if npc != null:
+					npc.greet(player.global_position)
+					AudioSys.play("page", -10.0)
+					GameState.add_skill_xp("exploration", 1)
+			elif pending_prompt_action == "undock":
 				undock()
 			elif pending_prompt_action == "dig":
 				var t: Dictionary = GameState.quest_log.dig_at(player.global_position)
@@ -415,10 +425,22 @@ func dock(island_id: String) -> void:
 	EventBus.notify("Moored at %s." % str(isl.data.get("name", "")), "good")
 	GameState.encyclopedia.discover_location(island_id)
 
+func in_tavern_zone() -> bool:
+	## Used by AudioSys to fade the tavern loop in when ashore near a tavern.
+	if GameState.mode != "island" or GameState.docked_at == "":
+		return false
+	var isl := get_island_node(GameState.docked_at)
+	if isl == null or not isl.data.get("shops", []).has("tavern"):
+		return false
+	if not isl.shop_points.has("tavern"):
+		return true
+	return player != null and isl.to_global(isl.shop_points["tavern"]).distance_to(player.global_position) < 160.0
+
 func undock() -> void:
 	var isl := _current_island()
 	GameState.mode = "sail"
 	GameState.docked_at = ""
+	GameState.voyages += 1
 	if isl != null:
 		var dir := Vector2(cos(isl.dock_angle), sin(isl.dock_angle))
 		ship.position = isl.world_dock_tip() + dir * 40.0
@@ -776,6 +798,19 @@ func _nearest_treasure_beacon(radius: float) -> bool:
 		if d < radius:
 			return true
 	return false
+
+func _nearest_npc(radius: float) -> NPC:
+	if player == null or GameState.mode != "island":
+		return null
+	var best: NPC = null
+	var best_d := radius
+	for n in get_tree().get_nodes_in_group("npcs"):
+		if n is NPC:
+			var d: float = n.global_position.distance_to(player.global_position)
+			if d < best_d:
+				best_d = d
+				best = n
+	return best
 
 func _nearest_interactable(radius: float) -> Dictionary:
 	var isl := _current_island()

@@ -211,9 +211,31 @@ func _test_world_modes() -> void:
 	var body := isl.get_node_or_null("IslandBody")
 	check(body != null and body is StaticBody2D, "island collision body")
 
+	# NPC proximity + dialogue wiring
+	var mercy_npcs: Array = []
+	for n in get_tree().get_nodes_in_group("npcs"):
+		if n is NPC and n.island_id == "port_mercy":
+			mercy_npcs.append(n)
+	check(mercy_npcs.size() > 0, "port mercy has NPCs (%d)" % mercy_npcs.size())
+	if mercy_npcs.size() > 0:
+		world.player.global_position = mercy_npcs[0].global_position + Vector2(18, 0)
+		var found_npc: NPC = world._nearest_npc(52.0)
+		check(found_npc == mercy_npcs[0], "npc proximity detection")
+		found_npc.greet(world.player.global_position)
+		check(found_npc.talk_timer > 0.0, "npc greets the captain")
+
+	# tavern ambience zone
+	var tavern_pos: Vector2 = isl.shop_world_pos("tavern")
+	world.player.global_position = tavern_pos + Vector2(10, 0)
+	check(world.in_tavern_zone(), "tavern ambience zone near tavern")
+	world.player.global_position = isl.world_dock_tip() + Vector2(500, 500)
+	check(not world.in_tavern_zone(), "no tavern zone away from tavern")
+
+	var voyages0: int = GameState.voyages
 	world.undock()
 	check(GameState.mode == "sail", "undocked -> sail mode")
 	check(not world.player.visible, "captain hidden while sailing")
+	check(GameState.voyages == voyages0 + 1, "voyage counted on undock")
 
 	# island discovery on approach
 	world.ship.position = Vector2(5600, 8200)   # coconut atoll
@@ -240,6 +262,18 @@ func _test_combat_dive_ui() -> void:
 	# land collision query
 	check(world.is_point_on_land(Vector2(3200, 6200)), "port mercy center is land")
 	check(not world.is_point_on_land(Vector2(8000, 6000)), "open sea is not land")
+	# combat rewards: sink an enemy credited to the player
+	var kills0: int = GameState.kills
+	var money0: int = GameState.money
+	var infamy0: float = GameState.infamy
+	var foe: Ship = world._spawn_ai_ship("cutter", "pirate", world.ship.position + Vector2(320, 0), "patrol", 0.0)
+	foe.credit_kill("player")
+	foe.hull = 1
+	foe.take_damage(10, "cannon")
+	check(GameState.kills == kills0 + 1, "kill counted")
+	check(GameState.money > money0, "bounty paid (%d)" % (GameState.money - money0))
+	check(GameState.infamy > infamy0, "pirate sinking raises infamy")
+
 	# monster spawn
 	world._spawn_monster("fog_serpent")
 	var monsters := get_tree().get_nodes_in_group("monsters")

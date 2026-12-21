@@ -85,6 +85,25 @@ func refresh() -> void:
 			row.add_child(UIKit.make_label("fully fitted", 14, Color("#a8f0b4")))
 		body.add_child(row)
 
+	# owned fleet
+	if not GameState.fleet.is_empty():
+		body.add_child(UIKit.make_label("Your fleet", 16, Color("#8fd6c4")))
+		for fid in GameState.fleet:
+			var fdef := Data.get_ship(str(fid))
+			if fdef.is_empty():
+				continue
+			var frow := HBoxContainer.new()
+			frow.add_theme_constant_override("separation", 8)
+			var fname := UIKit.make_label("%s — hull %d · speed %d · cannons %d" % [
+				str(fdef.get("name", fid)), int(fdef.get("hull", 0)),
+				int(fdef.get("speed", 0)), int(fdef.get("cannons", 0))], 13)
+			fname.custom_minimum_size = Vector2(500, 0)
+			frow.add_child(fname)
+			var take := UIKit.make_button("Take command", func():
+				_set_command(str(fid)), 160, 13)
+			frow.add_child(take)
+			body.add_child(frow)
+
 	# ships for sale
 	body.add_child(UIKit.make_label("Ships", 16, Color("#ffd75e")))
 	var ship_scroll := ScrollContainer.new()
@@ -127,6 +146,26 @@ func _buy_upgrade(up_id: String) -> void:
 	# refresh ship hull ceiling
 	GameState.ship_hp = minf(GameState.ship_hp + 30.0, GameState.max_hull())
 	EventBus.hull_changed.emit(GameState.ship_hp, GameState.max_hull())
+	refresh()
+
+func _set_command(ship_id: String) -> void:
+	## Swap active ship with one from the fleet (at a shipyard).
+	if ship_id == GameState.ship_id or not GameState.fleet.has(ship_id):
+		return
+	GameState.fleet.erase(ship_id)
+	GameState.fleet.append(GameState.ship_id)
+	GameState.ship_id = ship_id
+	GameState.ship_upgrades = {}
+	GameState.ship_hp = float(GameState.max_hull())
+	AudioSys.play("bell")
+	EventBus.notify("New command: %s!" % str(Data.get_ship(ship_id).get("name", ship_id)), "good")
+	EventBus.hull_changed.emit(GameState.ship_hp, GameState.max_hull())
+	var w := ui.get_world()
+	if w != null and w.ship != null:
+		w.ship.ship_id = ship_id
+		w.ship.hull = int(GameState.ship_hp)
+		w.ship.max_hull = int(GameState.max_hull())
+		w.ship._build_visual()
 	refresh()
 
 func _buy_ship(ship_id: String) -> void:
