@@ -1,0 +1,1098 @@
+{
+  "baits": [
+    {
+      "id": "worm",
+      "name": "Sand Worm",
+      "price": 4,
+      "desc": "Cheap, wriggly, and what half the sea eats first."
+    },
+    {
+      "id": "grub",
+      "name": "River Grub",
+      "price": 8,
+      "desc": "Fat grubs that freshwater fish dream about."
+    },
+    {
+      "id": "shiny",
+      "name": "Shiny Lure",
+      "price": 22,
+      "desc": "A scrap of polished shell that flash-hunts curious fish."
+    },
+    {
+      "id": "blood",
+      "name": "Chum Bag",
+      "price": 35,
+      "desc": "Bloody scraps. Brings the big and the bad."
+    },
+    {
+      "id": "squid",
+      "name": "Squid Strip",
+      "price": 30,
+      "desc": "Deep-dwellers cannot resist it."
+    }
+  ],
+  "fish": [
+    {
+      "id": "bluegill",
+      "name": "Bluegill",
+      "regions": [
+        "emerald_shallows"
+      ],
+      "rarity": "common",
+      "size": [
+        12,
+        30
+      ],
+      "value": 6,
+      "baits": [
+        "worm",
+        "grub"
+      ],
+      "time": "any",
+      "weather": "any",
+      "depth": "shallow",
+      "skill": 1,
+      "xp": 4,
+      "icon": "bluegill",
+      "desc": "The coin of every beginner's bucket."
+    },
+    {
+      "id": "sandy_snapper",
+      "name": "Sandy Snapper",
+      "regions": [
+        "emerald_shallows",
+        "sapphire_reef"
+      ],
+      "rarity": "common",
+      "size": [
+        20,
+        45
+      ],
+      "value": 10,
+      "baits": [
+        "worm",
+        "shiny"
+      ],
+      "time": "any",
+      "weather": "any",
+      "depth": "shallow",
+      "skill": 1,
+      "xp": 6,
+      "icon": "snapper",
+      "desc": "Lurks over sand shelves; fights harder than its size suggests."
+    },
+    {
+      "id": "ribbon_eel",
+      "name": "Ribbon Eel",
+      "regions": [
+        "emerald_shallows",
+        "sapphire_reef"
+      ],
+      "rarity": "common",
+      "size": [
+        40,
+        90
+      ],
+      "value": 12,
+      "baits": [
+        "worm",
+        "squid"
+      ],
+      "time": "night",
+      "weather": "any",
+      "depth": "shallow",
+      "skill": 2,
+      "xp": 8,
+      "icon": "eel",
+      "desc": "A ribbon of teeth that prefers moonless nights."
+    },
+    {
+      "id": "parrot_wrasse",
+      "name": "Parrot Wrasse",
+      "regions": [
+        "sapphire_reef"
+      ],
+      "rarity": "uncommon",
+      "size": [
+        25,
+        55
+      ],
+      "value": 24,
+      "baits": [
+        "shiny",
+        "worm"
+      ],
+      "time": "day",
+      "weather": "clear",
+      "depth": "shallow",
+      "skill": 3,
+      "xp": 12,
+      "icon": "wrasse",
+      "desc": "Painted like a market awning, and twice as loud when hooked."
+    },
+    {
+      "id": "butterfly_perch",
+      "name": "Butterfly Perch",
+      "regions": [
+        "sapphire_reef"
+      ],
+      "rarity": "uncommon",
+      "size": [
+        10,
+        22
+      ],
+      "value": 20,
+      "baits": [
+        "shiny"
+      ],
+      "time": "day",
+      "weather": "any",
+      "depth": "shallow",
+      "skill": 3,
+      "xp": 10,
+      "icon": "butterfly",
+      "desc": "Small, fragile, and worth more pressed than plated."
+    },
+    {
+      "id": "coral_trout",
+      "name": "Coral Trout",
+      "regions": [
+        "sapphire_reef"
+      ],
+      "rarity": "uncommon",
+      "size": [
+        30,
+        60
+      ],
+      "value": 30,
+      "baits": [
+        "worm",
+        "shiny"
+      ],
+      "time": "any",
+      "weather": "any",
+      "depth": "shallow",
+      "skill": 4,
+      "xp": 14,
+      "icon": "trout",
+      "desc": "Darts through coral labyrinths; you feel the reef fight back."
+    },
+    {
+      "id": "lionfish",
+      "name": "Lionfish",
+      "regions": [
+        "sapphire_reef",
+        "ashen_reach"
+      ],
+      "rarity": "uncommon",
+      "size": [
+        20,
+        38
+      ],
+      "value": 28,
+      "baits": [
+        "shiny",
+        "squid"
+      ],
+      "time": "night",
+      "weather": "any",
+      "depth": "mid",
+      "skill": 4,
+      "xp": 14,
+      "icon": "lionfish",
+      "desc": "Beautiful, venomous, and fully aware of both."
+    },
+    {
+      "id": "mackerel",
+      "name": "Striped Mackerel",
+      "regions": [
+        "emerald_shallows",
+        "sapphire_reef",
+        "ashen_reach"
+      ],
+      "rarity": "common",
+      "size": [
+        30,
+        55
+      ],
+      "value": 11,
+      "baits": [
+        "worm",
+        "shiny"
+      ],
+      "time": "any",
+      "weather": "any",
+      "depth": "mid",
+      "skill": 1,
+      "xp": 6,
+      "icon": "mackerel",
+      "desc": "Travels in silver storms of its own."
+    },
+    {
+      "id": "yellowfin",
+      "name": "Yellowfin Tuna",
+      "regions": [
+        "emerald_shallows",
+        "ashen_reach"
+      ],
+      "rarity": "uncommon",
+      "size": [
+        80,
+        180
+      ],
+      "value": 45,
+      "baits": [
+        "shiny",
+        "blood"
+      ],
+      "time": "day",
+      "weather": "any",
+      "depth": "mid",
+      "skill": 5,
+      "xp": 20,
+      "icon": "tuna",
+      "desc": "A rope-burner; the first fish that makes you respect your arms."
+    },
+    {
+      "id": "barracuda",
+      "name": "Reef Barracuda",
+      "regions": [
+        "emerald_shallows",
+        "sapphire_reef"
+      ],
+      "rarity": "uncommon",
+      "size": [
+        50,
+        110
+      ],
+      "value": 34,
+      "baits": [
+        "shiny",
+        "blood"
+      ],
+      "time": "any",
+      "weather": "any",
+      "depth": "mid",
+      "skill": 5,
+      "xp": 16,
+      "icon": "barracuda",
+      "desc": "Seven rows of opinions, all negative."
+    },
+    {
+      "id": "mahi",
+      "name": "Mahi-Mahi",
+      "regions": [
+        "emerald_shallows",
+        "ashen_reach"
+      ],
+      "rarity": "uncommon",
+      "size": [
+        60,
+        130
+      ],
+      "value": 42,
+      "baits": [
+        "shiny"
+      ],
+      "time": "day",
+      "weather": "clear",
+      "depth": "mid",
+      "skill": 6,
+      "xp": 20,
+      "icon": "mahi",
+      "desc": "Electric green, and gone the instant the light changes."
+    },
+    {
+      "id": "tarpon",
+      "name": "Silver Tarpon",
+      "regions": [
+        "emerald_shallows"
+      ],
+      "rarity": "uncommon",
+      "size": [
+        60,
+        120
+      ],
+      "value": 38,
+      "baits": [
+        "worm",
+        "shiny"
+      ],
+      "time": "any",
+      "weather": "rain",
+      "depth": "shallow",
+      "skill": 6,
+      "xp": 18,
+      "icon": "tarpon",
+      "desc": "Leaps when hooked, flashing like a dropped coin."
+    },
+    {
+      "id": "grouper",
+      "name": "Reef Grouper",
+      "regions": [
+        "sapphire_reef",
+        "ashen_reach"
+      ],
+      "rarity": "uncommon",
+      "size": [
+        60,
+        150
+      ],
+      "value": 40,
+      "baits": [
+        "blood",
+        "squid"
+      ],
+      "time": "any",
+      "weather": "any",
+      "depth": "deep",
+      "skill": 7,
+      "xp": 22,
+      "icon": "grouper",
+      "desc": "Hugs wrecks and reefs; once it locks on, so do you."
+    },
+    {
+      "id": "albacore",
+      "name": "Albacore",
+      "regions": [
+        "stormbelt",
+        "ashen_reach"
+      ],
+      "rarity": "uncommon",
+      "size": [
+        70,
+        140
+      ],
+      "value": 44,
+      "baits": [
+        "shiny",
+        "squid"
+      ],
+      "time": "day",
+      "weather": "storm",
+      "depth": "mid",
+      "skill": 7,
+      "xp": 22,
+      "icon": "albacore",
+      "desc": "Runs with the grey weather; calm seas scare it off."
+    },
+    {
+      "id": "flying_fish",
+      "name": "Stormskip",
+      "regions": [
+        "stormbelt"
+      ],
+      "rarity": "uncommon",
+      "size": [
+        25,
+        45
+      ],
+      "value": 30,
+      "baits": [
+        "shiny"
+      ],
+      "time": "any",
+      "weather": "storm",
+      "depth": "shallow",
+      "skill": 6,
+      "xp": 16,
+      "icon": "flying",
+      "desc": "Skips the waves instead of swimming them."
+    },
+    {
+      "id": "storm_herring",
+      "name": "Storm Herring",
+      "regions": [
+        "stormbelt"
+      ],
+      "rarity": "rare",
+      "size": [
+        35,
+        60
+      ],
+      "value": 65,
+      "baits": [
+        "shiny",
+        "worm"
+      ],
+      "time": "any",
+      "weather": "storm",
+      "depth": "mid",
+      "skill": 10,
+      "xp": 30,
+      "icon": "herring",
+      "desc": "Only schools inside the teeth of the gale."
+    },
+    {
+      "id": "wolf_fish",
+      "name": "Wolf Fish",
+      "regions": [
+        "frostwake"
+      ],
+      "rarity": "uncommon",
+      "size": [
+        40,
+        80
+      ],
+      "value": 36,
+      "baits": [
+        "blood",
+        "squid"
+      ],
+      "time": "any",
+      "weather": "any",
+      "depth": "mid",
+      "skill": 8,
+      "xp": 20,
+      "icon": "wolffish",
+      "desc": "Ugly enough to be worth the stare."
+    },
+    {
+      "id": "arctic_char",
+      "name": "Arctic Char",
+      "regions": [
+        "frostwake"
+      ],
+      "rarity": "common",
+      "size": [
+        30,
+        65
+      ],
+      "value": 18,
+      "baits": [
+        "worm",
+        "grub"
+      ],
+      "time": "day",
+      "weather": "any",
+      "depth": "shallow",
+      "skill": 4,
+      "xp": 10,
+      "icon": "char",
+      "desc": "Pale as the fog it hides in."
+    },
+    {
+      "id": "polar_cod",
+      "name": "Polar Cod",
+      "regions": [
+        "frostwake"
+      ],
+      "rarity": "common",
+      "size": [
+        25,
+        50
+      ],
+      "value": 14,
+      "baits": [
+        "worm"
+      ],
+      "time": "any",
+      "weather": "any",
+      "depth": "mid",
+      "skill": 3,
+      "xp": 8,
+      "icon": "cod",
+      "desc": "The frostwake's staple; schools like snowflakes."
+    },
+    {
+      "id": "halibut",
+      "name": "Frostwake Halibut",
+      "regions": [
+        "frostwake"
+      ],
+      "rarity": "rare",
+      "size": [
+        100,
+        240
+      ],
+      "value": 90,
+      "baits": [
+        "blood",
+        "squid"
+      ],
+      "time": "any",
+      "weather": "fog",
+      "depth": "deep",
+      "skill": 12,
+      "xp": 40,
+      "icon": "halibut",
+      "desc": "A flat ghost of the seabed; the fight lasts minutes."
+    },
+    {
+      "id": "emberfin",
+      "name": "Emberfin",
+      "regions": [
+        "ashen_reach"
+      ],
+      "rarity": "rare",
+      "size": [
+        30,
+        55
+      ],
+      "value": 70,
+      "baits": [
+        "shiny",
+        "blood"
+      ],
+      "time": "night",
+      "weather": "any",
+      "depth": "mid",
+      "skill": 9,
+      "xp": 34,
+      "icon": "emberfin",
+      "desc": "Warm to the touch, caught where the water steams."
+    },
+    {
+      "id": "ash_smelt",
+      "name": "Ash Smelt",
+      "regions": [
+        "ashen_reach"
+      ],
+      "rarity": "common",
+      "size": [
+        15,
+        32
+      ],
+      "value": 9,
+      "baits": [
+        "worm"
+      ],
+      "time": "any",
+      "weather": "rain",
+      "depth": "shallow",
+      "skill": 2,
+      "xp": 6,
+      "icon": "smelt",
+      "desc": "Thrives in rain that tastes of soot."
+    },
+    {
+      "id": "marlin",
+      "name": "Black Marlin",
+      "regions": [
+        "emerald_shallows",
+        "ashen_reach",
+        "stormbelt"
+      ],
+      "rarity": "rare",
+      "size": [
+        180,
+        400
+      ],
+      "value": 160,
+      "baits": [
+        "blood",
+        "squid"
+      ],
+      "time": "day",
+      "weather": "clear",
+      "depth": "deep",
+      "skill": 14,
+      "xp": 60,
+      "icon": "marlin",
+      "desc": "The long blue-water duel every captain remembers."
+    },
+    {
+      "id": "swordfish",
+      "name": "Swordfish",
+      "regions": [
+        "emerald_shallows",
+        "stormbelt"
+      ],
+      "rarity": "rare",
+      "size": [
+        150,
+        320
+      ],
+      "value": 140,
+      "baits": [
+        "squid",
+        "blood"
+      ],
+      "time": "any",
+      "weather": "any",
+      "depth": "deep",
+      "skill": 13,
+      "xp": 55,
+      "icon": "swordfish",
+      "desc": "Will open your boat to prove a point."
+    },
+    {
+      "id": "lanternfish",
+      "name": "Lanternfish",
+      "regions": [
+        "abyssal_deep"
+      ],
+      "rarity": "common",
+      "size": [
+        8,
+        18
+      ],
+      "value": 20,
+      "baits": [
+        "shiny"
+      ],
+      "time": "night",
+      "weather": "any",
+      "depth": "deep",
+      "skill": 6,
+      "xp": 12,
+      "icon": "lantern",
+      "desc": "Carries its own lantern, and wastes none of it on you."
+    },
+    {
+      "id": "anglerfish",
+      "name": "Abyssal Angler",
+      "regions": [
+        "abyssal_deep"
+      ],
+      "rarity": "rare",
+      "size": [
+        40,
+        90
+      ],
+      "value": 120,
+      "baits": [
+        "squid",
+        "blood"
+      ],
+      "time": "night",
+      "weather": "any",
+      "depth": "deep",
+      "skill": 15,
+      "xp": 60,
+      "icon": "angler",
+      "desc": "Its light is the last kind thing you will see."
+    },
+    {
+      "id": "void_eel",
+      "name": "Void Eel",
+      "regions": [
+        "abyssal_deep"
+      ],
+      "rarity": "rare",
+      "size": [
+        90,
+        200
+      ],
+      "value": 150,
+      "baits": [
+        "squid"
+      ],
+      "time": "any",
+      "weather": "fog",
+      "depth": "deep",
+      "skill": 17,
+      "xp": 70,
+      "icon": "void_eel",
+      "desc": "Eels that forgot they were ever alive near the surface."
+    },
+    {
+      "id": "abyss_ray",
+      "name": "Abyssal Ray",
+      "regions": [
+        "abyssal_deep"
+      ],
+      "rarity": "rare",
+      "size": [
+        120,
+        260
+      ],
+      "value": 135,
+      "baits": [
+        "blood",
+        "squid"
+      ],
+      "time": "any",
+      "weather": "any",
+      "depth": "deep",
+      "skill": 16,
+      "xp": 65,
+      "icon": "ray",
+      "desc": "Glides like a thrown carpet, silent as debt."
+    },
+    {
+      "id": "ghostfish",
+      "name": "Ghostfish",
+      "regions": [
+        "abyssal_deep",
+        "frostwake"
+      ],
+      "rarity": "legendary",
+      "size": [
+        40,
+        70
+      ],
+      "value": 300,
+      "baits": [
+        "squid"
+      ],
+      "time": "night",
+      "weather": "fog",
+      "depth": "deep",
+      "skill": 20,
+      "xp": 120,
+      "icon": "ghostfish",
+      "desc": "Translucent, patient, and almost never seen twice."
+    },
+    {
+      "id": "crown_marlin",
+      "name": "Crown Marlin",
+      "regions": [
+        "emerald_shallows"
+      ],
+      "rarity": "legendary",
+      "size": [
+        300,
+        520
+      ],
+      "value": 600,
+      "baits": [
+        "blood"
+      ],
+      "time": "day",
+      "weather": "clear",
+      "depth": "deep",
+      "skill": 25,
+      "xp": 200,
+      "icon": "crown_marlin",
+      "desc": "The kingfish of the Shallows. Three boats have its fin as a trophy; none kept the crew."
+    },
+    {
+      "id": "gilded_koi",
+      "name": "Gilded Koi",
+      "regions": [
+        "sapphire_reef"
+      ],
+      "rarity": "legendary",
+      "size": [
+        35,
+        60
+      ],
+      "value": 500,
+      "baits": [
+        "shiny"
+      ],
+      "time": "dawn",
+      "weather": "clear",
+      "depth": "shallow",
+      "skill": 24,
+      "xp": 180,
+      "icon": "koi",
+      "desc": "Appears only at first light on the reef it was once fed to."
+    },
+    {
+      "id": "frostjaw",
+      "name": "Frostjaw",
+      "regions": [
+        "frostwake"
+      ],
+      "rarity": "legendary",
+      "size": [
+        200,
+        380
+      ],
+      "value": 550,
+      "baits": [
+        "blood"
+      ],
+      "time": "any",
+      "weather": "storm",
+      "depth": "deep",
+      "skill": 26,
+      "xp": 210,
+      "icon": "frostjaw",
+      "desc": "A shark that learned to hunt under ice, and to resent it."
+    },
+    {
+      "id": "serpent_spawn",
+      "name": "Serpent Spawn",
+      "regions": [
+        "stormbelt"
+      ],
+      "rarity": "legendary",
+      "size": [
+        150,
+        300
+      ],
+      "value": 480,
+      "baits": [
+        "blood",
+        "squid"
+      ],
+      "time": "night",
+      "weather": "storm",
+      "depth": "deep",
+      "skill": 28,
+      "xp": 220,
+      "icon": "serpent_spawn",
+      "desc": "Not a fish. Do not ask what it is the child of."
+    },
+    {
+      "id": "sugar_carp",
+      "name": "Sugar Carp",
+      "regions": [
+        "emerald_shallows"
+      ],
+      "rarity": "common",
+      "size": [
+        25,
+        50
+      ],
+      "value": 13,
+      "baits": [
+        "grub",
+        "worm"
+      ],
+      "time": "day",
+      "weather": "any",
+      "depth": "shallow",
+      "skill": 2,
+      "xp": 7,
+      "icon": "carp",
+      "desc": "Fat, sweet-fleshed, and easy to underestimate."
+    },
+    {
+      "id": "needle_gar",
+      "name": "Needle Gar",
+      "regions": [
+        "emerald_shallows",
+        "ashen_reach"
+      ],
+      "rarity": "uncommon",
+      "size": [
+        55,
+        120
+      ],
+      "value": 32,
+      "baits": [
+        "shiny",
+        "worm"
+      ],
+      "time": "any",
+      "weather": "any",
+      "depth": "mid",
+      "skill": 6,
+      "xp": 16,
+      "icon": "gar",
+      "desc": "A living needle; thread it carefully."
+    },
+    {
+      "id": "puffer",
+      "name": "Puffer",
+      "regions": [
+        "sapphire_reef",
+        "emerald_shallows"
+      ],
+      "rarity": "common",
+      "size": [
+        18,
+        35
+      ],
+      "value": 12,
+      "baits": [
+        "worm"
+      ],
+      "time": "any",
+      "weather": "any",
+      "depth": "shallow",
+      "skill": 2,
+      "xp": 7,
+      "icon": "puffer",
+      "desc": "Inflates with indignation. Chefs inflate with caution."
+    },
+    {
+      "id": "night_squid",
+      "name": "Night Squid",
+      "regions": [
+        "emerald_shallows",
+        "abyssal_deep",
+        "stormbelt"
+      ],
+      "rarity": "uncommon",
+      "size": [
+        40,
+        100
+      ],
+      "value": 48,
+      "baits": [
+        "shiny",
+        "blood"
+      ],
+      "time": "night",
+      "weather": "any",
+      "depth": "deep",
+      "skill": 8,
+      "xp": 24,
+      "icon": "squid",
+      "desc": "Rises at moonrise with ink and appetite."
+    },
+    {
+      "id": "king_crab",
+      "name": "King Crab",
+      "regions": [
+        "frostwake"
+      ],
+      "rarity": "rare",
+      "size": [
+        60,
+        130
+      ],
+      "value": 95,
+      "baits": [
+        "blood",
+        "squid"
+      ],
+      "time": "any",
+      "weather": "any",
+      "depth": "deep",
+      "skill": 11,
+      "xp": 42,
+      "icon": "crab",
+      "desc": "Caught with traps and stubbornness, sold to people with both."
+    },
+    {
+      "id": "sunfish",
+      "name": "Sunfish",
+      "regions": [
+        "emerald_shallows",
+        "sapphire_reef"
+      ],
+      "rarity": "rare",
+      "size": [
+        100,
+        250
+      ],
+      "value": 85,
+      "baits": [
+        "shiny"
+      ],
+      "time": "day",
+      "weather": "clear",
+      "depth": "mid",
+      "skill": 9,
+      "xp": 36,
+      "icon": "sunfish",
+      "desc": "Basks at the surface like it owns the weather."
+    },
+    {
+      "id": "razor_clam",
+      "name": "Razor Clam",
+      "regions": [
+        "sapphire_reef",
+        "emerald_shallows"
+      ],
+      "rarity": "common",
+      "size": [
+        8,
+        16
+      ],
+      "value": 7,
+      "baits": [
+        "none"
+      ],
+      "time": "any",
+      "weather": "clear",
+      "depth": "shallow",
+      "skill": 1,
+      "xp": 4,
+      "icon": "clam",
+      "desc": "Dug, not caught. The patient eat well."
+    },
+    {
+      "id": "pearl_oyster",
+      "name": "Pearl Oyster",
+      "regions": [
+        "sapphire_reef"
+      ],
+      "rarity": "uncommon",
+      "size": [
+        10,
+        20
+      ],
+      "value": 55,
+      "baits": [
+        "none"
+      ],
+      "time": "any",
+      "weather": "any",
+      "depth": "shallow",
+      "skill": 5,
+      "xp": 18,
+      "icon": "oyster",
+      "desc": "Half the treasure of the Reef is simply this, waiting."
+    },
+    {
+      "id": "red_snapper",
+      "name": "Red Snapper",
+      "regions": [
+        "ashen_reach",
+        "emerald_shallows"
+      ],
+      "rarity": "common",
+      "size": [
+        30,
+        60
+      ],
+      "value": 16,
+      "baits": [
+        "worm",
+        "blood"
+      ],
+      "time": "any",
+      "weather": "any",
+      "depth": "mid",
+      "skill": 3,
+      "xp": 9,
+      "icon": "red_snapper",
+      "desc": "The workhorse of every fish stall between here and the Reef."
+    },
+    {
+      "id": "stone_bass",
+      "name": "Stone Bass",
+      "regions": [
+        "ashen_reach",
+        "stormbelt"
+      ],
+      "rarity": "common",
+      "size": [
+        35,
+        70
+      ],
+      "value": 17,
+      "baits": [
+        "worm",
+        "squid"
+      ],
+      "time": "any",
+      "weather": "rain",
+      "depth": "mid",
+      "skill": 4,
+      "xp": 10,
+      "icon": "bass",
+      "desc": "Grey as the rocks it ambushes from."
+    },
+    {
+      "id": "ice_lantern",
+      "name": "Ice Lantern",
+      "regions": [
+        "frostwake"
+      ],
+      "rarity": "rare",
+      "size": [
+        20,
+        40
+      ],
+      "value": 110,
+      "baits": [
+        "shiny"
+      ],
+      "time": "night",
+      "weather": "fog",
+      "depth": "mid",
+      "skill": 14,
+      "xp": 50,
+      "icon": "ice_lantern",
+      "desc": "Glowing blue under the floes; sailors follow it, sailors drown."
+    }
+  ]
+}

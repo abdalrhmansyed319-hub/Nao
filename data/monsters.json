@@ -1,0 +1,57 @@
+{
+  "monsters": [
+    {
+      "id": "fog_serpent",
+      "name": "The Fog Serpent",
+      "region": "frostwake",
+      "trigger": { "weather": ["fog"], "min_day": 6, "min_skill": { "sailing": 6 } },
+      "hp": 400,
+      "damage": 22,
+      "speed": 130,
+      "size": 170,
+      "bounty": 1500,
+      "lore": "Old Tam says it swims the fog the way ships swim water — and that it counts the crews it takes.",
+      "drops": ["relic_shard", "coin_gold"],
+      "encounter_text": "The fog thickens into a wall, and the wall has a spine."
+    },
+    {
+      "id": "cinder_leviathan",
+      "name": "Cinder Leviathan",
+      "region": "ashen_reach",
+      "trigger": { "weather": ["storm"], "min_day": 8, "min_skill": { "combat": 8 } },
+      "hp": 550,
+      "damage": 30,
+      "speed": 110,
+      "size": 210,
+      "bounty": 2400,
+      "lore": "Born when the mountain threw the sea into the sky. It carries the volcano's grudge against everything that floats.",
+      "drops": ["void_shard", "coin_gold", "whalebone"],
+      "encounter_text": "The water ahead is warm, and then it is not water."
+    },
+    {
+      "id": "abyss_maw",
+      "name": "The Maw Below",
+      "region": "abyssal_deep",
+      "trigger": { "weather": ["any"], "min_day": 12, "min_skill": { "diving": 10 } },
+      "hp": 750,
+      "damage": 38,
+      "speed": 95,
+      "size": 260,
+      "bounty": 4000,
+      "lore": "Every chart of the Abyssal Deep has a blank where this should be. The blank has teeth.",
+      "drops": ["crown_broken", "void_shard", "coin_gold"],
+      "encounter_text": "The sounder reads bottom, then reads nothing at all, and the nothing is moving."
+    }
+  ],
+  "whales": [
+    { "id": "blue_whale", "name": "Blue Whale", "hp": 300, "size": 240, "value": 700, "speed": 60, "yield": ["ambergris", "whalebone"], "desc": "The largest thing that has ever lived, by the reckoning of people who have not met the Maw." },
+    { "id": "sperm_whale", "name": "Sperm Whale", "hp": 420, "size": 190, "value": 950, "speed": 75, "yield": ["ambergris", "whalebone", "spermaceti_oil"], "desc": "Squared-off, scarred, and prone to holding grudges against hulls." },
+    { "id": "right_whale", "name": "Slow Right Whale", "hp": 240, "size": 200, "value": 520, "speed": 45, "yield": ["whalebone"], "desc": "Named by hunters for being exactly that. The name has outlived the joke." }
+  ],
+  "whaling": {
+    "required_slot": "harpoon",
+    "range": 340,
+    "cooldown": 1.6,
+    "flee_threshold": 0.35
+  }
+}

@@ -1,0 +1,16 @@
+# Godot editor cache
+.godot/
+
+# export output
+build/
+*.pck
+*.x86_64
+*.exe
+
+# python
+__pycache__/
+*.pyc
+
+# editor junk
+*.tmp
+.DS_Store

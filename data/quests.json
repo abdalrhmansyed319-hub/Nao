@@ -1,0 +1,83 @@
+{
+  "quests": [
+    {
+      "id": "first_voyage",
+      "name": "A Boat Called Mercy",
+      "type": "story",
+      "giver": "port_mercy",
+      "steps": [
+        { "id": "talk_master", "text": "Speak with the Harbormaster at Port Mercy.", "target": "harbormaster_port_mercy" },
+        { "id": "sell_catch", "text": "Catch and sell your first fish at the fishmonger.", "target": "sell_fish", "count": 1 },
+        { "id": "buy_bait", "text": "Buy bait at the general store.", "target": "buy_bait", "count": 1 },
+        { "id": "reach_atoll", "text": "Sail to Coconut Atoll.", "target": "visit_coconut_atoll" },
+        { "id": "return", "text": "Return to Port Mercy and report.", "target": "harbormaster_port_mercy" }
+      ],
+      "reward": { "money": 350, "item": "rod_reed", "xp": { "exploration": 40, "fishing": 20 } },
+      "intro": "Every legend starts with a berth nobody wanted. Take the Penny, catch a living, and show the harbormaster you can read a tide."
+    },
+    {
+      "id": "reef_reads",
+      "name": "Coral Ledger",
+      "type": "trade",
+      "giver": "coral_haven",
+      "steps": [
+        { "id": "deliver_spices", "text": "Deliver 5 Island Spices to Coral Haven.", "target": "deliver", "item": "spices", "count": 5 },
+        { "id": "collect_pearls", "text": "Bring back 3 Lagoon Pearls.", "target": "deliver_back", "item": "pearl", "count": 3 }
+      ],
+      "reward": { "money": 600, "xp": { "trading": 60 } },
+      "intro": "Ojo Fenn wants spice in the Reef and pearls in the city. You are the road between them."
+    },
+    {
+      "id": "leviathan_wake",
+      "name": "The Wake That Keeps Pace",
+      "type": "hunt",
+      "giver": "grey_harbor",
+      "min_day": 6,
+      "steps": [
+        { "id": "hear_rumor", "text": "Hear the Grey Harbor tale of the Fog Serpent.", "target": "rumor_fog_serpent" },
+        { "id": "hunt_serpent", "text": "Slay the Fog Serpent in the Frostwake.", "target": "kill_fog_serpent" },
+        { "id": "claim_bounty", "text": "Return to Grey Harbor for the bounty.", "target": "harbormaster_grey_harbor" }
+      ],
+      "reward": { "money": 1500, "item": "coin_gold", "xp": { "combat": 120, "exploration": 60 } },
+      "intro": "Three crews have seen it. Two came back. The survivor pays in gold for the one who proves it."
+    },
+    {
+      "id": "drowned_archive",
+      "name": "Shelves Under Salt",
+      "type": "explore",
+      "giver": "abyss_gate",
+      "min_day": 5,
+      "steps": [
+        { "id": "get_rumor", "text": "Learn of the Drowned Archive at Abyss Gate.", "target": "rumor_archive" },
+        { "id": "dive_archive", "text": "Dive the Drowned Archive site south of the Shallows.", "target": "dive_drowned_archive" },
+        { "id": "recover_tablet", "text": "Recover a Relic Shard from the sunken halls.", "target": "item_relic_shard" }
+      ],
+      "reward": { "money": 900, "item": "map_master", "xp": { "diving": 100, "exploration": 80 } },
+      "intro": "An island that became a dive. What the tide took, it kept catalogued."
+    },
+    {
+      "id": "crown_fisher",
+      "name": "The Kingfisher's Price",
+      "type": "master",
+      "giver": "port_mercy",
+      "min_day": 10,
+      "min_skill": { "fishing": 15 },
+      "steps": [
+        { "id": "catch_crown", "text": "Catch the Crown Marlin of the Emerald Shallows.", "target": "catch_crown_marlin" },
+        { "id": "display", "text": "Bring it to Port Mercy's fishmonger.", "target": "sell_crown_marlin" }
+      ],
+      "reward": { "money": 2000, "item": "rod_abyssal", "xp": { "fishing": 200 } },
+      "intro": "The monger will buy anything — but he will trade an abyssal rod only for the one fish he has never seen on ice."
+    }
+  ],
+  "titles": [
+    { "infamy": 0, "fame": 0, "name": "Unknown Sailor" },
+    { "infamy": 40, "name": "Wanted: Dead or Afloat" },
+    { "infamy": 100, "name": "Scourge of the Shallows" },
+    { "fame": 40, "name": "Charted Horizon" },
+    { "fame": 100, "name": "Living Legend" },
+    { "trade": 60, "name": "Merchant Prince" },
+    { "fishing": 60, "name": "Thousand-Cast Angler" },
+    { "diving": 60, "name": "Deepwater Ghost" }
+  ]
+}

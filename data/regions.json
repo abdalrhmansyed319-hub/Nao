@@ -1,0 +1,88 @@
+{
+  "regions": [
+    {
+      "id": "emerald_shallows",
+      "name": "The Emerald Shallows",
+      "center": [4300, 6400],
+      "radius": 3400,
+      "water_deep": [0.03, 0.16, 0.24],
+      "water_shallow": [0.10, 0.42, 0.44],
+      "foam": [0.75, 0.95, 0.92],
+      "weather_bias": { "clear": 4, "cloudy": 3, "rain": 2, "storm": 1, "fog": 1 },
+      "danger": 1,
+      "depth": "shallow",
+      "desc": "Warm turquoise water, palm islands and easy currents. Every pirate starts here, and few ever forget it."
+    },
+    {
+      "id": "sapphire_reef",
+      "name": "The Sapphire Reef",
+      "center": [1300, 8400],
+      "radius": 2600,
+      "water_deep": [0.02, 0.14, 0.30],
+      "water_shallow": [0.12, 0.48, 0.62],
+      "foam": [0.85, 0.97, 1.0],
+      "weather_bias": { "clear": 5, "cloudy": 2, "rain": 1, "storm": 1, "fog": 2 },
+      "danger": 2,
+      "depth": "shallow",
+      "desc": "Coral gardens break the surface in pale rings. Rich in shells, pearls and hulls that trusted the charts too much."
+    },
+    {
+      "id": "ashen_reach",
+      "name": "The Ashen Reach",
+      "center": [11700, 7000],
+      "radius": 3000,
+      "water_deep": [0.10, 0.10, 0.14],
+      "water_shallow": [0.32, 0.26, 0.22],
+      "foam": [0.85, 0.80, 0.74],
+      "weather_bias": { "clear": 2, "cloudy": 3, "rain": 2, "storm": 3, "fog": 1 },
+      "danger": 3,
+      "depth": "mid",
+      "desc": "Black sand, warm rain and a volcano that never sleeps. Iron, sulfur and trouble, mined at gunpoint."
+    },
+    {
+      "id": "frostwake",
+      "name": "The Frostwake Expanse",
+      "center": [7400, 900],
+      "radius": 3000,
+      "water_deep": [0.04, 0.10, 0.16],
+      "water_shallow": [0.30, 0.46, 0.52],
+      "foam": [0.92, 0.96, 0.98],
+      "weather_bias": { "clear": 1, "cloudy": 3, "rain": 1, "storm": 2, "fog": 5 },
+      "danger": 3,
+      "depth": "mid",
+      "desc": "Ice fangs and white fog. Whales are fat here, and so are the tales of things that swim beneath the floes."
+    },
+    {
+      "id": "stormbelt",
+      "name": "The Greymane Stormbelt",
+      "center": [10600, 1900],
+      "radius": 2800,
+      "water_deep": [0.05, 0.08, 0.12],
+      "water_shallow": [0.22, 0.30, 0.34],
+      "foam": [0.80, 0.86, 0.88],
+      "weather_bias": { "clear": 1, "cloudy": 2, "rain": 3, "storm": 6, "fog": 2 },
+      "danger": 5,
+      "depth": "mid",
+      "desc": "A belt of permanent gales. Pirates hide here because navies will not follow. Neither will your sanity."
+    },
+    {
+      "id": "abyssal_deep",
+      "name": "The Abyssal Deep",
+      "center": [14300, 10400],
+      "radius": 2600,
+      "water_deep": [0.01, 0.02, 0.06],
+      "water_shallow": [0.05, 0.10, 0.20],
+      "foam": [0.55, 0.65, 0.75],
+      "weather_bias": { "clear": 2, "cloudy": 3, "rain": 2, "storm": 2, "fog": 3 },
+      "danger": 5,
+      "depth": "deep",
+      "desc": "No chart agrees on what is down there. The water stops being water and starts being a door."
+    }
+  ],
+  "seasons": [
+    { "id": "wanderlust", "name": "Season of Wanderlust", "days": 8, "fish_bonus": {}, "weather_shift": { "clear": 1 } },
+    { "id": "monsoon", "name": "Monsoon Season", "days": 8, "fish_bonus": { "storm": 2 }, "weather_shift": { "rain": 2, "storm": 2 } },
+    { "id": "harvest", "name": "Harvest Tides", "days": 8, "fish_bonus": { "all": 1.25 }, "weather_shift": { "clear": 2, "cloudy": 1 } },
+    { "id": "longnight", "name": "The Long Night", "days": 8, "fish_bonus": { "night": 1.5 }, "weather_shift": { "fog": 2, "storm": 1 } }
+  ]
+}

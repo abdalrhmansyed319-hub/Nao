@@ -1,0 +1,405 @@
+{
+  "goods": [
+    {
+      "id": "salt",
+      "name": "Sea Salt",
+      "base": 5,
+      "cat": "provision",
+      "desc": "Preserves fish, wounds and secrets."
+    },
+    {
+      "id": "timber",
+      "name": "Hardwood Timber",
+      "base": 9,
+      "cat": "material",
+      "desc": "Ship-grade plankwood. Every port wants it, none grows enough."
+    },
+    {
+      "id": "iron",
+      "name": "Iron Ingots",
+      "base": 16,
+      "cat": "material",
+      "desc": "Cannon balls, anchors and honest weight."
+    },
+    {
+      "id": "coal",
+      "name": "Black Coal",
+      "base": 12,
+      "cat": "material",
+      "desc": "Forges run on it; so do ambitions."
+    },
+    {
+      "id": "spices",
+      "name": "Island Spices",
+      "base": 28,
+      "cat": "luxury",
+      "desc": "Pepper, clove and nutmeg. Worth more than steel by weight."
+    },
+    {
+      "id": "sugar",
+      "name": "Raw Sugar",
+      "base": 18,
+      "cat": "luxury",
+      "desc": "White gold with a short shelf life and a long memory."
+    },
+    {
+      "id": "rum",
+      "name": "Barrel Rum",
+      "base": 24,
+      "cat": "luxury",
+      "desc": "Currency of taverns, curealls of surgeons."
+    },
+    {
+      "id": "tea",
+      "name": "Pressed Tea",
+      "base": 32,
+      "cat": "luxury",
+      "desc": "Compresses to nothing; expands to an empire's argument."
+    },
+    {
+      "id": "tobacco",
+      "name": "Dry Tobacco",
+      "base": 26,
+      "cat": "luxury",
+      "desc": "Traded by the rope, taxed by the crown, hidden by everyone."
+    },
+    {
+      "id": "cloth",
+      "name": "Woven Cloth",
+      "base": 14,
+      "cat": "material",
+      "desc": "Sails, shirts and the thin line between them."
+    },
+    {
+      "id": "rope",
+      "name": "Ship Rope",
+      "base": 11,
+      "cat": "material",
+      "desc": "Good rope is the difference between a mast and a spear."
+    },
+    {
+      "id": "medicine",
+      "name": "Sickbay Kit",
+      "base": 34,
+      "cat": "provision",
+      "desc": "Fever bark, needle, thread and optimism."
+    },
+    {
+      "id": "gunpowder",
+      "name": "Powder Keg",
+      "base": 45,
+      "cat": "war",
+      "desc": "Keep it dry. Keep it feared."
+    },
+    {
+      "id": "shot",
+      "name": "Cannon Shot",
+      "base": 30,
+      "cat": "war",
+      "desc": "Iron arguments for ships that will not listen."
+    },
+    {
+      "id": "pearl",
+      "name": "Lagoon Pearl",
+      "base": 90,
+      "cat": "treasure",
+      "desc": "Found in oysters and in the pockets of widows."
+    },
+    {
+      "id": "coral_pink",
+      "name": "Rose Coral",
+      "base": 70,
+      "cat": "treasure",
+      "desc": "Carved by the reef, sold by the greedy."
+    },
+    {
+      "id": "ambergris",
+      "name": "Ambergris",
+      "base": 140,
+      "cat": "treasure",
+      "desc": "Whale-found perfume gold. Yes, really."
+    },
+    {
+      "id": "whalebone",
+      "name": "Whalebone",
+      "base": 60,
+      "cat": "material",
+      "desc": "Flexible as steel, grim as its origin."
+    },
+    {
+      "id": "fish_oil",
+      "name": "Lamp Oil",
+      "base": 20,
+      "cat": "provision",
+      "desc": "Keeps lighthouses lying convincingly."
+    },
+    {
+      "id": "hardtack",
+      "name": "Hardtack",
+      "base": 6,
+      "cat": "provision",
+      "desc": "Biscuit by law, building material by practice."
+    },
+    {
+      "id": "fruit",
+      "name": "Fresh Fruit",
+      "base": 12,
+      "cat": "provision",
+      "desc": "Scurvy's nemesis and a sailor's luxury."
+    },
+    {
+      "id": "cooked_fish",
+      "name": "Grilled Catch",
+      "base": 15,
+      "cat": "provision",
+      "desc": "Crew morale, fried golden."
+    },
+    {
+      "id": "coin_silver",
+      "name": "Silver Pieces",
+      "base": 50,
+      "cat": "treasure",
+      "desc": "Old mint, older hands."
+    },
+    {
+      "id": "coin_gold",
+      "name": "Gold Doubloons",
+      "base": 120,
+      "cat": "treasure",
+      "desc": "The reason the sea has so many graves."
+    },
+    {
+      "id": "relic_shard",
+      "name": "Relic Shard",
+      "base": 200,
+      "cat": "treasure",
+      "desc": "Pottery of a civilization nobody names the same way twice."
+    },
+    {
+      "id": "idol_bone",
+      "name": "Bone Idol",
+      "base": 260,
+      "cat": "treasure",
+      "desc": "It faces the door of whatever room you keep it in."
+    },
+    {
+      "id": "crown_broken",
+      "name": "Broken Crown",
+      "base": 400,
+      "cat": "treasure",
+      "desc": "Two kings, one ending, no receipts."
+    },
+    {
+      "id": "void_shard",
+      "name": "Void Shard",
+      "base": 500,
+      "cat": "treasure",
+      "desc": "Cold in a way that ignores the air around it."
+    },
+    {
+      "id": "captains_log",
+      "name": "Salt-Worn Log",
+      "base": 80,
+      "cat": "lore",
+      "desc": "Half of it is coordinates. Half of it is regret."
+    },
+    {
+      "id": "old_chart",
+      "name": "Old Chart",
+      "base": 60,
+      "cat": "lore",
+      "desc": "Someone's coastline, drawn with someone else's confidence."
+    },
+    {
+      "id": "message_bottle",
+      "name": "Message in a Bottle",
+      "base": 35,
+      "cat": "lore",
+      "desc": "The sea's postal service. Deliverable, occasionally."
+    }
+  ],
+  "equipment": [
+    {
+      "id": "rod_spruce",
+      "name": "Spruce Rod",
+      "slot": "rod",
+      "price": 60,
+      "power": 1.0,
+      "desc": "Your first real rod. Bends like a willow, lands like a promise."
+    },
+    {
+      "id": "rod_reed",
+      "name": "Reed Rod",
+      "slot": "rod",
+      "price": 240,
+      "power": 1.5,
+      "desc": "Jointed reed; enough backbone for reef fish."
+    },
+    {
+      "id": "rod_blackwood",
+      "name": "Blackwood Rod",
+      "slot": "rod",
+      "price": 750,
+      "power": 2.2,
+      "desc": "Heavy, balanced, and older than your ship."
+    },
+    {
+      "id": "rod_abyssal",
+      "name": "Abyssal Rod",
+      "slot": "rod",
+      "price": 2200,
+      "power": 3.2,
+      "desc": "Built for things that fight from below the map."
+    },
+    {
+      "id": "harpoon",
+      "name": "Whale Harpoon",
+      "slot": "tool",
+      "price": 400,
+      "power": 1.0,
+      "desc": "For leviathans. Line, barb, and a prayer to the cook."
+    },
+    {
+      "id": "harpoon_heavy",
+      "name": "Heavy Harpoon",
+      "slot": "tool",
+      "price": 1400,
+      "power": 2.0,
+      "desc": "Whaling is not fishing; this is the difference."
+    },
+    {
+      "id": "diving_bell",
+      "name": "Diving Gear",
+      "slot": "tool",
+      "price": 500,
+      "power": 1.0,
+      "desc": "Hose, helmet, hope. Depth limit 40 fathoms."
+    },
+    {
+      "id": "diving_deep",
+      "name": "Deep Diving Rig",
+      "slot": "tool",
+      "price": 1800,
+      "power": 2.0,
+      "desc": "Brass, weights and a valve that must never jam. Depth limit 80."
+    },
+    {
+      "id": "telescope",
+      "name": "Brass Telescope",
+      "slot": "tool",
+      "price": 180,
+      "power": 1.0,
+      "desc": "Ships become decisions before they become problems."
+    },
+    {
+      "id": "compass_fine",
+      "name": "Fine Compass",
+      "slot": "tool",
+      "price": 260,
+      "power": 1.0,
+      "desc": "Points north, mostly; points at lies, always."
+    },
+    {
+      "id": "cutlass",
+      "name": "Cutlass",
+      "slot": "weapon",
+      "price": 90,
+      "power": 1.0,
+      "desc": "Short, ugly, and friendly at boarding distance."
+    },
+    {
+      "id": "pistol",
+      "name": "Flintlock Pistol",
+      "slot": "weapon",
+      "price": 160,
+      "power": 1.0,
+      "desc": "One shot, then it is an expensive club."
+    },
+    {
+      "id": "map_basic",
+      "name": "Coastal Charts",
+      "slot": "nav",
+      "price": 200,
+      "power": 1.0,
+      "desc": "Island names within a day's sail of port."
+    },
+    {
+      "id": "map_master",
+      "name": "Master Charts",
+      "slot": "nav",
+      "price": 900,
+      "power": 2.0,
+      "desc": "The whole sea, minus the parts that lie."
+    },
+    {
+      "id": "lantern_oil",
+      "name": "Storm Lantern",
+      "slot": "tool",
+      "price": 70,
+      "power": 1.0,
+      "desc": "Dive light and cabin comfort in one."
+    }
+  ],
+  "treasure_maps": [
+    {
+      "id": "map_shallows_cache",
+      "name": "Water-Stained Map",
+      "reward_money": 600,
+      "dig": [
+        3900,
+        6900
+      ],
+      "requires": null,
+      "desc": "An X where the sandbar bends. Someone dug once and was interrupted."
+    },
+    {
+      "id": "map_reef_hoard",
+      "name": "Coral-Scrawled Chart",
+      "reward_item": "idol_bone",
+      "reward_money": 300,
+      "dig": [
+        2100,
+        9100
+      ],
+      "requires": "old_chart",
+      "desc": "Three coral heads, one shadow, one hole deep enough for a conscience."
+    },
+    {
+      "id": "map_volcano_vault",
+      "name": "Ash-Flaked Sheet",
+      "reward_item": "crown_broken",
+      "reward_money": 800,
+      "dig": [
+        11750,
+        5950
+      ],
+      "requires": null,
+      "desc": "Drawn in something that was ink when the mountain last coughed."
+    },
+    {
+      "id": "map_frost_trove",
+      "name": "Frozen Vellum",
+      "reward_item": "coin_gold",
+      "reward_money": 1200,
+      "dig": [
+        7050,
+        1650
+      ],
+      "requires": "map_master",
+      "desc": "The coordinates only read warm. Hold it near a fire to see why."
+    },
+    {
+      "id": "map_grey_mutiny",
+      "name": "Mutineer's Scrap",
+      "reward_item": "captains_log",
+      "reward_money": 1500,
+      "dig": [
+        11250,
+        2350
+      ],
+      "requires": null,
+      "desc": "Grey Harbor's dead keep their share of the takings. Someone wants it back."
+    }
+  ],
+  "consumables_note": "fish are separate dynamic items; see fish.json"
+}

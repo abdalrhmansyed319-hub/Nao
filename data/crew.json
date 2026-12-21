@@ -1,0 +1,35 @@
+{
+  "crew": [
+    { "id": "mara", "name": "Mara Vex", "role": "navigator", "skill": 4, "wage": 28, "personality": "quiet", "quote": "Wind is a language. Most crews shout at it.", "bonus": { "wind": 0.08 }, "recruit_cost": 120, "hometown": "port_mercy", "desc": "Ex-navy chartmaker who left after disagreeing with a map order." },
+    { "id": "bosun_piet", "name": "Piet 'Rope-Eye'", "role": "sailor", "skill": 5, "wage": 22, "personality": "jovial", "quote": "Loose knots cost teeth.", "bonus": { "turn": 0.10 }, "recruit_cost": 90, "hometown": "coconut_atoll", "desc": "Has retied the rigging of half the Shallows, drunk and sober." },
+    { "id": "gunning_omas", "name": "Omas Kade", "role": "gunner", "skill": 6, "wage": 35, "personality": "grim", "quote": "I don't miss. I conserve.", "bonus": { "damage": 0.14 }, "recruit_cost": 220, "hometown": "ember_isle", "desc": "Fired the fort's salute at his own wedding. The bride flinched; he did not." },
+    { "id": "carpenter_sol", "name": "Sol Ambrose", "role": "carpenter", "skill": 5, "wage": 30, "personality": "patient", "quote": "A hole is just a door you didn't plan.", "bonus": { "repair": 0.20 }, "recruit_cost": 160, "hometown": "merchants_rest", "desc": "Built three ships and one coffin, all for the same captain." },
+    { "id": "fisher_lyn", "name": "Lyn Shallows", "role": "fisherman", "skill": 7, "wage": 32, "personality": "taciturn", "quote": "The sea tells me where. You just hold the line.", "bonus": { "fishing": 0.18 }, "recruit_cost": 200, "hometown": "shell_keys", "desc": "Landed a fish her grandfather swore was a myth. She sold it and kept the story." },
+    { "id": "diver_ash", "name": "Ash Marrow", "role": "diver", "skill": 6, "wage": 36, "personality": "reckless", "quote": "Deep is only far when you're in a hurry.", "bonus": { "oxygen": 0.25 }, "recruit_cost": 240, "hometown": "coral_haven", "desc": "Salvager with a bent helmet and an unbothered attitude to pressure." },
+    { "id": "cook_beatrix", "name": "Beatrix Salt", "role": "cook", "skill": 5, "wage": 26, "personality": "loud", "quote": "Mutiny begins with bad biscuit.", "bonus": { "morale": 0.15 }, "recruit_cost": 140, "hometown": "grey_harbor", "desc": "Fed three pirate crews; two of them still write to her." },
+    { "id": "doc_ives", "name": "Dr. Ives", "role": "doctor", "skill": 6, "wage": 40, "personality": "dry", "quote": "I'll patch the hull if you patch the crew.", "bonus": { "heal": 0.25 }, "recruit_cost": 300, "hometown": "merchants_rest", "desc": "Struck off two colleges, hired by four fleets." },
+    { "id": "merchant_ojo", "name": "Ojo Fenn", "role": "merchant", "skill": 6, "wage": 34, "personality": "slick", "quote": "Everything has a price. Everything has two.", "bonus": { "trade": 0.12 }, "recruit_cost": 260, "hometown": "coral_haven", "desc": "Once sold the same crate to three buyers on the same dock." },
+    { "id": "quartermaster_hess", "name": "Hess Varda", "role": "quartermaster", "skill": 7, "wage": 38, "personality": "precise", "quote": "Wages paid is a sail that never frays.", "bonus": { "wages": -0.20 }, "recruit_cost": 320, "hometown": "grey_harbor", "desc": "Keeps ledgers so clean the ink looks printed." },
+    { "id": "lookout_sable", "name": "Sable", "role": "lookout", "skill": 5, "wage": 24, "personality": "nervous", "quote": "Sail on the horizon. Or a cloud. Or my nerves.", "bonus": { "sight": 0.30 }, "recruit_cost": 130, "hometown": "frostholm", "desc": "Sees everything, admits to most of it." },
+    { "id": "gunner_twin", "name": "Rook & Rell", "role": "gunner", "skill": 4, "wage": 40, "personality": "competitive", "quote": "He loads, I aim. He aims, I load faster.", "bonus": { "reload": 0.20 }, "recruit_cost": 200, "hometown": "cinder_port", "desc": "Twins who share one eye for smoke and two grudges." },
+    { "id": "navigator_vet", "name": "Old Tam", "role": "navigator", "skill": 8, "wage": 50, "personality": "superstitious", "quote": "No green sails after sunset. I don't make the rules.", "bonus": { "wind": 0.16, "sight": 0.10 }, "recruit_cost": 480, "hometown": "frostholm", "desc": "Sailed with a man who claims to have seen the Fog Serpent and never sailed with him again." },
+    { "id": "sailor_green", "name": "Pip", "role": "sailor", "skill": 2, "wage": 14, "personality": "eager", "quote": "First voyage! Is it always this wet?", "bonus": { "turn": 0.04 }, "recruit_cost": 40, "hometown": "port_mercy", "desc": "Green as the Shallows and twice as loud." },
+    { "id": "carpenter_iron", "name": "Yara Bolt", "role": "carpenter", "skill": 8, "wage": 46, "personality": "blunt", "quote": "I fix ships. I don't fix captains.", "bonus": { "repair": 0.35, "hull": 0.05 }, "recruit_cost": 460, "hometown": "ember_isle", "desc": "Patched a frigate under fire and billed the navy afterward." },
+    { "id": "dive_vet", "name": "Mother Reef", "role": "diver", "skill": 9, "wage": 55, "personality": "serene", "quote": "The deep isn't hungry. It's just patient.", "bonus": { "oxygen": 0.40, "dive_loot": 0.15 }, "recruit_cost": 600, "hometown": "abyss_gate", "desc": "The only salvager of the Abyss Gate who keeps coming back with all her fingers." }
+  ],
+  "roles": {
+    "navigator": { "label": "Navigator", "desc": "Reads wind and water. Improves speed and event foresight." },
+    "sailor": { "label": "Sailor", "desc": "Works the lines. Improves handling and turn rate." },
+    "gunner": { "label": "Gunner", "desc": "Broadsides with intent. Improves cannon damage." },
+    "carpenter": { "label": "Carpenter", "desc": "Patches while you sail. Improves repair and hull." },
+    "fisherman": { "label": "Fisherman", "desc": "Reads the bite. Improves catches." },
+    "diver": { "label": "Diver", "desc": "Comfortable below. Improves oxygen and salvage." },
+    "cook": { "label": "Cook", "desc": "Keeps morale fed. Slows wear on the crew." },
+    "doctor": { "label": "Doctor", "desc": "Mends after battle. Speeds recovery in port." },
+    "merchant": { "label": "Trader", "desc": "Knows the spread. Improves buy/sell prices." },
+    "quartermaster": { "label": "Quartermaster", "desc": "Keeps the purse. Reduces wages." },
+    "lookout": { "label": "Lookout", "desc": "Eyes on the horizon. Extends event and enemy detection." }
+  },
+  "wage_day": 7,
+  "morale_start": 70
+}

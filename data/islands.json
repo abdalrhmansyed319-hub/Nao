@@ -1,0 +1,387 @@
+{
+ "islands": [
+  {
+   "id": "port_mercy",
+   "name": "Port Mercy",
+   "region": "emerald_shallows",
+   "pos": [
+    3200,
+    6200
+   ],
+   "size": 900,
+   "biome": "town",
+   "seed": 101,
+   "capital": true,
+   "desc": "The first port most wanderers ever see: whitewashed houses, a crooked lighthouse and a shipyard that will sell you anything if you can pay.",
+   "shops": [
+    "fishmonger",
+    "general",
+    "shipyard",
+    "tavern"
+   ],
+   "landmarks": [
+    "lighthouse",
+    "market",
+    "shipyard"
+   ],
+   "safe": true
+  },
+  {
+   "id": "coconut_atoll",
+   "name": "Coconut Atoll",
+   "region": "emerald_shallows",
+   "pos": [
+    5600,
+    8200
+   ],
+   "size": 520,
+   "biome": "tropical",
+   "seed": 102,
+   "desc": "A ring of sand and palms where the fishing is honest and the villagers trade stories for rum.",
+   "shops": [
+    "fishmonger",
+    "general",
+    "tavern"
+   ],
+   "landmarks": [
+    "pier"
+   ],
+   "safe": true
+  },
+  {
+   "id": "jungle_crown",
+   "name": "Jungle Crown",
+   "region": "emerald_shallows",
+   "pos": [
+    4400,
+    4400
+   ],
+   "size": 760,
+   "biome": "jungle",
+   "seed": 103,
+   "desc": "Green to the horizon. Somewhere under the canopy sit ruins older than any flag that has ever flown over them.",
+   "shops": [
+    "general"
+   ],
+   "landmarks": [
+    "ruins",
+    "waterfall"
+   ],
+   "safe": false
+  },
+  {
+   "id": "merchants_rest",
+   "name": "Merchants' Rest",
+   "region": "emerald_shallows",
+   "pos": [
+    7800,
+    4800
+   ],
+   "size": 980,
+   "biome": "city",
+   "seed": 104,
+   "desc": "The great neutral emporium. Every flag is welcome and every price is negotiable, provided you are not holding a blade.",
+   "shops": [
+    "fishmonger",
+    "general",
+    "shipyard",
+    "tavern",
+    "auction"
+   ],
+   "landmarks": [
+    "market",
+    "warehouse",
+    "bank"
+   ],
+   "safe": true
+  },
+  {
+   "id": "coral_haven",
+   "name": "Coral Haven",
+   "region": "sapphire_reef",
+   "pos": [
+    1600,
+    8600
+   ],
+   "size": 700,
+   "biome": "reef",
+   "seed": 105,
+   "desc": "Half market, half rumor mill. If a thing exists, it can be bought here; if it cannot, someone will lie about it convincingly.",
+   "shops": [
+    "general",
+    "tavern",
+    "blackmarket"
+   ],
+   "landmarks": [
+    "market",
+    "divers_hut"
+   ],
+   "safe": false
+  },
+  {
+   "id": "shell_keys",
+   "name": "The Shell Keys",
+   "region": "sapphire_reef",
+   "pos": [
+    900,
+    6800
+   ],
+   "size": 430,
+   "biome": "beach",
+   "seed": 106,
+   "desc": "Tiny, bright and half-submerged. Beachcombers swear the tide gives up a different treasure every season.",
+   "shops": [
+    "fishmonger"
+   ],
+   "landmarks": [
+    "pier"
+   ],
+   "safe": true
+  },
+  {
+   "id": "ember_isle",
+   "name": "Ember Isle",
+   "region": "ashen_reach",
+   "pos": [
+    11200,
+    6400
+   ],
+   "size": 820,
+   "biome": "volcanic",
+   "seed": 107,
+   "desc": "The mountain breathes ash over a fort built from its own slag. Cannons here are old, heavy and well-kept.",
+   "shops": [
+    "general",
+    "shipyard",
+    "tavern"
+   ],
+   "landmarks": [
+    "fort",
+    "mine"
+   ],
+   "safe": false
+  },
+  {
+   "id": "cinder_port",
+   "name": "Cinder Port",
+   "region": "ashen_reach",
+   "pos": [
+    12600,
+    8200
+   ],
+   "size": 660,
+   "biome": "volcanic",
+   "seed": 108,
+   "desc": "Miners, smiths and a dock stained black. The iron that arms half the world is loaded here at night.",
+   "shops": [
+    "general",
+    "shipyard",
+    "fishmonger"
+   ],
+   "landmarks": [
+    "mine",
+    "forge"
+   ],
+   "safe": false
+  },
+  {
+   "id": "frostholm",
+   "name": "Frostholm",
+   "region": "frostwake",
+   "pos": [
+    7600,
+    900
+   ],
+   "size": 740,
+   "biome": "arctic",
+   "seed": 109,
+   "desc": "A whaling town of tarred timber and smoke. The harbourmasters here respect only two things: harpoons and nerve.",
+   "shops": [
+    "fishmonger",
+    "general",
+    "tavern",
+    "shipyard"
+   ],
+   "landmarks": [
+    "whaling_dock",
+    "snow_camp"
+   ],
+   "safe": true
+  },
+  {
+   "id": "grey_harbor",
+   "name": "Grey Harbor",
+   "region": "stormbelt",
+   "pos": [
+    10800,
+    1800
+   ],
+   "size": 780,
+   "biome": "pirate",
+   "seed": 110,
+   "desc": "A pirate haven carved into black cliffs. No navy chart shows it, and the ones who found it by accident do not leave.",
+   "shops": [
+    "blackmarket",
+    "tavern",
+    "shipyard",
+    "general"
+   ],
+   "landmarks": [
+    "hideout",
+    "market"
+   ],
+   "safe": false
+  },
+  {
+   "id": "abyss_gate",
+   "name": "Abyss Gate",
+   "region": "abyssal_deep",
+   "pos": [
+    14400,
+    10400
+   ],
+   "size": 620,
+   "biome": "ruins",
+   "seed": 111,
+   "desc": "A broken ring of stone standing in water too dark to sound. Whatever it once gated, some of it still answers.",
+   "shops": [
+    "tavern"
+   ],
+   "landmarks": [
+    "archive_ruins",
+    "obelisk"
+   ],
+   "safe": false
+  },
+  {
+   "id": "drowned_archive",
+   "name": "The Drowned Archive",
+   "region": "emerald_shallows",
+   "pos": [
+    6800,
+    10400
+   ],
+   "size": 560,
+   "biome": "sunken",
+   "seed": 112,
+   "dive_only": true,
+   "desc": "Once an island, now a dive. Shelves of petrified tablets still line halls where the barracuda keep the ledgers.",
+   "shops": [],
+   "landmarks": [
+    "sunken_hall"
+   ],
+   "safe": false
+  }
+ ],
+ "dive_sites": [
+  {
+   "id": "wreck_gallows",
+   "pos": [
+    4900,
+    7300
+   ],
+   "region": "emerald_shallows",
+   "depth": 30,
+   "loot": [
+    "pearl",
+    "spices",
+    "coin_silver",
+    "relic_shard"
+   ],
+   "desc": "A merchant brig that ran dark in a squall. Its hold never opened."
+  },
+  {
+   "id": "wreck_severn",
+   "pos": [
+    10100,
+    3400
+   ],
+   "region": "stormbelt",
+   "depth": 45,
+   "loot": [
+    "gunpowder",
+    "rum",
+    "coin_gold",
+    "captains_log"
+   ],
+   "desc": "Grey Harbor's prize. Salvagers argue about it in taverns and shoot each other over it at sea."
+  },
+  {
+   "id": "reef_altar",
+   "pos": [
+    1900,
+    7700
+   ],
+   "region": "sapphire_reef",
+   "depth": 22,
+   "loot": [
+    "coral_pink",
+    "pearl",
+    "idol_bone"
+   ],
+   "desc": "A coral altar offerings were made to, until the offerings started being people."
+  },
+  {
+   "id": "ice_grave",
+   "pos": [
+    6400,
+    1500
+   ],
+   "region": "frostwake",
+   "depth": 50,
+   "loot": [
+    "whalebone",
+    "ambergris",
+    "coin_gold"
+   ],
+   "desc": "A whaler frozen mid-sink, still rigged, still waiting for a crew."
+  },
+  {
+   "id": "abyss_maw",
+   "pos": [
+    14900,
+    11200
+   ],
+   "region": "abyssal_deep",
+   "depth": 70,
+   "loot": [
+    "void_shard",
+    "relic_shard",
+    "crown_broken"
+   ],
+   "desc": "The deepest sounding anyone has returned from. The soundings that did not return are longer."
+  },
+  {
+   "id": "ashen_hulk",
+   "pos": [
+    12100,
+    6900
+   ],
+   "region": "ashen_reach",
+   "depth": 38,
+   "loot": [
+    "iron",
+    "coal",
+    "coin_silver",
+    "captains_log"
+   ],
+   "desc": "A warship that outran the volcano but not the tide of hot stone behind it."
+  },
+  {
+   "id": "drowned_archive",
+   "pos": [
+    6800,
+    10400
+   ],
+   "region": "emerald_shallows",
+   "depth": 45,
+   "loot": [
+    "relic_shard",
+    "coin_silver",
+    "old_chart",
+    "idol_bone"
+   ],
+   "desc": "Once an island, now a dive. Petrified tablets still line the halls where the tide keeps its catalogue."
+  }
+ ]
+}
