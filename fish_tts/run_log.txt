@@ -1,0 +1,3 @@
+Script: 6908 chars / 4 chunks (max 2000/call)
+Validating API key and voice model ...
+::error::Fish Audio returned HTTP 402: {"status":402,"message":"Insufficient API credit for this model. For text-to-speech you can generate for free right now with the model s2.1-pro-free (send the header `model: s2.1-pro-free`). To use paid models, add API credit at https://fish.audio/app/developers/billing (API credit is separate from your subscription credits). Pricing and models: https://docs.fish.audio/developer-guide/models-prici
