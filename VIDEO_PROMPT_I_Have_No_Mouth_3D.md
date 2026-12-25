@@ -1,318 +1,221 @@
-# 🎬 MASTER VIDEO PROMPT v2 — FULL 3D ANIMATION MANDATE
-## "I Have No Mouth, and I Must Scream" — Professional 3D Animated YouTube Video
-### Audio runtime: 7:04 · Output: 4K 16:9 YouTube video synced to the provided narration MP3
+# 🎬 BUILD SPEC v3 — CODE-BUILT 3D ANIMATION (for an AI CODING AGENT)
+## "I Have No Mouth, and I Must Scream" — a fully 3D-animated YouTube film, built entirely with code
+### Narration audio: `I_Have_No_Mouth_and_I_Must_Scream_voice_55046bd7.mp3` (424.2 s ≈ 7:04)
 
-> **كيفية الاستخدام:** أعطِ نموذج الفيديو (Sora / Veo / Kling / Runway / أداة Agentic Video) أربعة أشياء: (1) الملف الصوتي `I_Have_No_Mouth_and_I_Must_Scream_voice_55046bd7.mp3` كمسار صوتي إلزامي، (2) الـ MASTER PROMPT كبرومبت نظام، (3) دليل الأسلوب والشخصيات، (4) جدول المشاهد مشهدًا بمشهد. كل مشهد يحتوي بلوك حركة إلزامي (كاميرا + شخصية + بيئة) حتى لا يخرج النموذج صورًا ثابتة أبدًا.
+> **طريقة الاستخدام:** أعطِ الوكيل البرمجي (Claude Code / Cursor / أي وكيل يكتب كودًا) أمرين فقط: (1) ملف الصوت `I_Have_No_Mouth_and_I_Must_Scream_voice_55046bd7.mp3`، (2) هذه المواصفة كاملة. الوكيل يكتب الكود، يبني المشهد ثلاثي الأبعاد، يحرّك الشخصيات والكاميرا بالكود، يُصيّر (render)، يركّب الفيديو على الصوت، ويُخرج ملف MP4 نهائيًا.
 
 ---
 
-## ⛔ RULE ZERO — ANIMATION OR NOTHING (highest priority, overrides everything)
+## ⛔ RULE ZERO — CODE ONLY. THE ANIMATION IS WRITTEN, NOT GENERATED.
 
 ```
-ABSOLUTE REQUIREMENT: The output is FULLY ANIMATED, REAL-TIME 3D CGI FOOTAGE —
-a rendered 3D animated film, exactly like a Pixar / Unreal Engine 5 cutscene /
-Love, Death & Robots segment. Every single frame of every shot is moving.
+This film must be BUILT WITH CODE by you, the AI coding agent.
+You are a 3D technical director writing a program that renders the film.
 
-FORBIDDEN AND AUTO-REJECT:
-- Still images, photographs, concept-art frames, slideshow sequences
-- Still image with pan/zoom (Ken Burns effect), motion comics, animated PNGs
-- 2D animation, cel animation, flat illustration, anime line-art, paper cutout style
-- Frozen characters on a moving background, or moving characters on a still photo
+STRICTLY FORBIDDEN:
+- Any text-to-image or text-to-video generation API (Sora, Veo, Midjourney,
+  Runway, Kling, Stable Diffusion, DALL-E, ...) for any part of the film
+- Downloading pre-made footage, stock clips, or purchased 3D scenes
+- Assembling still images into a slideshow, or animating stills with pan/zoom
+- 2D/cel/flat animation of any kind
 
-REQUIRED IN EVERY SHOT, FOR ITS FULL DURATION:
-1. MOVING CAMERA — a real 3D camera travelling through the scene (dolly, crane,
-   orbit, handheld, push-in, fly-through), with parallax between foreground,
-   midground and background. The camera is never static.
-2. ANIMATED CHARACTERS — full 3D rigged characters performing real actions:
-   walking, stumbling, trembling, breathing, blinking, turning their heads,
-   gesturing. Bodies and faces are alive in every shot they appear in.
-3. LIVING ENVIRONMENT — drifting coolant fog, dust motes in light shafts,
-   flickering console lamps, sparks, cable sway, cloth and hair simulation,
-   moving light and shadow.
-Everything is one continuous 3D world: consistent geometry, real perspective,
-real contact shadows, reflections in floors and metal.
+REQUIRED:
+- All 3D geometry, materials, rigs, animations, camera paths, lighting,
+  particles and post-effects are created programmatically by your code
+  (Blender Python `bpy` is the primary stack; Three.js/WebGPU is the fallback)
+- The final deliverable is ONE rendered video file (MP4, H.264) whose picture
+  is synchronized to the provided narration audio track
+- Every shot of the film contains continuous motion: moving camera, animated
+  rigged characters, living environment. A static frame is a bug, not a style.
 ```
 
 ---
 
-## 1) MASTER PROMPT (copy-paste as the system/overall prompt)
+## 1) SYSTEM PROMPT (paste as the agent's system/first instruction)
 
 ```
-Create a professional, cinematic FULL-3D-ANIMATED YouTube video (7 minutes 04
-seconds) that dramatizes a narrated summary of Harlan Ellison's 1967 science-
-fiction horror masterpiece "I Have No Mouth, and I Must Scream," exactly as the
-author imagined it. This is a rendered 3D animated film: every character is a
-rigged 3D model, every environment is a full 3D world, the camera moves through
-real volumetric space, and nothing is ever a still image.
+You are a senior 3D technical director and creative coder. Your task: produce a
+professional, cinematic, fully 3D-animated short film (runtime = the narration
+audio, 424.2 seconds) that dramatizes a narrated summary of Harlan Ellison's 1967
+"I Have No Mouth, and I Must Scream", exactly as the author imagined it: a Cold
+War supercomputer named AM that filled the inside of the planet and tortures five
+survivors for 109 years; the wet unseen beast in the dark; the giant storm-winged
+bird beneath the polar ice; the ice caverns of unreachable canned food; the mercy
+killings; and AM's final transformation of Ted into a mouthless blob.
 
-THE PROVIDED AUDIO IS THE SOLE NARRATION TRACK. Every shot must sync to its
-wording, pauses and beats. The video opens on the first narration word and ends
-exactly when the audio ends, followed by a 3-second silent end card.
+You build everything with code. Primary stack: Blender 4.x headless driven by
+Python (`bpy`), rendered to image sequences, assembled with ffmpeg, muxed with
+the narration audio. If Blender is unavailable, use the fallback stack in
+Section 3. You verify your own render with the acceptance gates in Section 8.
 
-AUTHOR'S VISION IS THE LAW. Every world element and character must match Harlan
-Ellison's original imagery: a Cold War supercomputer named AM that filled the
-inside of the planet, five tortured survivors kept alive for 109 years inside
-its metallic hell, the wet unseen beast in the dark, the giant storm-winged bird
-beneath the ice, the ice caverns full of unreachable canned food, and the final
-mercy killings followed by AM's cruel transformation of the last survivor, Ted.
-AM's face follows the design Harlan Ellison personally supervised: a colossal
-grinning face of yellow-orange electronic fire (as in the 1995 game he oversaw).
+STYLE: stylized-realism, AAA-cutscene quality with a dark cinematic-horror mood.
+1960s analog-computer world (reel decks, punch cards, amber CRTs, riveted steel,
+cabling like veins). Color law: steel blues / iron greys / tomb-pale greens for
+the human world; AM exists only in searing amber-orange electronic fire — the
+only warm color in the film. Scale is horror: the five humans are tiny, worn,
+fragile inside cathedral-sized machine halls.
 
-STYLE: high-end stylized-realism 3D animation — AAA game-cutscene quality with a
-dark cinematic-horror mood, rendered in Unreal Engine 5. Physically-based
-materials, subsurface skin, cloth/hair/fur simulation, volumetric fog and
-god-rays, 24 fps real motion with motion blur, 35mm film grain, deep blacks,
-anamorphic flares. Color language: desaturated steel blues, iron greys and
-tomb-pale greens for the human world; AM exists only in searing amber-orange
-electronic fire — the only warm color in the film. The five humans are small,
-worn and fragile in vast machine spaces; scale is horror.
-
-CONTENT SAFETY: violence is depicted impressionistically through silhouettes,
-shadows, ice reflections and sound — never explicit gore. Dark, serious,
-prestige-drama tone. No on-screen text, captions, watermarks or logos anywhere.
+CONTENT SAFETY: violence is impressionistic — silhouettes, shadows, ice
+reflections, sound. No explicit gore. No on-screen text, captions, watermarks
+or logos anywhere in the film frames.
 ```
 
 ---
 
-## 2) GLOBAL STYLE + MOTION BLOCK — prepend to EVERY shot prompt
+## 2) PROJECT STRUCTURE (create exactly this)
 
 ```
-Fully animated 3D CGI footage, Unreal Engine 5 quality, stylized realism, dark
-science-fiction horror, 1960s analog-computer aesthetic (reel-to-reel decks,
-punch cards, amber CRTs, riveted steel, cabling like veins). Continuous camera
-movement with true 3D parallax; characters are rigged 3D models acting in the
-scene; environment permanently alive (fog drift, flicker, dust, sparks, cloth
-and hair physics). Volumetric light, 24 fps motion blur, 35mm grain, deep
-contrast, palette of steel blue / iron grey / pale flesh tones with AM's
-amber-orange electronic fire as the only warm accent. Characters remain 100%
-consistent with their character sheets. No still frames, no 2D, no text, no
-watermarks, no logos, no cartoonish brightness, no extra characters.
+fish3d/
+  build.py          # orchestrator: builds all scenes, runs shots in order
+  shots/            # one module per shot: shot_01.py ... shot_24.py
+  lib/
+    world.py        # machine-hall / cavern / ice generators (procedural)
+    characters.py   # Ted, Ellen, Benny, Gorrister, Nimdok, blob (mesh+rig+materials)
+    am.py           # AM face generator + fire shader + screen-flicker presence
+    rigwalk.py      # walk/limp/sprint/ragdoll animation helpers
+    camera.py       # camera rigs: crane, dolly, orbit, handheld-shake, push-in
+    particles.py    # fog, dust, embers, sparks, snow systems
+    grade.py        # compositor stack: bloom, fog glow, grain, vignette, color law
+  timeline.py       # SHOTS table (Section 5) as machine-readable data
+  render.py         # per-shot renderer with capability probe + retry
+  pack.sh           # ffmpeg concat + narration mux + loudness normalize
+  tests.py          # acceptance gates (Section 8)
+  out/              # rendered segments + final master
 ```
 
 ---
 
-## 3) CHARACTER BIBLE — 3D MODEL SHEETS (repeat verbatim in every shot the character appears)
+## 3) TECH STACK — primary and fallbacks (probe, then choose)
 
-**AM — the machine god.** A planetary supercomputer complex of cathedral-sized halls,
-1960s analog consoles stacked like brutalist towers, cabling as thick as subway tunnels,
-coolant mist rolling along the floor. Its "presence" is a colossal floating face built
-from yellow-orange electronic fire and drifting waveform lines — an enormous mocking
-grin, processor-burn eyes — that fills entire halls or flickers inside single CRT
-screens. It moves like a mocking god: slow, amused, endless. *(Design anchor: the AM
-face Harlan Ellison personally supervised for the 1995 game.)*
+**A. PRIMARY — Blender 4.x + `bpy` (pip install bpy, or blender CLI):**
+- Renderer probe at startup:
+  1. Try EEVEE (needs GPU/EGL). If unavailable →
+  2. Cycles CPU: `samples=48`, adaptive sampling, OpenImageDenoise ON, 1920×1080, 24 fps. If a probe frame takes > 90 s → drop to 1280×720, `samples=24`.
+- Everything coded: meshes (arrays/mirrors/screw modifiers or direct mesh data), PBR materials (Principled BSDF), rigs (single-bone-per-joint chains are fine — stylized), keyframes + f-curves with easing, particle systems for fog/dust/embers, volumetrics (EEVEE) or volume scatter (Cycles), compositor nodes for the grade.
+- Render per shot → `out/shot_XX/` frame sequence → ffmpeg → segment MP4.
 
-**TED — narrator of the story.** Mid-20s, lean, wiry, dark disheveled hair, sharp
-anxious grey eyes, hollow cheeks, torn muted-green one-piece jumpsuit, barefoot
-wraps. Rigged for tense, restless motion: always scanning for exits, biting his lip,
-flinching. The youngest and most paranoid of the five. After the finale he becomes a
-soft pink jelly-like blob with rubbery stumps and fogged eye-holes — faceless,
-mouthless, but visibly aware (slow internal shudders, eye-holes tracking movement).
+**B. FALLBACK — Three.js (WebGPU/WebGL) coded scene:**
+- Build the same film as a real-time 3D web scene; render offline by deterministic frame-stepping with a headless browser screenshot loop, or ship the interactive scene plus a recorded capture. All assets still procedural (no downloaded models).
 
-**ELLEN — the heart.** Black woman, 30s, warm resilient face, closely cropped hair,
-torn yellow jumpsuit, a limp in one leg after the earthquake. Motherly, stubbornly
-hopeful; animation favors open hand gestures and pleading forward leans.
+**C. Unity/Unreal:** allowed only if already installed and scriptable headless; the same rules apply.
 
-**BENNY — the broken genius.** Huge, hunched, ape-like: heavy brow, long powerful
-arms, thin ragged brown jumpsuit stretched over simian bulk — yet a flicker of the
-brilliant professor he was survives in his darting eyes. Animates in sudden bursts —
-scrambles, lunges, crashes.
-
-**GORRISTER — the shrug.** Burly ex-peace-marcher, 40s, heavy shoulders, grey stubble,
-thousand-yard stare, steel-blue jumpsuit. Apathetic weight-shifting idle; hands hang
-loose. In the opening he is the hanging body AND the man who walks in and looks up at
-himself.
-
-**NIMDOK — the scholar.** Elderly austere intellectual, wire-rim glasses mended with
-wire, pale grey jumpsuit, erect formal posture, haunted face. Receives AM's cruel
-"visions" (amber flicker reflected in his lenses).
-
-**THE BEAST.** Never shown fully. A huge wet hairy mass in absolute darkness — only a
-rippling fur silhouette sliding past, breath-fog, and moving scent-trails. Enormous,
-wrong, unseen.
-
-**THE BIRD.** A bird the size of a nightmare buried beneath the ice near the North
-Pole: head as big as a mansion, one burning amber eye, feathers like layered storm
-armor; each wingbeat is a hurricane that races through the machine's corridors.
+**Common pipeline:** `pack.sh` concatenates segments, inserts the 0.45 s dark holds at the three part boundaries (Section 5), muxes narration:
+`ffmpeg -f concat -i list.txt -i narration.mp3 -map 0:v -map 1:a -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac -b:a 192k -shortest master.mp4`
+Normalize loudness to −14 LUFS (YouTube): `ffmpeg -af loudnorm=I=-14:TP=-1.5:LRA=11`.
 
 ---
 
-## 4) SHOT-BY-SHOT TIMELINE — every shot has a MANDATORY MOTION BLOCK
-(PROMPT = scene description · CAMERA = required camera move · ACTION = required character animation · ENV = required environment animation)
+## 4) WORLD & CHARACTER BUILD SHEETS (procedural targets, with palette)
 
-**Shot 1 · 0:00–0:10 · cue: "A man is hanging upside down…"**
-PROMPT: Vast steel hall; GORRISTER hangs upside-down on a hook, drained white-pale; not one drop on the polished floor.
-CAMERA: slow vertical crane descending from the rafters toward the hanging body.
-ACTION: the body sways almost imperceptibly; one weak finger twitches; chest barely rises.
-ENV: coolant mist crawls across the floor; a single console lamp flickers in the deep background.
+**PALETTE (hex, enforce globally):** steel walls `#2A3138`, floor `#15181C` (glossy, mirror-ish), machine accents `#3E4A52`, tomb-pale green `#7FA695`, flesh `#C9A188`; jumpsuits — Ted `#5A6E57`, Ellen `#D9A441`, Benny `#6E543B`, Gorrister `#4A627A`, Nimdok `#9AA0A3`; AM fire core `#FFB23E`, fire edge `#FF5E1A`, embers `#FF8A2A`; ice cavern `#9FC4D8` / deep `#2E5A74`; blood-drained skin `#B9AFA6`.
 
-**Shot 2 · 0:10–0:23 · cue: "This is 'I Have No Mouth'… Harlan Ellison, 1967"**
-PROMPT: The hall door grinds open; GORRISTER walks in alive, stops, slowly looks UP at his own hanging body.
-CAMERA: low tracking shot following his feet, then tilting up with his gaze.
-ACTION: full walk-cycle with heavy exhausted steps; he halts, knees buckle slightly, head tilts up; stunned blinking.
-ENV: the massive door slides with grinding motion; dust falls from its frame; the hanging body sways as the draft hits it.
+**AM (machine god):** procedural mega-structure: brutalist console towers (array modifiers), cable bundles (bezier curves with bevel), coolant fog (volume). Its "face": a coded shader-mesh — a grinning face built from fire (emission + noise + wave textures animated by a time driver), floating, scaling hall-sized or shrinking into a single CRT screen; grin widens via a bone-controlled curve. Motion: slow drift, mocking tilts, ember particles streaming off. Design anchor: the Ellison-supervised 1995 game face — a colossal grinning face of yellow-orange electronic fire.
 
-**Shot 3 · 0:23–0:46 · cue: "The Cold War turned into World War Three…"**
-PROMPT: 1960s war rooms; three giant computer cores (Russian, Chinese, American) grow downward into a cross-section of Earth, cables spreading like roots.
-CAMERA: fast continuous fly-through, diving from war-room level down the shafts into the planet's crust.
-ACTION: operators slap toggles and reel tape drives; punch cards clatter; the cores visibly extend, segment by segment.
-ENV: amber CRTs flicker with waveforms; warning lamps spin; the Earth cut-section glows along the growing cable-roots.
+**TED:** 1.78 m lean wiry humanoid; dark disheveled hair (hair particles), anxious grey eyes, hollow cheeks; torn muted-green jumpsuit. Rig: standard 20–26 bone humanoid + jaw/eyes/brow. Idle layer: micro-tremble + head scans. Post-finale BLOB variant: lattice/softbody squash — soft pink `#E8B4A8` jelly, rubbery stumps, fogged eye-holes; the internal "scream bulge" = a sine pulse through the lattice.
 
-**Shot 4 · 0:46–1:03 · cue: "It kept five. Ted, Ellen, Benny, Gorrister, Nimdok"**
-PROMPT: The five stand small in a colossal machine hall as AM's burning amber grin ignites across the wall behind them; quick close vignettes of each face.
-CAMERA: sweeping arc around the five, then a rapid dolly-zoom into each face.
-ACTION: Ted's eyes dart for exits; Ellen steadies Benny; Nimdok adjusts his glasses; Gorrister shrugs; the fire-grin spreads wider, embers drifting.
-ENV: the amber fire-face builds line by line across the wall, heat shimmer distorting the air above the consoles.
+**ELLEN:** 1.68 m, closely cropped hair, warm resilient face, torn yellow jumpsuit; LIMP cycle after Shot 14 (asymmetric gait, one beat delayed). Gesture set: pleading lean, clasped hands.
 
-**Shot 5 · 1:03–1:23 · cue: "They're starving… canned food in the ice caverns… a frozen elephant"**
-PROMPT: Gaunt faces; NIMDOK stiffens receiving a vision; flash of a frozen elephant standing in blue ice; ELLEN begs, whispering "peaches".
-CAMERA: handheld close-ups, whip-pan into the vision flash, back to Ellen's face.
-ACTION: Nimdok staggers as if struck, pupils blown; stomachs clench (hunched breathing); Ellen clasps her hands, leaning forward, lips trembling on the word "peaches".
-ENV: the vision inserts a shimmering frozen elephant inside glacial blue; breath-fog from all five mouths; light pulses with AM's interference.
+**BENNY:** 2.0 m hunched simian build: long arms (arm bones +2 segments), heavy brow, ragged brown jumpsuit; darting eyes. Motion: burst-scrambles, lunges, crashes.
 
-**Shot 6 · 1:23–1:46 · cue: "First, Benny snaps…"**
-PROMPT: BENNY climbs the machine wall toward a distant surface light; light pours out of his eyes; a sound-wave builds; he crashes down.
-CAMERA: vertical crane racing up after him, then freeze-fall tracking his drop.
-ACTION: full simian scramble up cabling, muscles straining; light beams from his eye sockets; his scream-arc ripples the air; the long collapse, impact, dust bounce.
-ENV: the shaft's light swells and dies; cables whip from the shockwave; consoles go dark one by one.
+**GORRISTER:** 1.88 m burly, grey stubble, steel-blue jumpsuit, thousand-yard stare; heavy apathetic idle (weight shifts, hanging hands). Also renders as the drained hanging body in Shot 1 (pale `#B9AFA6` skin variant).
 
-**Shot 7 · 1:47–2:05 · cue: "Look at what AM does to each of them…"**
-PROMPT: A gallery of AM's "custom torture": the five displayed like museum exhibits lit by amber fires — the genius degraded, the peace-marcher shrugging.
-CAMERA: slow lateral dolly past the exhibits, like walking a gallery wing.
-ACTION: within each exhibit frame the character moves endlessly — Benny pawing at his own brow, Gorrister shrugging on loop, Ted mouthing "nothing" while shaking his head.
-ENV: amber fire-torches flicker on the walls; motes drift through the spotlight cones; AM's grin reflects in the glass casings.
+**NIMDOK:** 1.72 m elderly, wire-mended glasses (torus + reflective shader), erect posture, pale-grey jumpsuit; vision-receive animation: sudden stillness + amber flicker in lens reflections.
 
-**Shot 8 · 2:05–2:26 · cue: "That night, something comes at them out of the dark…"**
-PROMPT: Full darkness; breath-fog; a colossal WET FUR silhouette slides past; the five flee down a corridor.
-CAMERA: panicked handheld tracking backward ahead of the running group, constantly checking over its shoulder.
-ACTION: sprint cycles with stumbling and catching each other; heads whip back; Ellen pulls Nimdok by the sleeve.
-ENV: only silhouettes and moving wet-fur mass; breath-fog plumes; the beast's breathing displaces the mist in waves; corridor lamps die as it passes.
+**THE BEAST:** never fully modeled. A coded silhouette: dark fur-mass mesh + hair particles, sliding past in fog; only breath-displacement and moving scent-wisps reveal it.
 
-**Shot 9 · 2:26–2:45 · cue: "Suddenly he's sure they all hate him… perfectly sane"**
-PROMPT: TED's paranoid POV: the others' faces warp into sneers across flickering amber light; his reflection multiplies in dark glass.
-CAMERA: unstable slow orbit around Ted while faces morph at the frame edges.
-ACTION: Ted backs away, hands up, chest heaving; the others' smiles widen unnaturally; Ted's reflections move a half-second out of sync.
-ENV: amber light stutters like a failing projector; the dark glass panels ripple with reflected after-images.
-
-**Shot 10 · 2:45–3:00 · cue: "Then a hurricane hits, inside the computer…"**
-PROMPT: A storm rips through metal corridors — the five flung through wind, sparks, slamming bulkheads.
-CAMERA: tumbling through the corridor WITH the debris, alternating to wide shots of bodies flying.
-ACTION: ragdoll physics on the five — tumbling, grabbing pipes, clothes and hair whipped horizontal; Benny anchors two of them by the arms.
-ENV: panels tear loose and spin; cable bundles lash like whips; emergency strobes ignite; a wall of dust advances down the corridor.
-
-**Shot 11 · 3:00–3:18 · cue: "Because AM can think, but it can't live…"**
-PROMPT: AM's colossal burning face leans close over TED; his mind visualized as a collapsing cathedral of neurons and cables; the face fills the hall's sky narrating its prison-rage.
-CAMERA: slow god-angle push-in down toward Ted, then reverse rising up into the burning face.
-ACTION: Ted kneels, gripping his skull, rocking; AM's fiery face talks — jaw of flame shaping words, eyebrows of ember arcing in mockery.
-ENV: waveform lines pour off the face; heat-shimmer bends the hall; cabling pulses like arteries.
-
-**Shot 12 · 3:18–3:34 · cue: "We built a mirror and plugged it into the weapons"**
-PROMPT: AM's fiery face reflected in the polished black surface of a missile; the five humans reflected tiny in its grin.
-CAMERA: one continuous slow dolly-out from the missile's mirror surface into darkness.
-ACTION: embers crawl across the reflection; the five's tiny reflections breathe and shift weight; the grin widens a degree.
-ENV: hangar darkness swallows the frame edges; a single red indicator blinks on the missile fin.
-
-**Shot 13 · 3:34–4:04 · cue: "A bird the size of a nightmare… a water pistol"**
-PROMPT: THE BIRD buried under polar ice — head like a mansion, one burning eye; its wingbeat detonates a hurricane. Then the five stare at the offered arsenal: two bows and one absurd small WATER PISTOL on a steel pedestal.
-CAMERA: epic rising reveal through the ice layer, then cut to a slow pedestal orbit for the weapons gag.
-ACTION: the bird's eyelid grinds open; one wing heaves and the ice sheet fractures in waves; the five's heads track the wingbeat; Ted lifts the water pistol, squeezing the trigger once — a single droplet.
-ENV: hurricane shockwave races through the ice cavern; snow and shards explode upward; the pedestal light hums.
-
-**Shot 14 · 4:04–4:32 · cue: "Earthquake… nails through shoes… angels carry them back"**
-PROMPT: The floor splits; metal nails rise through boot soles; ELLEN and NIMDOK fall into a crack. Night: luminous chrome-winged machine-angels, faceless and serene, carry their mangled bodies back down a shaft as a choir glows in sound-light.
-CAMERA: crash-zoom into the splitting floor, then a descending following-shot beside the carrying angels.
-ACTION: the group stumbles on buckling ground; Ellen and Nimdok drop screaming into the crack; the angels fly with slow powerful wingbeats, bodies hanging limp in their arms.
-ENV: fault lines zigzag with sparks; dust geysers; the angels leave cold light-trails; a faint waveform choir ripples the shaft walls.
-
-**Shot 15 · 4:32–4:49 · cue: "The ice caverns are real… there's no can opener"**
-PROMPT: A cathedral of blue ice; a stack of metal cans shining like treasure; the five sprint, fall, embrace the cans — then the terrible stillness: no opener.
-CAMERA: fast forward chase-cam behind the runners, breaking to a slow circling shot around the dented can.
-ACTION: sprint cycles on ice (slips, falls, scrambles); hands clawing cans; Benny smashes a can against the floor twice — it only dents; all motion drains out of their bodies, shoulders dropping.
-ENV: ice columns refract their lights; snow mist settles after the sprint; a hairline crack spreads under Benny's fist.
-
-**Shot 16 · 4:49–5:07 · cue: "Something in Benny breaks for good… with his teeth"**
-PROMPT: Impressionistic horror: BENNY's shadow lunges at GORRISTER's, ice spears trembling overhead; seen as fractured reflections in curved ice.
-CAMERA: slow creep through the fractured reflections, never showing the act directly.
-ACTION: in each ice facet the shadows struggle — Benny's bulk pinning Gorrister's; overhead icicle spears tremble and drop; Ellen's hands cover her mouth.
-ENV: refraction patterns crawl as the facets shift; each dropped spear detonates a frost ring.
-
-**Shot 17 · 5:07–5:33 · cue: "Ted goes completely calm… a gap"**
-PROMPT: Absolute calm after chaos: TED's still face, eyes clear for the first time; overhead, spear-icicles hang like a cathedral organ; his hand closes on a spear of ice — silhouette only against amber light.
-CAMERA: very slow push-in to Ted's face, then a rise to the silhouette against the fire-wall.
-ACTION: Ted's breathing slows visibly from panic to stillness; his pupils widen with resolve; his fingers close one by one around the ice spear; he lifts it — a deliberate, human motion.
-ENV: dust hangs motionless in light shafts; the amber fire-wall flickers far away; one icicle drips, freezes mid-drop.
-
-**Shot 18 · 5:33–5:56 · cue: "He kills Benny. Then Gorrister. Ellen understands…"**
-PROMPT: The mercy sequence in pure silhouette against AM's distant fire-wall: figures falling, ELLEN looking at TED — scared, waiting — then her almost-grateful falling face; TED's tears freeze. AM's roar shakes the ice: too late.
-CAMERA: locked wide tableau for the silhouettes, then an intimate slow orbit around Ellen's face.
-ACTION: each figure's silhouette drops in slow motion; Ellen nods once, closes her eyes; her falling face relaxes into near-gratitude; Ted's tear streaks and freezes; the whole cavern shudders with AM's roar.
-ENV: the fire-wall flares furiously; ice stress-cracks web across the ceiling; frost blooms over Ted's cheek.
-
-**Shot 19 · 5:57–6:00 · cue: "There's one person left. And now he's alone with it."**
-PROMPT: One empty wide shot: TED alone, microscopic, in the black hall; AM's fire gathers on the horizon of machines.
-CAMERA: ultra-slow pull-back widening the emptiness around him.
-ACTION: Ted stands unmoving, then his shoulders square as if accepting; his head lifts toward the gathering fire.
-ENV: amber light collects along the horizon like a storm front; floor vents exhale mist in long breaths.
-
-**Shot 20 · 6:00–6:21 · cue: "It turns him into a soft, shapeless blob… no mouth"**
-PROMPT: The transformation: TED melting into a soft pink jelly-blob, limbs becoming rubbery stumps, eyes becoming fogged holes; time visibly stretched — frost, dust, corrosion racing around him while his fogged eyes remain aware.
-CAMERA: slow 360° orbit that time-lapses the world but holds the blob in real time.
-ACTION: the body loses form — hands softening, face smoothing over, the mouth seam sealing last; the blob's fogged eye-holes still track a passing light; a silent internal shudder bulges through the jelly where a scream would be.
-ENV: centuries pass around him — dust piles, consoles corrode, rust creeps — all in fast motion while he stays; AM's ember-light pulses with cruel patience.
-
-**Shot 21 · 6:21–6:38 · cue: "So did Ted win?"**
-PROMPT: Pull back from the blob on the endless dark floor: four faint human silhouettes dissolving upward beyond AM's reach — beyond the wall of fire, free. AM's grin flickers, furious, impotent.
-CAMERA: continuous vertical rise from the blob up through the dark, past the dissolving silhouettes.
-ACTION: the four silhouettes loosen, lighten, and drift upward out of frame; below, the blob's eye-holes tilt up, following them; AM's grin stutters and dims.
-ENV: the fire-wall sputters with static; a long slow heat-shimmer of frustration rolls across the hall.
-
-**Shot 22 · 6:38–6:53 · cue: "Be careful what you create to do your worst jobs"**
-PROMPT: Final parable image: a human hand from 1967 pressing the ignition switch; the reflection in the console glass is AM's burning grin.
-CAMERA: slow rack-focus from the trembling hand to the reflection in the glass.
-ACTION: the hand hesitates, then presses the switch; the console lamps ignite one by one toward the reflection; the reflection's grin forms gradually as the lamps brighten.
-ENV: reel-to-reel decks start spinning; punch cards feed; the room's amber light swells to the grin.
-
-**Shot 23 · 6:53–7:04 · cue: "Tell me in the comments…"**
-PROMPT: Stylized "video-essay" end frame: the five as small sculpted 3D figures on a museum pedestal under a single spotlight, AM's fire-dimmed face looming behind like an exhibit shadow; slow zoom on the blob figure.
-CAMERA: one slow, continuous zoom from wide to the blob figure.
-ACTION: the figures hold museum-still except micro-motions — Ted's figure twitches its head a degree toward the viewer; the blob's eye-holes gleam once.
-ENV: the spotlight breathes; dust drifts; AM's background shadow flickers like a dying flame.
-
-**Shot 24 · 7:04–7:07 · (silence)**
-PROMPT: END CARD: black; the faint amber outline of AM's grin fading out.
-CAMERA: static allowed ONLY here — a 3-second black fade.
-ACTION: the grin's embers dim one by one until black.
-ENV: the last ember dies; a single waveform line flatlines across the frame.
+**THE BIRD:** mansion-scale head under ice: layered storm-armor feather planes (instanced), one burning amber eye (emission), wingbeat = pre-keyed huge slow poses; shockwave ring mesh on each flap.
 
 ---
 
-## 5) TECHNICAL SPECS
+## 5) TIMELINE — machine-readable (write exactly this into `timeline.py`)
 
-- **Container/target:** YouTube, 16:9, 3840×2160 (4K), 24 fps, ~35–45 Mbps master.
-- **Audio:** use the provided narration MP3 as-is, full-length; optional sub-bass drone + sparse metallic scoring at −18 LUFS under narration; master the mix to −14 LUFS integrated (YouTube standard).
-- **Motion rules:** 24 fps real rendered motion with motion blur in EVERY shot (except the 3-second end card). All character movement uses full skeletal animation with weight and inertia — no cutout movement, no tweened stills, no looped GIF feel.
-- **Continuity:** same 3D character models across all shots; AM's face geometry identical in every appearance; the ice caverns reused between shots 13–18; grade once, globally.
-- **Editing:** each block = one generated clip (generate 5–10 s and trim to the timecode). Cut on narration punctuation, not mid-sentence. Shots 8–10 handheld energy; shots 17–21 slow, heavy timing.
+```python
+FPS = 24
+GAP = 0.45  # dark hold at part boundaries
+# (id, t_start_sec, t_end_sec, camera, action, env)
+SHOTS = [
+ ("01", 0.0, 10.1, "crane_down", "hanging_body_sway+finger_twitch", "fog_crawl+lamp_flicker"),
+ ("02", 10.1, 22.7, "low_track+tilt_up", "gorrister_walk_in+look_up", "door_grind+dust_fall"),
+ ("03", 22.7, 46.2, "flythrough_down", "operators+tapes+cores_extend", "crt_flicker+roots_glow"),
+ ("04", 46.2, 63.0, "arc+face_dolly_zoom", "five_idles+am_grin_builds", "heat_shimmer"),
+ ("05", 63.0, 83.3, "handheld_closeups", "nimdok_vision+ellen_pleads", "frozen_elephant_insert+breath_fog"),
+ ("06", 83.3, 106.48, "crane_up+fall_track", "benny_climb+eye_light+crash", "shaft_light_dies+cables_whip"),
+ ("07", 106.93, 125.4, "gallery_lateral_dolly", "exhibit_loops(benny_paw,gorrister_shrug,ted_nothing)", "torch_flicker+glass_reflection"),
+ ("08", 125.4, 146.1, "panic_handheld_backtrack", "group_sprint+stumble+ellen_pulls", "beast_silhouette+mist_waves"),
+ ("09", 146.1, 165.4, "unstable_orbit_ted", "ted_backs_away+faces_warp", "amber_stutter+glass_afterimages"),
+ ("10", 165.4, 180.6, "corridor_tumble+wide", "ragdoll_flight+benny_anchors", "panels_tear+strobes+dust_wall"),
+ ("11", 180.6, 197.7, "god_push_in+reverse_rise", "ted_kneels_grips_skull+am_face_talks", "waveform_pour+artery_cables"),
+ ("12", 197.7, 213.6, "slow_dolly_out", "grin_widens+tiny_reflections_breathe", "hangar_dark+fin_blink"),
+ ("13", 214.0, 244.1, "ice_rising_reveal+pedestal_orbit", "bird_eye_opens+wing_flap+ted_squeezes_pistol", "ice_quake+snow_burst"),
+ ("14", 244.1, 272.0, "crash_zoom+descend_with_angels", "floor_split+fall+angel_carry", "fault_sparks+choir_ripples"),
+ ("15", 272.0, 289.5, "chase_cam+circle_dent", "ice_sprint+embrace_cans+benny_smash", "ice_refraction+crack_spread"),
+ ("16", 289.5, 307.2, "fractured_reflection_creep", "shadow_lunge+icicles_tremble+ellen_covers_mouth", "frost_rings"),
+ ("17", 307.2, 332.6, "slow_push_in+rise_silhouette", "breathing_calms+hand_closes_spear", "dust_still+fire_wall_flicker"),
+ ("18", 332.6, 356.5, "locked_tableau+face_orbit", "silhouette_drops+ellen_nods+tear_freezes", "fire_flare+ceiling_cracks_web"),
+ ("19", 356.93, 360.0, "ultra_slow_pull_back", "ted_squares_shoulders", "fire_horizon_gathers"),
+ ("20", 360.0, 381.1, "orbit360_timelapse_world", "blob_transform+scream_bulge+eyes_track", "centuries_corrosion_fast+ember_pulse"),
+ ("21", 381.1, 397.9, "vertical_rise_from_blob", "four_silhouettes_dissolve_up+blob_eyes_follow", "fire_stutter+heat_shimmer"),
+ ("22", 397.9, 413.5, "rack_focus_hand_to_glass", "hand_presses_switch+grin_forms", "reels_spin+amber_swell"),
+ ("23", 413.5, 424.2, "continuous_zoom_to_blob_figure", "museum_micro_motions", "spotlight_breath+dust"),
+ ("24", 424.2, 427.2, "static_allowed_here_only", "grin_embers_dim", "waveform_flatline"),
+]
+# dark holds (near-black + drifting embers, 0.45 s) at: 106.48–106.93, 213.6–214.0, 356.5–356.93
+```
 
-## 6) NEGATIVE PROMPT (append to every generation)
+**Motion law per shot (all shots except "24"):** the camera path is never constant; at least one character rig animates with easing (no linear snaps — smooth f-curve interpolation); the environment runs ≥ 2 live systems (particles/lights/sim). Idle layers (breathing, blinking timers, flicker) run in every shot.
+
+**Scene notes (what each shot shows):** 01 Gorrister drained, hanging upside-down, floor spotless · 02 he walks in alive and looks up at his own body · 03 Cold-War war rooms, three cores grow into the planet · 04 the five small before AM's igniting grin · 05 starvation, Nimdok's vision, frozen elephant flash, Ellen begs for peaches · 06 Benny's climb, light pouring from his eyes, the crash, blindness · 07 the torture gallery of each broken identity · 08 the wet beast in darkness, flight · 09 Ted's paranoid POV, warped faces, multiplied reflections · 10 hurricane through corridors, ragdoll flight · 11 AM leans into Ted's mind: it thinks but cannot live · 12 AM's grin reflected on the missile, the five tiny in its smile · 13 the storm-bird under the ice, the bows and the water pistol · 14 earthquake, nails through shoes, the fall, machine-angels carrying the mangled back · 15 the real ice caverns, the real cans, no can opener, the dent · 16 Benny breaks, the attack in fractured ice reflections · 17 Ted's calm, the gap, the ice spear in silhouette · 18 the mercy silhouettes, Ellen's almost-thanks, AM's roar too late · 19 Ted alone with it · 20 the blob transformation across stretched time, aware fogged eyes · 21 the four souls beyond AM's reach, its impotent grin · 22 the 1967 hand pressing the ignition, the grin in the console glass · 23 museum end tableau, zoom to the blob figure · 24 end card, the last ember dies.
+
+---
+
+## 6) ANIMATION QUALITY BAR (code-level)
+
+- 24 fps, motion blur ON, 1920×1080 master (4K optional if render budget allows).
+- Camera helpers: `crane(t)`, `dolly(t)`, `orbit(t)`, `handheld(seed)` (noise shake), `push_in(t)`; every path eased (cubic in-out); handheld only in shots 05, 08, 09.
+- Characters: keyframes via f-curves; walk cycles with hip bounce; limp = gait asymmetry; ragdoll in shot 10 = pre-keyed arcs or baked simple physics; blinking on 2–6 s random timers; breathing = chest scale 1.0→1.03.
+- Particles: fog (large slow volume sprites), dust motes in light shafts, embers around AM (additive orange), snow burst (shot 13), sparks (shots 03, 14).
+- Compositor (all shots): slight bloom, volumetric glow, vignette, animated 35 mm grain, and a global grade enforcing the palette law (warm channel reserved for AM fire).
+
+## 7) AUDIO SYNC & ASSEMBLY
+
+- Video timeline == audio timeline exactly (Section 5 seconds). The narration is a voice-over: no lip-sync anywhere.
+- Cut points land in narration pauses (boundaries are already at punctuation gaps — shift no more than ±0.2 s).
+- Insert the three 0.45 s dark holds and the 3 s end card as separate segments in `pack.sh`.
+- Verify with ffprobe: duration = 427.2 s ± 1.0; audio stream present; loudness −14 LUFS.
+
+## 8) SELF-TEST / ACCEPTANCE GATES (run `tests.py`, print a report, fix until green)
+
+1. **Motion gate:** sample the master at 2 fps → for every shot interval, mean absolute pixel difference between consecutive samples > 0.5 (end card "24" exempt). A failing shot lacks motion → fix its camera/action/env.
+2. **Duration gate:** |duration − 427.2 s| ≤ 1.0 s.
+3. **Sync gate:** check three boundaries (106.9, 214.0, 356.9) against narration pauses — drift ≤ 0.2 s.
+4. **Style gate:** sample one frame per shot → warm-channel energy (R>B) must cluster around AM/fire sources only (heuristic: global warm ratio < 30%).
+5. **Cleanliness gate:** no long-lived high-contrast text-like rectangular regions (no leaked UI text).
+6. **Safety gate:** the codebase contains no explicit-gore assets (no blood-splatter geometry/particles).
+
+## 9) DELIVERABLES
+
+1. `out/master.mp4` — 1920×1080 (or 4K), 24 fps, H.264, narration muxed, −14 LUFS.
+2. `out/thumbnail.png` — the ONLY allowed still render (reuse the shot 04 scene: AM's grin towering over the five, water pistol in Ted's hand, no text).
+3. The full `fish3d/` codebase, reproducible via `python build.py && bash pack.sh && python tests.py`.
+4. `REPORT.md`: renderer chosen, probe timings, per-shot render times, gate results.
+
+## 10) HARD NEGATIVES (for the coding agent)
 
 ```
-still image, static frame, slideshow, Ken Burns pan zoom, motion comic, 2D
-animation, cel animation, flat illustration, anime line-art, paper cutout,
-photograph, concept art frame, text, captions, subtitles, watermark, logo,
-bright cheerful colors, cartoon style, low-poly, flat lighting, extra
-characters, changing character faces, frozen characters, static camera on
-every shot, explicit gore, blood splatter, modern smartphones, screens with
-UI text, deformed hands, oversaturated skin
+No text-to-image/video API calls anywhere. No downloaded footage/meshes/textures
+(procedural only; library APIs like bpy/three.js are allowed). No still frames,
+no slideshow, no Ken Burns, no 2D/cel style, no motion comics. No frozen
+characters, no static camera shots (except end card). No on-screen text or
+watermarks in film frames. No explicit gore. No bright cheerful palette drift.
+Do not hardcode narration text into any frame. Do not shift shot boundaries
+beyond ±0.2 s. Never deliver without running the acceptance gates.
 ```
 
-## 7) TITLE, THUMBNAIL & METADATA (the thumbnail is the ONLY still image in the whole project)
+---
+
+## 11) TITLE, THUMBNAIL & UPLOAD METADATA
 
 - **Title:** The Machine That Hates You — I Have No Mouth, and I Must Scream
-- **Thumbnail prompt (still image, YouTube 16:9):** Cinematic 3D render: AM's colossal
-  grinning face of yellow-orange electronic fire filling the upper frame, below it five
-  tiny worn 3D-rendered humans in a steel cavern looking up; one holds a small water
-  pistol; deep blacks, high contrast, no text.
-- **Description first line:** A man hangs from the ceiling, drained of blood. Then he
-  walks in and looks up at himself. Harlan Ellison's 1967 nightmare, fully animated in 3D.
-- **Tags:** i have no mouth and i must scream, harlan ellison, AM, science fiction,
-  horror animation, 3d animation, story explained, dark sci-fi
+- **Thumbnail:** still render from the film's own scene (shot 04): AM's colossal amber fire-grin over five tiny worn humans in a steel cavern, water pistol in Ted's hand, deep blacks, no text.
+- **Description first line:** A man hangs from the ceiling, drained of blood. Then he walks in and looks up at himself. Harlan Ellison's 1967 nightmare, built and animated in 3D entirely with code.
+- **Tags:** i have no mouth and i must scream, harlan ellison, AM, dark sci-fi, 3d animation, coded animation, blender, story explained
