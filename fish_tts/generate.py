@@ -116,7 +116,7 @@ def tts_request(session: requests.Session, text: str, api_key: str, out_path: Pa
                 pass
             if r.status_code in (400, 401, 402, 403):
                 raise SystemExit(
-                    f"FATAL: Fish Audio returned {r.status_code}: {body or r.reason}"
+                    f"::error::Fish Audio returned HTTP {r.status_code}: {(body or r.reason)[:400]}"
                 )
             raise RuntimeError(f"HTTP {r.status_code}: {body or r.reason}")
         except SystemExit:

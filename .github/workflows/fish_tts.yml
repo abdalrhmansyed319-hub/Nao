@@ -66,7 +66,22 @@ jobs:
       - name: Generate narration audio
         env:
           REFERENCE_ID: 'a2346273eb314b6cb82ba83dbc9d9fee'
-        run: python fish_tts/generate.py
+        run: |
+          set -o pipefail
+          python fish_tts/generate.py 2>&1 | tee fish_tts/run_log.txt
+
+      - name: Publish run diagnostics
+        if: always()
+        run: |
+          if [ -f fish_tts/run_log.txt ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add fish_tts/run_log.txt
+            if ! git diff --cached --quiet; then
+              git commit -m "ci: TTS run diagnostics [skip ci]"
+              git push origin "HEAD:${{ github.ref_name }}"
+            fi
+          fi
 
       - name: Commit the finished audio file
         if: hashFiles('I_Have_No_Mouth_and_I_Must_Scream.mp3') != ''
