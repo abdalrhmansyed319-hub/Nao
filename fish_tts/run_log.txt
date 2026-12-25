@@ -1,20 +1,20 @@
 Script: 6908 chars / 4 chunks (max 2000/call)
 Validating API key and voice model ...
-  voice + key OK (probe 48409 bytes)
+  voice + key OK (probe 41513 bytes)
 [1/4] 1862 chars | A man is hanging upside down from the ceiling. He's been drained ...
-    -> 3084673 bytes in 21.4s
+    -> 2555537 bytes in 15.8s
 [2/4] 1856 chars | Look at what AM does to each of them. It doesn't just cause pain ...
-    -> 3413816 bytes in 24.6s
+    -> 2559299 bytes in 17.3s
 [3/4] 1987 chars | So where did that hurricane come from? A bird. A bird the size o ...
-    -> 3321029 bytes in 21.1s
+    -> 3419459 bytes in 23.0s
 [4/4] 1196 chars | There's one person left. And now he's alone with it. AM has nev ...
-    -> 2162446 bytes in 14.5s
+    -> 1615756 bytes in 10.5s
 
 Part durations:
-  part 1:   128.52s
-  part 2:   142.24s
-  part 3:   138.37s
-  part 4:    90.10s
+  part 1:   106.48s
+  part 2:   106.63s
+  part 3:   142.47s
+  part 4:    67.32s
 
-OUTPUT: I_Have_No_Mouth_and_I_Must_Scream.mp3 (12015324 bytes, 8.34 min @ 192kbps)
+OUTPUT: I_Have_No_Mouth_and_I_Must_Scream_voice_55046bd7.mp3 (10183409 bytes, 7.07 min @ 192kbps)
 DONE
