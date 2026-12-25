@@ -27,7 +27,9 @@ API_URL = "https://api.fish.audio/v1/tts"
 HERE = Path(__file__).resolve().parent
 SCRIPT_PATH = HERE / "script.txt"
 PARTS_DIR = HERE / "parts"
-OUTPUT_PATH = HERE.parent / "I_Have_No_Mouth_and_I_Must_Scream.mp3"
+OUTPUT_PATH = HERE.parent / os.environ.get(
+    "OUTPUT_NAME", "I_Have_No_Mouth_and_I_Must_Scream.mp3"
+)
 
 REFERENCE_ID = os.environ.get("REFERENCE_ID", "a2346273eb314b6cb82ba83dbc9d9fee")
 TTS_MODEL = os.environ.get("TTS_MODEL", "s3-pro")

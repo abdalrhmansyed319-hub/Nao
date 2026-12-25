@@ -65,8 +65,9 @@ jobs:
 
       - name: Generate narration audio
         env:
-          REFERENCE_ID: 'a2346273eb314b6cb82ba83dbc9d9fee'
+          REFERENCE_ID: '55046bd7267d4a618380d1e8f93a056a'
           TTS_MODEL: 's2.1-pro-free'
+          OUTPUT_NAME: 'I_Have_No_Mouth_and_I_Must_Scream_voice_55046bd7.mp3'
         run: |
           set -o pipefail
           python fish_tts/generate.py 2>&1 | tee fish_tts/run_log.txt
@@ -85,11 +86,11 @@ jobs:
           fi
 
       - name: Commit the finished audio file
-        if: hashFiles('I_Have_No_Mouth_and_I_Must_Scream.mp3') != ''
+        if: hashFiles('I_Have_No_Mouth*.mp3') != ''
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add I_Have_No_Mouth_and_I_Must_Scream.mp3
+          git add I_Have_No_Mouth*.mp3
           if git diff --cached --quiet; then
             echo "No audio changes to commit"
           else
