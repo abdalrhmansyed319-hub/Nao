@@ -1,0 +1,65 @@
+name: Generate TTS narration (Fish Audio)
+
+on:
+  workflow_dispatch:
+    inputs:
+      api_key:
+        description: Fish Audio API key (used only for this single run)
+        required: true
+        type: string
+  push:
+    branches:
+      - 'arena/**'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fish-tts-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  tts:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      contains(github.event.head_commit.message, '[tts]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - name: Check out branch
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Ensure ffmpeg is available
+        run: |
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq ffmpeg
+          fi
+          ffmpeg -version | head -1
+
+      - name: Install Python dependencies
+        run: python -m pip install --quiet requests
+
+      - name: Generate narration audio
+        env:
+          FISH_API_KEY: ${{ inputs.api_key || secrets.FISH_API_KEY }}
+          REFERENCE_ID: 'a2346273eb314b6cb82ba83dbc9d9fee'
+        run: python fish_tts/generate.py
+
+      - name: Commit the finished audio file
+        if: hashFiles('I_Have_No_Mouth_and_I_Must_Scream.mp3') != ''
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add I_Have_No_Mouth_and_I_Must_Scream.mp3
+          if git diff --cached --quiet; then
+            echo "No audio changes to commit"
+          else
+            git commit -m "Add generated narration audio [skip ci]"
+            git push origin "HEAD:${{ github.ref_name }}"
+          fi
