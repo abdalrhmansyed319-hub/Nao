@@ -45,9 +45,26 @@ jobs:
       - name: Install Python dependencies
         run: python -m pip install --quiet requests
 
+      - name: Resolve Fish Audio API key
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PRIMARY_KEY: ${{ inputs.api_key || secrets.FISH_API_KEY }}
+        run: |
+          KEY="$PRIMARY_KEY"
+          if [ -z "$KEY" ]; then
+            KEY="$(gh api "repos/${{ github.repository }}/releases" \
+              --jq '[.[] | select(.draft == true)][0].body' 2>/dev/null | tr -d '[:space:]')"
+          fi
+          if [ -z "$KEY" ]; then
+            echo "::error::No Fish Audio API key found (workflow input, repo secret, or draft release)"
+            exit 1
+          fi
+          echo "::add-mask::$KEY"
+          echo "FISH_API_KEY=$KEY" >> "$GITHUB_ENV"
+          echo "API key resolved and masked."
+
       - name: Generate narration audio
         env:
-          FISH_API_KEY: ${{ inputs.api_key || secrets.FISH_API_KEY }}
           REFERENCE_ID: 'a2346273eb314b6cb82ba83dbc9d9fee'
         run: python fish_tts/generate.py
 
