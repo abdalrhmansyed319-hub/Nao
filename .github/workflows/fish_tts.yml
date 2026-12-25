@@ -66,6 +66,7 @@ jobs:
       - name: Generate narration audio
         env:
           REFERENCE_ID: 'a2346273eb314b6cb82ba83dbc9d9fee'
+          TTS_MODEL: 's2.1-pro-free'
         run: |
           set -o pipefail
           python fish_tts/generate.py 2>&1 | tee fish_tts/run_log.txt
