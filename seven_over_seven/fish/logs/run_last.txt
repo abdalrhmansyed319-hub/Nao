@@ -957,3 +957,22 @@ OK 43185b game_voices/prologue_keepsake_05.mp3
 OK 50709b game_voices/prologue_keepsake_06.mp3
 OK 49037b game_voices/prologue_portrait_01.mp3
 par done: 48/48 ok
+cmd json: {'cmd': 'game_batch', 'plan': 'plan_game_b09.json', 'workers': 8}
+parallel audition: 16 items, workers=8
+OK 15600b game_voices/prologue_vignette_02.mp3
+OK 25213b game_voices/prologue_portrait_02.mp3
+OK 26885b game_voices/prologue_read_order_02.mp3
+OK 51962b game_voices/prologue_read_order_03.mp3
+OK 59486b game_voices/prologue_take_gear_01.mp3
+OK 86235b game_voices/prologue_read_order_01.mp3
+OK 140570b game_voices/prologue_vignette_01.mp3
+OK 148511b game_voices/prologue_vignette_03.mp3
+OK 42349b game_voices/prologue_vignette_04.mp3
+OK 38588b game_voices/prologue_vignette_06.mp3
+OK 123433b game_voices/prologue_vignette_05.mp3
+OK 94176b game_voices/system_interlock_02.mp3
+OK 107133b game_voices/system_interlock_01.mp3
+OK 92922b game_voices/system_interlock_03.mp3
+OK 94176b game_voices/system_interlock_04.mp3
+OK 99610b game_voices/system_interlock_05.mp3
+par done: 16/16 ok
