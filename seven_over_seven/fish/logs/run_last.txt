@@ -702,3 +702,54 @@ OK 108387b game_voices/ch3_intro_01.mp3
 OK 81638b game_voices/ch3_intro_02.mp3
 OK 54888b game_voices/ch3_intro_03.mp3
 par done: 48/48 ok
+cmd json: {'cmd': 'game_batch', 'plan': 'plan_game_b04.json', 'workers': 8}
+parallel audition: 48 items, workers=8
+OK 37752b game_voices/ch3_keepsake_06.mp3
+OK 46111b game_voices/ch3_keepsake_04.mp3
+OK 56560b game_voices/ch3_keepsake_02.mp3
+OK 29811b game_voices/ch3_keepsake_03.mp3
+OK 33990b game_voices/ch3_keepsake_01.mp3
+OK 42349b game_voices/ch3_keepsake_05.mp3
+OK 32736b game_voices/ch3_intro_04.mp3
+OK 139734b game_voices/ch3_physics_process_01.mp3
+OK 62411b game_voices/ch3_read_photo_01.mp3
+OK 25213b game_voices/ch3_read_photo_04.mp3
+OK 72025b game_voices/ch3_read_photo_02.mp3
+OK 37752b game_voices/ch3_read_photo_05.mp3
+OK 103371b game_voices/ch3_read_photo_06.mp3
+OK 84145b game_voices/ch3_vignette_01.mp3
+OK 32736b game_voices/ch3_vignette_02.mp3
+OK 65337b game_voices/ch3_vignette_03.mp3
+OK 19362b game_voices/ch3_vignette_06.mp3
+OK 27303b game_voices/ch3_vignette_04.mp3
+OK 24377b game_voices/ch3_vignette_08.mp3
+OK 51127b game_voices/ch3_wing_done_01.mp3
+OK 68263b game_voices/ch3_vignette_05.mp3
+OK 77876b game_voices/ch3_vignette_07.mp3
+OK 88325b game_voices/ch3_wing_radio_01.mp3
+OK 32736b game_voices/ch3_wing_radio_02.mp3
+OK 80802b game_voices/ch4_build_01.mp3
+OK 77458b game_voices/ch3_wing_radio_03.mp3
+OK 57396b game_voices/ch4_build_02.mp3
+OK 39424b game_voices/ch4_build_04.mp3
+OK 76622b game_voices/ch4_build_03.mp3
+OK 92087b game_voices/ch4_build_05.mp3
+OK 92922b game_voices/ch4_conclusion_01.mp3
+OK 45275b game_voices/ch4_intercom_01.mp3
+OK 20616b game_voices/ch4_intercom_02.mp3
+OK 47365b game_voices/ch4_intro_03.mp3
+OK 108387b game_voices/ch4_intro_02.mp3
+OK 108387b game_voices/ch4_intro_01.mp3
+OK 67427b game_voices/ch4_intro_04.mp3
+OK 44021b game_voices/ch4_keepsake_01.mp3
+OK 72025b game_voices/ch4_keepsake_03.mp3
+OK 81638b game_voices/ch4_keepsake_02.mp3
+OK 74950b game_voices/ch4_keepsake_04.mp3
+OK 66173b game_voices/ch4_keepsake_06.mp3
+OK 34826b game_voices/ch4_keepsake_05.mp3
+OK 60322b game_voices/ch4_meet_vale_02.mp3
+OK 77458b game_voices/ch4_meet_vale_01.mp3
+OK 85399b game_voices/ch4_orientation_03.mp3
+OK 72025b game_voices/ch4_orientation_04.mp3
+OK 97938b game_voices/ch4_orientation_05.mp3
+par done: 48/48 ok
