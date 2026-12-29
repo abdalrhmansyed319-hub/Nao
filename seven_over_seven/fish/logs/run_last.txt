@@ -600,3 +600,54 @@ OK 66173b game_voices/ch1_build_07.mp3
 OK 84563b game_voices/ch1_conclusion_01.mp3
 OK 64501b game_voices/ch1_inspect_pump_01.mp3
 par done: 24/24 ok
+cmd json: {'cmd': 'game_batch', 'plan': 'plan_game_b02.json', 'workers': 8}
+parallel audition: 48 items, workers=8
+OK 97520b game_voices/ch1_intro_02.mp3
+OK 22287b game_voices/ch1_inspect_pump_06.mp3
+OK 31065b game_voices/ch1_inspect_pump_03.mp3
+OK 66173b game_voices/ch1_intro_01.mp3
+OK 50709b game_voices/ch1_inspect_pump_04.mp3
+OK 55724b game_voices/ch1_intro_03.mp3
+OK 78712b game_voices/ch1_inspect_pump_05.mp3
+OK 99610b game_voices/ch1_inspect_pump_07.mp3
+OK 31065b game_voices/ch1_lights_out_03.mp3
+OK 36498b game_voices/ch1_lights_out_01.mp3
+OK 49037b game_voices/ch1_keepsake_05.mp3
+OK 47365b game_voices/ch1_keepsake_06.mp3
+OK 47365b game_voices/ch1_keepsake_04.mp3
+OK 34826b game_voices/ch1_lights_out_02.mp3
+OK 39424b game_voices/ch1_keepsake_01.mp3
+OK 48201b game_voices/ch1_keepsake_03.mp3
+OK 84563b game_voices/ch1_lights_out_04.mp3
+OK 49037b game_voices/ch1_pump_restart_01.mp3
+OK 96684b game_voices/ch1_pump_restart_04.mp3
+OK 57814b game_voices/ch1_pump_restart_02.mp3
+OK 45275b game_voices/ch1_pump_restart_03.mp3
+OK 10585b game_voices/ch1_red_shoe_02.mp3
+OK 67427b game_voices/ch1_pump_restart_05.mp3
+OK 41513b game_voices/ch1_red_shoe_01.mp3
+OK 94176b game_voices/ch1_vignette_01.mp3
+OK 63247b game_voices/ch1_toggle_02.mp3
+OK 99610b game_voices/ch1_vignette_03.mp3
+OK 89997b game_voices/ch1_toggle_01.mp3
+OK 25213b game_voices/ch1_vignette_02.mp3
+OK 42349b game_voices/ch1_vignette_04.mp3
+OK 101700b game_voices/ch1_vignette_05.mp3
+OK 59486b game_voices/ch1_vignette_06.mp3
+OK 28975b game_voices/ch1_vignette_08.mp3
+OK 112149b game_voices/ch1_vignette_07.mp3
+OK 49873b game_voices/ch1_wing_done_02.mp3
+OK 21451b game_voices/ch1_wing_done_03.mp3
+OK 29811b game_voices/ch1_wing_radio_02.mp3
+OK 59486b game_voices/ch1_wing_done_01.mp3
+OK 100446b game_voices/ch1_wing_radio_01.mp3
+OK 70771b game_voices/ch1_wing_radio_03.mp3
+OK 63247b game_voices/ch2_build_02.mp3
+OK 80384b game_voices/ch2_build_01.mp3
+OK 53634b game_voices/ch2_build_04.mp3
+OK 38588b game_voices/ch2_build_08.mp3
+OK 64501b game_voices/ch2_build_05.mp3
+OK 98774b game_voices/ch2_build_07.mp3
+OK 75786b game_voices/ch2_build_03.mp3
+OK 20616b game_voices/ch2_build_06.mp3
+par done: 48/48 ok
