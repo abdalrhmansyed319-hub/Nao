@@ -1,0 +1,434 @@
+[
+ {
+  "label": "ch4_orientation_06",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "I helped hide it. I was afraid they'd take you apart as evidence."
+ },
+ {
+  "label": "ch4_orientation_07",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "You should have told me."
+ },
+ {
+  "label": "ch4_orientation_08",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "I know."
+ },
+ {
+  "label": "ch4_orientation_09",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "You can start now."
+ },
+ {
+  "label": "ch4_orientation_10",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "...Breach kit's on the plant floor, east end. Three pipes feed an unstable chamber below."
+ },
+ {
+  "label": "ch4_vale_01",
+  "voice": "4d651f632170479ea4d305ad7db6486a",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Mr. Bell. You look well, considering."
+ },
+ {
+  "label": "ch4_vale_02",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "You know my name. That makes one of us who's sure of it."
+ },
+ {
+  "label": "ch4_vale_04",
+  "voice": "4d651f632170479ea4d305ad7db6486a",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A city cannot live inside its worst day forever."
+ },
+ {
+  "label": "ch4_vale_05",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Maybe not. But someone ought to get a say."
+ },
+ {
+  "label": "ch4_vale_06",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Behind the glass, Vale turns a key. The control room locks him out of reach, and the purge begins."
+ },
+ {
+  "label": "ch4_vignette_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A procedures manual. Beside 'consent is assumed', in small neat writing: 'is it?' It has been crossed out twice."
+ },
+ {
+  "label": "ch4_vignette_02",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "He asked. Then he stopped."
+ },
+ {
+  "label": "ch4_vignette_03",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Restraint buckles, a glass of water, and a tally of days scratched by someone who kept losing count."
+ },
+ {
+  "label": "ch4_vignette_04",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Ask first. It is not a difficult rule."
+ },
+ {
+  "label": "ch4_vignette_05",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A hand of cards left mid-game. Four seats. The score pad lists D. Wren, M. Bell, A. Vale and 'the new lad'."
+ },
+ {
+  "label": "ch4_vignette_06",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "M. Bell. I was winning."
+ },
+ {
+  "label": "ch4_vignette_07",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A jar set apart from the others. The label gives a date eight minutes to midnight."
+ },
+ {
+  "label": "ch4_vignette_08",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Somebody wanted to keep those eight minutes from me."
+ },
+ {
+  "label": "ch4_wing_intro_01",
+  "voice": "4d651f632170479ea4d305ad7db6486a",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "The lamp ward. Three light-eyes hold the interlock. Keep yourself in the light."
+ },
+ {
+  "label": "ch4_wing_intro_02",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Why? What's in the dark?"
+ },
+ {
+  "label": "ch4_wing_intro_03",
+  "voice": "4d651f632170479ea4d305ad7db6486a",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "The part of the night shift we could not wake."
+ },
+ {
+  "label": "ch4_wing_radio_hint_01",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Those clickers will not set foot in a floodlight. Stand in a beam and they can look all they like."
+ },
+ {
+  "label": "ch4_wing_radio_hint_02",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Three light-eyes, two lamps. One beam has to pass through two eyes. Which two sit side by side in a straight line?"
+ },
+ {
+  "label": "ch4_wing_radio_hint_03",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Feed the middle pair from the lamp beside them by way of the two mirrors on the east wall. The third eye belongs to the far west lamp."
+ },
+ {
+  "label": "ch4_wing_secret_01",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Waiting for what?"
+ },
+ {
+  "label": "ch4_wing_wing_finish_01",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "All three looking at the light. Everything else looking at the floor."
+ },
+ {
+  "label": "ch4_wing_wing_finish_02",
+  "voice": "4d651f632170479ea4d305ad7db6486a",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "We built the ward so the memories would never be left in the dark."
+ },
+ {
+  "label": "ch4_wing_wing_finish_03",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Somebody turned the lamps away."
+ },
+ {
+  "label": "ch5_conclusion_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "The Undertone is not an enemy that wants to drown the city. It wants not to be thrown away twice."
+ },
+ {
+  "label": "ch5_final_day_chamber_alarm_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Red lamps. A tall living man shouting down a corridor:"
+ },
+ {
+  "label": "ch5_final_day_chamber_alarm_02",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Everyone out. Leave the coats. Out."
+ },
+ {
+  "label": "ch5_final_day_chamber_choice_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Vale, younger, pale:"
+ },
+ {
+  "label": "ch5_final_day_chamber_choice_02",
+  "voice": "4d651f632170479ea4d305ad7db6486a",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "If it stops now, everything comes back at once. Keep it running, Bell. Please."
+ },
+ {
+  "label": "ch5_final_day_chamber_truth_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A hand on the great lever."
+ },
+ {
+  "label": "ch5_final_day_chamber_truth_02",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Then I stop it from inside."
+ },
+ {
+  "label": "ch5_final_day_chamber_truth_03",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "The door seals behind him. The city sleeps through it."
+ },
+ {
+  "label": "ch5_intro_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Checkerboard walkways over black water. Doors standing alone in the air."
+ },
+ {
+  "label": "ch5_intro_02",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Something tall paces the hub ahead."
+ },
+ {
+  "label": "ch5_intro_03",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Dot? ...No signal. All right. Visible walkway, readable map, one job at a time."
+ },
+ {
+  "label": "ch5_keepsake_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A toy horse, worn smooth by small hands."
+ },
+ {
+  "label": "ch5_keepsake_02",
+  "voice": "3c01410bba854673aea16c9273d24b51",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "He went to live on a farm. He went to live on a farm."
+ },
+ {
+  "label": "ch5_keepsake_03",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Stopped at eleven fifty-two."
+ },
+ {
+  "label": "ch5_keepsake_04",
+  "voice": "3c01410bba854673aea16c9273d24b51",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Eight minutes. Get them out. I can give you eight minutes."
+ },
+ {
+  "label": "ch5_keepsake_05",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "The ink has run into a turquoise bloom."
+ },
+ {
+  "label": "ch5_keepsake_06",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Dot - if the plant goes, don't let them tidy me away."
+ },
+ {
+  "label": "ch5_pool_01",
+  "voice": "1b0534ea7ebe45088910d93501403e0d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "They threw us away."
+ },
+ {
+  "label": "ch5_pool_02",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Some of them were trying to survive."
+ },
+ {
+  "label": "ch5_pool_03",
+  "voice": "1b0534ea7ebe45088910d93501403e0d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "So am I."
+ }
+]
