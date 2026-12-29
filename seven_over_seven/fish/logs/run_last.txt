@@ -804,3 +804,54 @@ OK 37334b game_voices/ch5_pool_01.mp3
 OK 23123b game_voices/ch5_pool_03.mp3
 OK 31065b game_voices/ch5_pool_02.mp3
 par done: 48/48 ok
+cmd json: {'cmd': 'game_batch', 'plan': 'plan_game_b06.json', 'workers': 8}
+parallel audition: 48 items, workers=8
+OK 41513b game_voices/ch5_tag_count_03.mp3
+OK 40678b game_voices/ch5_tag_count_02.mp3
+OK 46947b game_voices/ch5_tag_count_01.mp3
+OK 97938b game_voices/ch5_quiet_pool_03.mp3
+OK 69099b game_voices/ch5_timeline_done_02.mp3
+OK 72860b game_voices/ch5_timeline_done_01.mp3
+OK 87489b game_voices/ch5_quiet_pool_02.mp3
+OK 138898b game_voices/ch5_quiet_pool_01.mp3
+OK 91251b game_voices/ch5_timeline_done_03.mp3
+OK 98774b game_voices/ch5_vignette_01.mp3
+OK 45275b game_voices/ch5_vignette_02.mp3
+OK 92922b game_voices/ch5_timeline_done_04.mp3
+OK 79548b game_voices/ch5_vignette_03.mp3
+OK 34826b game_voices/ch5_vignette_04.mp3
+OK 28975b game_voices/ch5_vignette_06.mp3
+OK 95848b game_voices/ch5_vignette_05.mp3
+OK 16436b game_voices/ch5_wing_intro_02.mp3
+OK 40678b game_voices/ch5_vignette_08.mp3
+OK 74114b game_voices/ch5_vignette_07.mp3
+OK 67009b game_voices/ch5_wing_intro_03.mp3
+OK 81638b game_voices/ch5_wing_intro_01.mp3
+OK 100446b game_voices/ch5_wing_radio_hint_01.mp3
+OK 137644b game_voices/ch5_wing_radio_hint_03.mp3
+OK 142660b game_voices/ch5_wing_radio_hint_02.mp3
+OK 140988b game_voices/ch5_wing_radio_hint_04.mp3
+OK 24377b game_voices/ch5_wing_secret_02.mp3
+OK 37752b game_voices/ch5_wing_wing_finish_03.mp3
+OK 46111b game_voices/ch5_wing_wing_finish_01.mp3
+OK 73696b game_voices/ch6_build_01.mp3
+OK 84145b game_voices/ch5_wing_wing_finish_02.mp3
+OK 19362b game_voices/ch6_build_02.mp3
+OK 72025b game_voices/ch6_build_03.mp3
+OK 61576b game_voices/ch6_build_04.mp3
+OK 65337b game_voices/ch6_build_05.mp3
+OK 72860b game_voices/ch6_endings_ending_preserve_02.mp3
+OK 77458b game_voices/ch6_conclusion_01.mp3
+OK 13928b game_voices/ch6_endings_ending_purge_02.mp3
+OK 117582b game_voices/ch6_build_06.mp3
+OK 73696b game_voices/ch6_endings_ending_preserve_01.mp3
+OK 52798b game_voices/ch6_endings_ending_purge_01.mp3
+OK 57396b game_voices/ch6_endings_ending_return_02.mp3
+OK 92087b game_voices/ch6_endings_ending_return_01.mp3
+OK 77458b game_voices/ch6_final_talk_03.mp3
+OK 28975b game_voices/ch6_final_talk_04.mp3
+OK 64083b game_voices/ch6_intro_02.mp3
+OK 111313b game_voices/ch6_final_talk_02.mp3
+OK 109223b game_voices/ch6_intro_01.mp3
+OK 32736b game_voices/ch6_intro_03.mp3
+par done: 48/48 ok
