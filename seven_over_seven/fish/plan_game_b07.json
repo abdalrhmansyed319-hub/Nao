@@ -1,0 +1,434 @@
+[
+ {
+  "label": "ch6_intro_04",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "He's also under a beam. First things first."
+ },
+ {
+  "label": "ch6_intro_05",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "I came down seventy-one stairs. Tell me there's a plan."
+ },
+ {
+  "label": "ch6_intro_06",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "There's a wrench."
+ },
+ {
+  "label": "ch6_relay_done_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "The carrier catches. Under the hiss, very far off, thousands of people are humming the same song - in tune."
+ },
+ {
+  "label": "ch6_relay_done_02",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "That is the municipal signal. That is us."
+ },
+ {
+  "label": "ch6_vignette_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "'Step 9: notify those affected.' Step 9 has been removed with a razor."
+ },
+ {
+  "label": "ch6_vignette_02",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Page torn. Rule stands."
+ },
+ {
+  "label": "ch6_vignette_03",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "The handset hisses. Very far off, thousands of people are trying to remember the same song."
+ },
+ {
+  "label": "ch6_vignette_04",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Hold the line."
+ },
+ {
+  "label": "ch6_vignette_05",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A thermos and a knee brace, left at the foot of the service stairs."
+ },
+ {
+  "label": "ch6_vignette_06",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "She did owe the climb."
+ },
+ {
+  "label": "credits_credits_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Morrow finishes his shift knowing who he was, and choosing who he wants to be."
+ },
+ {
+  "label": "epilogue_epilogue_preserve_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Morrow isolates the reservoir and runs one safe line to a speaker. The Undertone will hold what it holds until someone asks."
+ },
+ {
+  "label": "epilogue_epilogue_preserve_02",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A new municipal office opens: MEMORY INQUIRIES AND RETURNS. There is, of course, a queue."
+ },
+ {
+  "label": "epilogue_epilogue_preserve_03",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Pip sleeps on the reception desk. The Undertone answers questions through a speaker, cautiously learning to speak as one voice."
+ },
+ {
+  "label": "epilogue_epilogue_purge_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Morrow turns the purge key. The Undertone does not scream."
+ },
+ {
+  "label": "epilogue_epilogue_purge_02",
+  "voice": "1b0534ea7ebe45088910d93501403e0d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Was any of it real?"
+ },
+ {
+  "label": "epilogue_epilogue_purge_03",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Morrow cannot answer before the water goes still."
+ },
+ {
+  "label": "epilogue_epilogue_purge_04",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Brindlewick celebrates another cheerful festival. Dot leaves the sanitation department."
+ },
+ {
+  "label": "epilogue_epilogue_purge_05",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Morrow continues working. He keeps a child's red shoe in his locker."
+ },
+ {
+  "label": "epilogue_epilogue_return_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Morrow opens the sluices a quarter turn at a time. The memories go home in a slow wave."
+ },
+ {
+  "label": "epilogue_epilogue_return_02",
+  "voice": "1b0534ea7ebe45088910d93501403e0d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Will they remember us?"
+ },
+ {
+  "label": "epilogue_epilogue_return_03",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "They'll remember enough to begin."
+ },
+ {
+  "label": "epilogue_epilogue_return_04",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Months later, public hearings take place. Dot runs a support line. Vale faces investigation."
+ },
+ {
+  "label": "epilogue_epilogue_return_05",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "There is grief, and anger, and a great deal of paperwork. Morrow repairs a surface fountain while people leave flowers nearby."
+ },
+ {
+  "label": "epilogue_job_epilogue_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "The depot light Morrow replaced burns through every night shift."
+ },
+ {
+  "label": "epilogue_job_epilogue_02",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Lantern Junction stays dry. Somebody has chalked a little skull on the pipe."
+ },
+ {
+  "label": "epilogue_job_epilogue_03",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "The Floodworks turbines hum evenly for the first time in years."
+ },
+ {
+  "label": "epilogue_job_epilogue_04",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "An old tram signal blinks green beneath the city, waiting for no one, happily."
+ },
+ {
+  "label": "epilogue_job_epilogue_05",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "The plant intercom now carries one rule: ask first."
+ },
+ {
+  "label": "epilogue_job_epilogue_06",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Deep below, a yellow lamp marks the way back."
+ },
+ {
+  "label": "interlude_1_arrive_01",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "I can hear it on the line. Bleed valves on the landings - they'll buy you seconds, if you can spare them."
+ },
+ {
+  "label": "interlude_1_arrive_02",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Something grabbed this grating from the other side. It's bent downward."
+ },
+ {
+  "label": "interlude_1_arrive_03",
+  "voice": "1b0534ea7ebe45088910d93501403e0d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Stay. It is quiet under the water."
+ },
+ {
+  "label": "interlude_1_arrive_04",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Tempting. No."
+ },
+ {
+  "label": "interlude_1_build_01",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Door. Shut. Stay shut. Thank you."
+ },
+ {
+  "label": "interlude_1_opening_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "The burst main has found the old surge shaft. Morrow is standing at the bottom of it."
+ },
+ {
+  "label": "interlude_1_opening_02",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Every spillway in the district is emptying into it at once."
+ },
+ {
+  "label": "interlude_1_opening_03",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Up! Service door at the top. Don't argue with the water, Morrow - just go up!"
+ },
+ {
+  "label": "interlude_2_build_01",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Somebody built a cathedral and then filled it with runoff."
+ },
+ {
+  "label": "interlude_2_build_02",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "The causeway to the west island is under there somewhere. Water doesn't have to be where you left it."
+ },
+ {
+  "label": "interlude_2_memorial_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Seven names. The fourth is M. BELL. Beneath it, scratched in later: 'He went back.'"
+ },
+ {
+  "label": "interlude_2_memorial_02",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Dot. There's a wall down here with my name on it."
+ },
+ {
+  "label": "interlude_2_memorial_03",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "...You weren't supposed to have to read that on your own. Come up when you're ready. I'll be on the line."
+ },
+ {
+  "label": "interlude_2_opening_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "The Great Cistern. It held a week of the city's water, once. It holds rather more than that now."
+ },
+ {
+  "label": "interlude_2_opening_02",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "The pontoons ride whatever height the water is given."
+ },
+ {
+  "label": "interlude_2_opening_03",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Sluice wheels set the level. Fill it to float a bridge. Drain it to find what it's sitting on."
+ },
+ {
+  "label": "interlude_2_opening_04",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "And if I drain all of it?"
+ }
+]
