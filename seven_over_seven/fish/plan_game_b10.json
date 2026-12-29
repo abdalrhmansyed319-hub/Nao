@@ -1,0 +1,83 @@
+[
+ {
+  "label": "journal_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_optional",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A child laughing. Then someone calling, again and again: 'Elly? Elly.'"
+ },
+ {
+  "label": "journal_02",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_optional",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Second set of pipes, labelled RECOLLECTION RETURN. Not to appear on public sewer maps. - by order, A.V."
+ },
+ {
+  "label": "journal_03",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_optional",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Echoes interfere with radio signals. A true municipal transmitter reads: low steady, middle pulsing, high silent. Trust the pattern, not the voice."
+ },
+ {
+  "label": "journal_04",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_optional",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A living man with a chipped front tooth stands beside a younger Dot outside the Quiet Plant. 'MORROW BELL - SENIOR MAINTENANCE ENGINEER.'"
+ },
+ {
+  "label": "journal_05",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_optional",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Citizens once volunteered to have traumatic memories removed. Under Order 14 the programme was extended for the public good. Consent is assumed."
+ },
+ {
+  "label": "journal_06",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_optional",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Seven names on a drowned wall. The fourth is M. BELL. Beneath it, scratched later: 'He went back. - D.W.'"
+ },
+ {
+  "label": "journal_07",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_optional",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A pay slip for M. BELL, Float Works, night rate. Pencilled on the back: 'Taught the new lad to let the water do the carrying.'"
+ },
+ {
+  "label": "journal_08",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_optional",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A night ledger. 'Lamps stay lit for the sleepers. M.B. says they are not sleepers, they are waiting.'"
+ },
+ {
+  "label": "journal_09",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_optional",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A girl counting to ten, then: 'You stand there, and I'll be you, and you can go.' A man laughs. It is Morrow's laugh."
+ }
+]
