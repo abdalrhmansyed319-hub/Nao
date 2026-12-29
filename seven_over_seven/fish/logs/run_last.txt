@@ -976,3 +976,15 @@ OK 92922b game_voices/system_interlock_03.mp3
 OK 94176b game_voices/system_interlock_04.mp3
 OK 99610b game_voices/system_interlock_05.mp3
 par done: 16/16 ok
+cmd json: {'cmd': 'game_batch', 'plan': 'plan_game_b10.json', 'workers': 4}
+parallel audition: 9 items, workers=4
+OK 93758b game_optional/journal_01.mp3
+OK 122598b game_optional/journal_02.mp3
+OK 135136b game_optional/journal_04.mp3
+OK 169409b game_optional/journal_03.mp3
+OK 153109b game_optional/journal_05.mp3
+OK 127195b game_optional/journal_07.mp3
+OK 143496b game_optional/journal_06.mp3
+OK 113820b game_optional/journal_08.mp3
+OK 136808b game_optional/journal_09.mp3
+par done: 9/9 ok
