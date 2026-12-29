@@ -906,3 +906,54 @@ OK 46947b game_voices/interlude_2_opening_02.mp3
 OK 89997b game_voices/interlude_2_opening_03.mp3
 OK 103371b game_voices/interlude_2_opening_01.mp3
 par done: 48/48 ok
+cmd json: {'cmd': 'game_batch', 'plan': 'plan_game_b08.json', 'workers': 8}
+parallel audition: 48 items, workers=8
+OK 41513b game_voices/interlude_3_build_01.mp3
+OK 50709b game_voices/interlude_4_build_02.mp3
+OK 93758b game_voices/interlude_3_opening_03.mp3
+OK 57814b game_voices/interlude_2_opening_05.mp3
+OK 74950b game_voices/interlude_4_build_01.mp3
+OK 77458b game_voices/interlude_3_opening_02.mp3
+OK 84145b game_voices/interlude_3_build_02.mp3
+OK 92922b game_voices/interlude_3_opening_01.mp3
+OK 82473b game_voices/interlude_4_opening_01.mp3
+OK 100864b game_voices/interlude_4_opening_02.mp3
+OK 80384b game_voices/interlude_4_build_03.mp3
+OK 57814b game_voices/interlude_4_opening_04.mp3
+OK 67009b game_voices/interlude_5_opening_03.mp3
+OK 121762b game_voices/interlude_4_opening_03.mp3
+OK 105461b game_voices/interlude_5_opening_01.mp3
+OK 96684b game_voices/interlude_5_opening_02.mp3
+OK 82473b game_voices/interlude_5_relay_memory_02.mp3
+OK 105461b game_voices/interlude_5_relay_memory_06.mp3
+OK 104625b game_voices/interlude_5_relay_memory_01.mp3
+OK 112149b game_voices/interlude_5_relay_memory_03.mp3
+OK 44439b game_voices/interlude_5_relay_memory_04.mp3
+OK 72025b game_voices/opening_opening_01.mp3
+OK 133047b game_voices/interlude_5_relay_memory_05.mp3
+OK 46947b game_voices/opening_opening_02.mp3
+OK 37752b game_voices/opening_opening_03.mp3
+OK 42349b game_voices/prologue_build_01.mp3
+OK 100864b game_voices/opening_opening_04.mp3
+OK 84145b game_voices/prologue_build_02.mp3
+OK 18526b game_voices/prologue_build_05.mp3
+OK 80802b game_voices/prologue_build_03.mp3
+OK 36498b game_voices/prologue_build_04.mp3
+OK 44021b game_voices/prologue_build_06.mp3
+OK 76622b game_voices/prologue_build_07.mp3
+OK 50709b game_voices/prologue_conclusion_01.mp3
+OK 53634b game_voices/prologue_intro_02.mp3
+OK 69935b game_voices/prologue_intro_04.mp3
+OK 63247b game_voices/prologue_intro_03.mp3
+OK 96684b game_voices/prologue_intro_01.mp3
+OK 40678b game_voices/prologue_intro_05.mp3
+OK 96684b game_voices/prologue_intro_06.mp3
+OK 23959b game_voices/prologue_intro_07.mp3
+OK 55724b game_voices/prologue_keepsake_01.mp3
+OK 63247b game_voices/prologue_keepsake_04.mp3
+OK 57814b game_voices/prologue_keepsake_02.mp3
+OK 37752b game_voices/prologue_keepsake_03.mp3
+OK 43185b game_voices/prologue_keepsake_05.mp3
+OK 50709b game_voices/prologue_keepsake_06.mp3
+OK 49037b game_voices/prologue_portrait_01.mp3
+par done: 48/48 ok
