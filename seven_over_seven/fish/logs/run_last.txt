@@ -544,3 +544,6 @@ OK fisher/fisher_x2_s06_01_t1.mp3 19226 bytes  voice=403ed27b55df476c943d0d922fa
 OK fisher/fisher_x3_s06_01_t0.mp3 16300 bytes  voice=72592a188a1043e686d9a75ef1e4d7cb
 OK fisher/fisher_x3_s06_01_t1.mp3 14628 bytes  voice=72592a188a1043e686d9a75ef1e4d7cb
 done
+cmd json: {'cmd': 'audition', 'plan': 'plan_test_now.json'}
+OK test_now/salem_test_now.mp3 104625 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+done
