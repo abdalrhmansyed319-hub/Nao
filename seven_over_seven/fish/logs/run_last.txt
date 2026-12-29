@@ -561,3 +561,15 @@ VOICE false_dot: ref=9aeeedf3016b48ddac2903336654c929 | title=Female | type=tts 
 VOICE archive_echo: ref=3c01410bba854673aea16c9273d24b51 | title=old radio | type=tts | state=trained | languages=en
 CREDITS: {"has_billing_history": false, "balance_status": "zero", "package_credit": "0", "reserved_credit": "0", "available_credit": "0", "has_credit": false, "_id": "178c41f2fea1407d92c843b20b76bc08", "user_id": "c82087be173d4682b3094f850e5899a7", "credit": "0", "cumulative_top_up": "0", "created_at": "2026-03-30T18:28:34.294000Z", "updated_at": "2026-03-30T18:28:34.294000Z", "has_phone_sha256": false, "has_free_credit": false}
 verify done: 10/10 voices OK
+cmd json: {'cmd': 'audition', 'plan': 'plan_game_audition1.json'}
+OK game_audition1/bell_chamber_break_out_01.mp3 67427 bytes  voice=69cea74eb8bb4a9c9403cdc795010229
+OK game_audition1/bell_chamber_final_trap_02.mp3 55724 bytes  voice=b3d92feda7b34d2382a43bb5d86eba4d
+OK game_audition1/ch1_inspect_pump_02.mp3 85399 bytes  voice=7e06539ec26b4db5ba3f11d102ead0ee
+OK game_audition1/ch4_vale_03.mp3 90833 bytes  voice=4d651f632170479ea4d305ad7db6486a
+OK game_audition1/ch6_final_talk_01.mp3 127613 bytes  voice=1b0534ea7ebe45088910d93501403e0d
+OK game_audition1/ch5_wing_secret_01.mp3 51127 bytes  voice=60ae5c99efb0425bb50586aff16d3c58
+OK game_audition1/ch4_orientation_01.mp3 51962 bytes  voice=37ba9c63862845758bf6edc3c85256c9
+OK game_audition1/ch4_orientation_02.mp3 58650 bytes  voice=5e2ce229bce247dcbe0bce186bc741d8
+OK game_audition1/ch3_false_dot_02.mp3 60740 bytes  voice=9aeeedf3016b48ddac2903336654c929
+OK game_audition1/ch1_keepsake_02.mp3 56560 bytes  voice=3c01410bba854673aea16c9273d24b51
+done
