@@ -167,6 +167,69 @@ def cmd_audition(plan_path):
     print('done')
 
 
+def cmd_audition_par(plan_path, workers=4):
+    """Parallel version of cmd_audition for large batches (Last Shift Below game).
+
+    Same request shape/settings as the sequential audition, but items run in a
+    thread pool. A failed request (e.g. HTTP 429 rate-limit, which the server
+    rejected before generation) is retried with backoff. Files that already
+    exist (>2000 bytes, e.g. committed by a previous batch) are skipped, so a
+    run can be safely resumed by re-pushing the same plan.
+    """
+    from concurrent.futures import ThreadPoolExecutor, as_completed
+    import random
+    import threading
+    plan = json.load(open(plan_path, encoding='utf-8'))
+    lock = threading.Lock()
+
+    def one(it):
+        label = it['label']
+        outdir = it.get('outdir') or 'out'
+        os.makedirs(outdir, exist_ok=True)
+        ext = it.get('format', 'mp3')
+        fn = os.path.join(outdir, f"{label}.{ext}")
+        if os.path.exists(fn) and os.path.getsize(fn) > 2000:
+            return (label, 'SKIP', fn)
+        body = {'text': it['text'], 'reference_id': it['voice'], 'format': ext}
+        if it.get('speed'):
+            body['prosody'] = {'speed': float(it['speed']), 'volume': 0}
+        if it.get('language'):
+            body['language'] = it['language']
+        if it.get('temperature') is not None:
+            body['temperature'] = float(it['temperature'])
+        if it.get('top_p') is not None:
+            body['top_p'] = float(it['top_p'])
+        last = ''
+        for attempt in range(5):
+            try:
+                audio = req('POST', '/v1/tts', dict(body), raw=True)
+                open(fn, 'wb').write(audio)
+                return (label, f'OK {len(audio)}b', fn)
+            except SystemExit as e:
+                last = str(e)
+                wait = 20 * (attempt + 1) + random.uniform(0, 5)
+                with lock:
+                    print(f'FAIL {label} attempt {attempt+1}: {e} (retry in {wait:.0f}s)', flush=True)
+                time.sleep(wait)
+            except Exception as e:
+                last = f'{type(e).__name__}: {e}'
+                time.sleep(10 * (attempt + 1))
+        return (label, f'FAIL {last}', fn)
+
+    workers = int(workers or 4)
+    print(f'parallel audition: {len(plan)} items, workers={workers}', flush=True)
+    results = []
+    with ThreadPoolExecutor(max_workers=workers) as ex:
+        futs = {ex.submit(one, it): it['label'] for it in plan}
+        for fut in as_completed(futs):
+            r = fut.result()
+            results.append(r)
+            with lock:
+                print(f'{r[1]} {r[2]}', flush=True)
+    ok = sum(1 for r in results if r[1].startswith('OK') or r[1] == 'SKIP')
+    print(f'par done: {ok}/{len(plan)} ok')
+
+
 def cmd_search_many(path):
     spec = json.load(open(path, encoding='utf-8'))
     os.makedirs('logs', exist_ok=True)
@@ -205,6 +268,8 @@ def cmd_run(path):
         cmd_search_many(c.get('spec', 'search_many.json'))
     elif kind == 'verify':
         cmd_verify(c.get('voices', {}))
+    elif kind == 'game_batch':
+        cmd_audition_par(c.get('plan', 'plan.json'), c.get('workers', 4))
     elif kind == 'tts':
         # single tts: {"cmd":"tts","voice":"id","text":"...","label":"x","model":"s3-pro-free"}
         cmd_audition([c])
