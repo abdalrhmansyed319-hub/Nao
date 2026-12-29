@@ -855,3 +855,54 @@ OK 111313b game_voices/ch6_final_talk_02.mp3
 OK 109223b game_voices/ch6_intro_01.mp3
 OK 32736b game_voices/ch6_intro_03.mp3
 par done: 48/48 ok
+cmd json: {'cmd': 'game_batch', 'plan': 'plan_game_b07.json', 'workers': 8}
+parallel audition: 48 items, workers=8
+OK 18526b game_voices/ch6_intro_06.mp3
+OK 48201b game_voices/ch6_intro_04.mp3
+OK 37334b game_voices/ch6_vignette_02.mp3
+OK 54888b game_voices/ch6_relay_done_02.mp3
+OK 62411b game_voices/ch6_intro_05.mp3
+OK 87071b game_voices/ch6_vignette_01.mp3
+OK 100864b game_voices/ch6_vignette_03.mp3
+OK 126359b game_voices/ch6_relay_done_01.mp3
+OK 26885b game_voices/ch6_vignette_06.mp3
+OK 17272b game_voices/ch6_vignette_04.mp3
+OK 101700b game_voices/epilogue_epilogue_preserve_02.mp3
+OK 127613b game_voices/epilogue_epilogue_preserve_01.mp3
+OK 64083b game_voices/ch6_vignette_05.mp3
+OK 78712b game_voices/credits_credits_01.mp3
+OK 67427b game_voices/epilogue_epilogue_purge_01.mp3
+OK 120508b game_voices/epilogue_epilogue_preserve_03.mp3
+OK 34826b game_voices/epilogue_epilogue_purge_02.mp3
+OK 45275b game_voices/epilogue_epilogue_purge_03.mp3
+OK 70771b game_voices/epilogue_epilogue_purge_05.mp3
+OK 83309b game_voices/epilogue_epilogue_purge_04.mp3
+OK 95012b game_voices/epilogue_epilogue_return_01.mp3
+OK 33990b game_voices/epilogue_epilogue_return_02.mp3
+OK 28975b game_voices/epilogue_epilogue_return_03.mp3
+OK 103371b game_voices/epilogue_epilogue_return_04.mp3
+OK 129285b game_voices/epilogue_epilogue_return_05.mp3
+OK 51127b game_voices/epilogue_job_epilogue_06.mp3
+OK 60740b game_voices/epilogue_job_epilogue_01.mp3
+OK 86235b game_voices/epilogue_job_epilogue_04.mp3
+OK 63247b game_voices/epilogue_job_epilogue_05.mp3
+OK 74114b game_voices/epilogue_job_epilogue_02.mp3
+OK 67009b game_voices/epilogue_job_epilogue_03.mp3
+OK 89997b game_voices/interlude_1_arrive_01.mp3
+OK 66173b game_voices/interlude_1_arrive_02.mp3
+OK 63247b game_voices/interlude_1_arrive_03.mp3
+OK 27303b game_voices/interlude_1_arrive_04.mp3
+OK 49873b game_voices/interlude_1_build_01.mp3
+OK 77458b game_voices/interlude_1_opening_01.mp3
+OK 78712b game_voices/interlude_1_opening_03.mp3
+OK 59486b game_voices/interlude_1_opening_02.mp3
+OK 56560b game_voices/interlude_2_build_01.mp3
+OK 84145b game_voices/interlude_2_build_02.mp3
+OK 48201b game_voices/interlude_2_memorial_02.mp3
+OK 103371b game_voices/interlude_2_memorial_01.mp3
+OK 77876b game_voices/interlude_2_memorial_03.mp3
+OK 26885b game_voices/interlude_2_opening_04.mp3
+OK 46947b game_voices/interlude_2_opening_02.mp3
+OK 89997b game_voices/interlude_2_opening_03.mp3
+OK 103371b game_voices/interlude_2_opening_01.mp3
+par done: 48/48 ok
