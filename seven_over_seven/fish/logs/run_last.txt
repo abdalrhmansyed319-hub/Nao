@@ -547,3 +547,17 @@ done
 cmd json: {'cmd': 'audition', 'plan': 'plan_test_now.json'}
 OK test_now/salem_test_now.mp3 104625 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
 done
+cmd json: {'cmd': 'verify', 'voices': {'morrow': 'b3d92feda7b34d2382a43bb5d86eba4d', 'dot': '7e06539ec26b4db5ba3f11d102ead0ee', 'vale': '4d651f632170479ea4d305ad7db6486a', 'undertone': '1b0534ea7ebe45088910d93501403e0d', 'elly': '60ae5c99efb0425bb50586aff16d3c58', 'narrator': '69cea74eb8bb4a9c9403cdc795010229', 'radio': '37ba9c63862845758bf6edc3c85256c9', 'municipal': '5e2ce229bce247dcbe0bce186bc741d8', 'false_dot': '9aeeedf3016b48ddac2903336654c929', 'archive_echo': '3c01410bba854673aea16c9273d24b51'}}
+model env: s3-pro-free
+VOICE morrow: ref=b3d92feda7b34d2382a43bb5d86eba4d | title=Black | type=tts | state=trained | languages=en
+VOICE dot: ref=7e06539ec26b4db5ba3f11d102ead0ee | title=Woman | type=tts | state=trained | languages=en
+VOICE vale: ref=4d651f632170479ea4d305ad7db6486a | title=Omni man | type=tts | state=trained | languages=en
+VOICE undertone: ref=1b0534ea7ebe45088910d93501403e0d | title=Scary | type=tts | state=trained | languages=en
+VOICE elly: ref=60ae5c99efb0425bb50586aff16d3c58 | title=Child | type=tts | state=trained | languages=en
+VOICE narrator: ref=69cea74eb8bb4a9c9403cdc795010229 | title=narrator | type=tts | state=trained | languages=en
+VOICE radio: ref=37ba9c63862845758bf6edc3c85256c9 | title=radio | type=tts | state=trained | languages=en
+VOICE municipal: ref=5e2ce229bce247dcbe0bce186bc741d8 | title=Recording  | type=tts | state=trained | languages=en
+VOICE false_dot: ref=9aeeedf3016b48ddac2903336654c929 | title=Female | type=tts | state=trained | languages=en
+VOICE archive_echo: ref=3c01410bba854673aea16c9273d24b51 | title=old radio | type=tts | state=trained | languages=en
+CREDITS: {"has_billing_history": false, "balance_status": "zero", "package_credit": "0", "reserved_credit": "0", "available_credit": "0", "has_credit": false, "_id": "178c41f2fea1407d92c843b20b76bc08", "user_id": "c82087be173d4682b3094f850e5899a7", "credit": "0", "cumulative_top_up": "0", "created_at": "2026-03-30T18:28:34.294000Z", "updated_at": "2026-03-30T18:28:34.294000Z", "has_phone_sha256": false, "has_free_credit": false}
+verify done: 10/10 voices OK
