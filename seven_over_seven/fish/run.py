@@ -56,6 +56,31 @@ def cmd_probe():
     print('OK')
 
 
+def cmd_verify(voices):
+    """Check each reference_id (GET /model/{id}) + account credits. No TTS is generated."""
+    print('model env:', MODEL)
+    ok = 0
+    for profile, ref in voices.items():
+        try:
+            d = req('GET', f'/model/{ref}')
+            title = d.get('title') or d.get('name')
+            langs = ','.join(d.get('languages') or [])
+            print(f"VOICE {profile}: ref={ref} | title={title} | type={d.get('type')} | state={d.get('state')} | languages={langs}")
+            ok += 1
+        except SystemExit as e:
+            print(f"VOICE {profile}: ref={ref} | FAIL {e}")
+        except Exception as e:
+            print(f"VOICE {profile}: ref={ref} | ERROR {type(e).__name__}: {e}")
+    try:
+        c = req('GET', '/wallet/self/api-credit?check_free_credit=true')
+        print('CREDITS:', json.dumps(c, ensure_ascii=False)[:1000])
+    except SystemExit as e:
+        print('CREDITS FAIL:', e)
+    except Exception as e:
+        print(f'CREDITS ERROR {type(e).__name__}: {e}')
+    print(f'verify done: {ok}/{len(voices)} voices OK')
+
+
 def cmd_search(lang, query, page_size=20):
     q = urllib.parse.urlencode({'title': query, 'page_size': page_size, 'sort_by': 'task_count'})
     if lang and lang != '-':
@@ -178,6 +203,8 @@ def cmd_run(path):
         cmd_audition(c.get('plan', 'plan.json'))
     elif kind == 'search_many':
         cmd_search_many(c.get('spec', 'search_many.json'))
+    elif kind == 'verify':
+        cmd_verify(c.get('voices', {}))
     elif kind == 'tts':
         # single tts: {"cmd":"tts","voice":"id","text":"...","label":"x","model":"s3-pro-free"}
         cmd_audition([c])
