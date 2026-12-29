@@ -753,3 +753,54 @@ OK 85399b game_voices/ch4_orientation_03.mp3
 OK 72025b game_voices/ch4_orientation_04.mp3
 OK 97938b game_voices/ch4_orientation_05.mp3
 par done: 48/48 ok
+cmd json: {'cmd': 'game_batch', 'plan': 'plan_game_b05.json', 'workers': 8}
+parallel audition: 48 items, workers=8
+OK 13928b game_voices/ch4_orientation_08.mp3
+OK 21451b game_voices/ch4_orientation_09.mp3
+OK 25213b game_voices/ch4_orientation_07.mp3
+OK 62411b game_voices/ch4_orientation_06.mp3
+OK 54888b game_voices/ch4_vale_02.mp3
+OK 82473b game_voices/ch4_orientation_10.mp3
+OK 47365b game_voices/ch4_vale_01.mp3
+OK 61576b game_voices/ch4_vale_04.mp3
+OK 42349b game_voices/ch4_vale_05.mp3
+OK 97938b game_voices/ch4_vignette_03.mp3
+OK 134300b game_voices/ch4_vignette_01.mp3
+OK 104625b game_voices/ch4_vale_06.mp3
+OK 33990b game_voices/ch4_vignette_02.mp3
+OK 144331b game_voices/ch4_vignette_05.mp3
+OK 45275b game_voices/ch4_vignette_04.mp3
+OK 34826b game_voices/ch4_vignette_06.mp3
+OK 83309b game_voices/ch4_vignette_07.mp3
+OK 43185b game_voices/ch4_vignette_08.mp3
+OK 30647b game_voices/ch4_wing_intro_02.mp3
+OK 87071b game_voices/ch4_wing_intro_01.mp3
+OK 91251b game_voices/ch4_wing_radio_hint_01.mp3
+OK 49037b game_voices/ch4_wing_intro_03.mp3
+OK 128449b game_voices/ch4_wing_radio_hint_02.mp3
+OK 120926b game_voices/ch4_wing_radio_hint_03.mp3
+OK 18526b game_voices/ch4_wing_secret_01.mp3
+OK 60322b game_voices/ch4_wing_wing_finish_01.mp3
+OK 29811b game_voices/ch4_wing_wing_finish_03.mp3
+OK 61576b game_voices/ch5_final_day_chamber_alarm_01.mp3
+OK 69935b game_voices/ch4_wing_wing_finish_02.mp3
+OK 36498b game_voices/ch5_final_day_chamber_choice_01.mp3
+OK 95012b game_voices/ch5_conclusion_01.mp3
+OK 41513b game_voices/ch5_final_day_chamber_alarm_02.mp3
+OK 93758b game_voices/ch5_final_day_chamber_choice_02.mp3
+OK 28139b game_voices/ch5_final_day_chamber_truth_01.mp3
+OK 57396b game_voices/ch5_final_day_chamber_truth_03.mp3
+OK 37752b game_voices/ch5_intro_02.mp3
+OK 76622b game_voices/ch5_intro_01.mp3
+OK 54052b game_voices/ch5_keepsake_01.mp3
+OK 30647b game_voices/ch5_final_day_chamber_truth_02.mp3
+OK 107551b game_voices/ch5_intro_03.mp3
+OK 29811b game_voices/ch5_keepsake_03.mp3
+OK 49873b game_voices/ch5_keepsake_02.mp3
+OK 41513b game_voices/ch5_keepsake_05.mp3
+OK 52798b game_voices/ch5_keepsake_04.mp3
+OK 63247b game_voices/ch5_keepsake_06.mp3
+OK 37334b game_voices/ch5_pool_01.mp3
+OK 23123b game_voices/ch5_pool_03.mp3
+OK 31065b game_voices/ch5_pool_02.mp3
+par done: 48/48 ok
