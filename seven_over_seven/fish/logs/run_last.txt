@@ -573,3 +573,30 @@ OK game_audition1/ch4_orientation_02.mp3 58650 bytes  voice=5e2ce229bce247dcbe0b
 OK game_audition1/ch3_false_dot_02.mp3 60740 bytes  voice=9aeeedf3016b48ddac2903336654c929
 OK game_audition1/ch1_keepsake_02.mp3 56560 bytes  voice=3c01410bba854673aea16c9273d24b51
 done
+cmd json: {'cmd': 'game_batch', 'plan': 'plan_game_b01.json', 'workers': 4}
+parallel audition: 24 items, workers=4
+OK 80384b game_voices/bell_chamber_opening_01.mp3
+OK 88325b game_voices/bell_chamber_break_out_02.mp3
+OK 80802b game_voices/bell_chamber_final_trap_01.mp3
+OK 92922b game_voices/bell_chamber_opening_02.mp3
+OK 86235b game_voices/bell_chamber_ring_02.mp3
+OK 89997b game_voices/bell_chamber_opening_03.mp3
+OK 74950b game_voices/bell_chamber_ring_01.mp3
+OK 90833b game_voices/bell_chamber_opening_04.mp3
+OK 70771b game_voices/bell_chamber_ring_03.mp3
+OK 93758b game_voices/bell_chamber_sluice_opened_01.mp3
+OK 85399b game_voices/bell_chamber_sluice_opened_02.mp3
+OK 82473b game_voices/bell_chamber_start_phase_three_01.mp3
+OK 93758b game_voices/bell_chamber_start_phase_three_02.mp3
+OK 60740b game_voices/bell_chamber_start_phase_two_01.mp3
+OK 33572b game_voices/ch1_build_01.mp3
+OK 84563b game_voices/bell_chamber_start_phase_two_02.mp3
+OK 46947b game_voices/ch1_build_02.mp3
+OK 54052b game_voices/ch1_build_03.mp3
+OK 47365b game_voices/ch1_build_04.mp3
+OK 79548b game_voices/ch1_build_05.mp3
+OK 38588b game_voices/ch1_build_06.mp3
+OK 66173b game_voices/ch1_build_07.mp3
+OK 84563b game_voices/ch1_conclusion_01.mp3
+OK 64501b game_voices/ch1_inspect_pump_01.mp3
+par done: 24/24 ok
