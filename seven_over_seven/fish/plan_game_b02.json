@@ -1,0 +1,434 @@
+[
+ {
+  "label": "ch1_inspect_pump_03",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "You make it sound so normal."
+ },
+ {
+  "label": "ch1_inspect_pump_04",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Still locked from inside. Port's in the south wall."
+ },
+ {
+  "label": "ch1_inspect_pump_05",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A child's red shoe is lodged in the mechanism. Morrow eases it free."
+ },
+ {
+  "label": "ch1_inspect_pump_06",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "...That wasn't the pipe."
+ },
+ {
+  "label": "ch1_inspect_pump_07",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Pipes carry sound. Bag it and clear Lantern Junction: three valves, painted markings."
+ },
+ {
+  "label": "ch1_intro_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Lantern Junction. Every drain in the old quarter ends up here."
+ },
+ {
+  "label": "ch1_intro_02",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Service Tunnels. Pump 3 is past the junction, south-east. The station's by the ladder if you need it."
+ },
+ {
+  "label": "ch1_intro_03",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Right. That pipe is screaming. I'll mark it urgent."
+ },
+ {
+  "label": "ch1_keepsake_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A gold ring caught in a drain trap."
+ },
+ {
+  "label": "ch1_keepsake_03",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A tiny rubber duck wearing a painted hard hat."
+ },
+ {
+  "label": "ch1_keepsake_04",
+  "voice": "3c01410bba854673aea16c9273d24b51",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Squeak him when the pipe's clear. So I know you're all right."
+ },
+ {
+  "label": "ch1_keepsake_05",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "One return to Lantern Street. Never used."
+ },
+ {
+  "label": "ch1_keepsake_06",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Meet me by the lamps. Seven. Don't forget."
+ },
+ {
+  "label": "ch1_lights_out_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "One by one, the lights go out."
+ },
+ {
+  "label": "ch1_lights_out_02",
+  "voice": "1b0534ea7ebe45088910d93501403e0d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "You left me here."
+ },
+ {
+  "label": "ch1_lights_out_03",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Dot. Who else is on shift?"
+ },
+ {
+  "label": "ch1_lights_out_04",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Nobody. There is no one else underground. Restart the pump and get the lights back."
+ },
+ {
+  "label": "ch1_pump_restart_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "The pump roars, the right way round this time."
+ },
+ {
+  "label": "ch1_pump_restart_02",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Something tall beneath the water folds up, and sinks."
+ },
+ {
+  "label": "ch1_pump_restart_03",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A pressure surge bursts the Floodworks gate."
+ },
+ {
+  "label": "ch1_pump_restart_04",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "That gauge just - Morrow, that's the flood gate. NEW PRIORITY: CONTAIN FLOODING."
+ },
+ {
+  "label": "ch1_pump_restart_05",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A little leak becomes a big leak. A big leak becomes a meeting."
+ },
+ {
+  "label": "ch1_red_shoe_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A child laughs. Someone calls:"
+ },
+ {
+  "label": "ch1_red_shoe_02",
+  "voice": "3c01410bba854673aea16c9273d24b51",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Elly."
+ },
+ {
+  "label": "ch1_toggle_01",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Clog's starved, spill's open, pump's fed. The pipe has stopped screaming."
+ },
+ {
+  "label": "ch1_toggle_02",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Something squeaks from behind a grate in the pipe room, north of the junction."
+ },
+ {
+  "label": "ch1_vignette_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Two tin cups on a bench. One has grown a skin of turquoise. The other is still warm."
+ },
+ {
+  "label": "ch1_vignette_02",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Who is keeping it warm?"
+ },
+ {
+  "label": "ch1_vignette_03",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A crate stencilled NIGHT OF CLEAR WATERS - DOSING CONCENTRATE. Every bottle is empty."
+ },
+ {
+  "label": "ch1_vignette_04",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Leave yesterday behind. In bulk."
+ },
+ {
+  "label": "ch1_vignette_05",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A framed photograph hung low on the wall. Somebody has very carefully scraped out one of the faces."
+ },
+ {
+  "label": "ch1_vignette_06",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "You can scrape the face. The frame still remembers the shape."
+ },
+ {
+  "label": "ch1_vignette_07",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A bed roll, a child's drawing of a tall man in an orange vest, and the words THE ONE WHO DID NOT LEAVE."
+ },
+ {
+  "label": "ch1_vignette_08",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "That is a lot of vest."
+ },
+ {
+  "label": "ch1_wing_done_01",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Homes has water. The junction has a little, round the back way."
+ },
+ {
+  "label": "ch1_wing_done_02",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "The crossover. Nobody remembers it is there."
+ },
+ {
+  "label": "ch1_wing_done_03",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "It remembers us."
+ },
+ {
+  "label": "ch1_wing_radio_01",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "That old manifold feeds Lantern Street. The floodgate interlock won't release until both mains read in band."
+ },
+ {
+  "label": "ch1_wing_radio_02",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "And if I open everything?"
+ },
+ {
+  "label": "ch1_wing_radio_03",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Then it bursts, and you learn something. Read the diagram first."
+ },
+ {
+  "label": "ch2_build_01",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Turbine 1 is clear. Now it needs water: channel selector, control gallery."
+ },
+ {
+  "label": "ch2_build_02",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Coupling's sheared. There'll be a spare in stores, north of the spillway."
+ },
+ {
+  "label": "ch2_build_03",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "All three turbines. The lift has power. Get in before it changes its mind."
+ },
+ {
+  "label": "ch2_build_04",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "The lift rises through a shaft full of hanging pipes."
+ },
+ {
+  "label": "ch2_build_05",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Faces surface in the water below, and sink, and surface."
+ },
+ {
+  "label": "ch2_build_06",
+  "voice": "1b0534ea7ebe45088910d93501403e0d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Morrow."
+ },
+ {
+  "label": "ch2_build_07",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A second set of pipes, labelled RECOLLECTION RETURN. The official sewer map does not show them."
+ },
+ {
+  "label": "ch2_build_08",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Dot, what's a recollection return?"
+ }
+]
