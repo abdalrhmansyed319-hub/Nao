@@ -1,0 +1,434 @@
+[
+ {
+  "label": "interlude_2_opening_05",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Then you'll see the bottom. Some people would rather you didn't."
+ },
+ {
+  "label": "interlude_3_build_01",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Half of these plates are more rust than plate."
+ },
+ {
+  "label": "interlude_3_build_02",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Maintenance rule: bright rivets were replaced this decade. The rest were not."
+ },
+ {
+  "label": "interlude_3_opening_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Vale's purge has woken the whole plant. The service line between the two of them is running flat out."
+ },
+ {
+  "label": "interlude_3_opening_02",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Red lamp. One breath. Then several tonnes of municipal equipment."
+ },
+ {
+  "label": "interlude_3_opening_03",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Dot? Still static. All right. Wait for the lamp, walk under, don't admire it."
+ },
+ {
+  "label": "interlude_4_build_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "The tram shudders, lights one window at a time, and remembers its route."
+ },
+ {
+  "label": "interlude_4_build_02",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Somebody down that street was still listening for the last one."
+ },
+ {
+  "label": "interlude_4_build_03",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "No power. Three fuse sockets, all empty. Shops keep spares."
+ },
+ {
+  "label": "interlude_4_opening_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Lantern Street. The festival lamps are still up. Somebody has been keeping them lit."
+ },
+ {
+  "label": "interlude_4_opening_02",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "It has no eyes. It stops, turns its whole head, and waits for the street to make a sound."
+ },
+ {
+  "label": "interlude_4_opening_03",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Stay out of the standing water, and walk. If you must make a noise, make it somewhere you aren't - the shop bells still work."
+ },
+ {
+  "label": "interlude_4_opening_04",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A distraction with a brass clapper. Civilised."
+ },
+ {
+  "label": "interlude_5_opening_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "The relay gallery. Everything the reservoir holds is wired through this room, and the room is still live."
+ },
+ {
+  "label": "interlude_5_opening_02",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "The blast door has not moved in years. The inspection hatch is exactly one hand wide."
+ },
+ {
+  "label": "interlude_5_opening_03",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "You know what I'm going to ask you. I know what you're going to say. Off you go."
+ },
+ {
+  "label": "interlude_5_relay_memory_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A memory comes up the wire: rice in someone's hair, and a voice saying 'Don't you dare forget this.'"
+ },
+ {
+  "label": "interlude_5_relay_memory_02",
+  "voice": "1b0534ea7ebe45088910d93501403e0d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Somebody asked us to keep that one. Then they forgot they had asked."
+ },
+ {
+  "label": "interlude_5_relay_memory_03",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A small shoe on wet stone. 'Elly? Elly.' Over and over, getting further away."
+ },
+ {
+  "label": "interlude_5_relay_memory_04",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "...I was running. I remember I was running."
+ },
+ {
+  "label": "interlude_5_relay_memory_05",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Eight minutes. A door held against the water with a skeleton's whole weight. A woman on the radio, crying, saying 'Come back up.'"
+ },
+ {
+  "label": "interlude_5_relay_memory_06",
+  "voice": "1b0534ea7ebe45088910d93501403e0d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "You did not leave. That is why there was nothing left of you to leave with."
+ },
+ {
+  "label": "opening_opening_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Rain falls over Brindlewick. Festival banners hang across the streets."
+ },
+ {
+  "label": "opening_opening_02",
+  "voice": "37ba9c63862845758bf6edc3c85256c9",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Leave yesterday behind at the Night of Clear Waters!"
+ },
+ {
+  "label": "opening_opening_03",
+  "voice": "37ba9c63862845758bf6edc3c85256c9",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "BRINDLEWICK: NOTHING TROUBLES US FOR LONG."
+ },
+ {
+  "label": "opening_opening_04",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Below the streets, someone has to keep it all flowing. Tonight, as every night, that is Morrow."
+ },
+ {
+  "label": "prologue_build_01",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "She votes for herself. I've seen the ballot."
+ },
+ {
+  "label": "prologue_build_02",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "New bulb. The depot may now be disappointed in itself with full visibility."
+ },
+ {
+  "label": "prologue_build_03",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "That's you through. Pump 3, Lantern Junction, and report anything unusual."
+ },
+ {
+  "label": "prologue_build_04",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "The water is bright turquoise."
+ },
+ {
+  "label": "prologue_build_05",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "...Unusually?"
+ },
+ {
+  "label": "prologue_build_06",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "'Unusual' is doing a lot of work tonight."
+ },
+ {
+  "label": "prologue_build_07",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Lamp works. It has found: a dark room. Outstanding."
+ },
+ {
+  "label": "prologue_conclusion_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "The depot remembers Morrow better than Morrow does."
+ },
+ {
+  "label": "prologue_intro_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Brindlewick Sanitation. Maintenance depot. 11:40 at night, on festival night."
+ },
+ {
+  "label": "prologue_intro_02",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Morrow looks at his hand. One finger is missing."
+ },
+ {
+  "label": "prologue_intro_03",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Right. There you are. In the lunchbox. Good start to the shift."
+ },
+ {
+  "label": "prologue_intro_04",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Night shift, this is dispatch. Morrow - are all your pieces present?"
+ },
+ {
+  "label": "prologue_intro_05",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Most of them. Define 'present'."
+ },
+ {
+  "label": "prologue_intro_06",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Hard hat, wrench, work order. And please try not to lose anything important. Again."
+ },
+ {
+  "label": "prologue_intro_07",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Locker 7 first."
+ },
+ {
+  "label": "prologue_keepsake_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A mint tin labelled 'SPARES - DO NOT EAT'."
+ },
+ {
+  "label": "prologue_keepsake_02",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Morrow, third one this month. Label them. - D."
+ },
+ {
+  "label": "prologue_keepsake_03",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A paper crown sealed in a jar."
+ },
+ {
+  "label": "prologue_keepsake_04",
+  "voice": "3c01410bba854673aea16c9273d24b51",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "King of the depot! All hail! ...Put me down, the pair of you."
+ },
+ {
+  "label": "prologue_keepsake_05",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A brass badge with the name scratched away."
+ },
+ {
+  "label": "prologue_keepsake_06",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "ISSUED TO SENIOR STAFF. RETURN ON SEPARATION."
+ },
+ {
+  "label": "prologue_portrait_01",
+  "voice": "37ba9c63862845758bf6edc3c85256c9",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "DOT WREN - DISPATCHER OF THE YEAR."
+ }
+]
