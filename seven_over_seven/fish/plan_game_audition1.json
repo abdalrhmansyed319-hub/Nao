@@ -1,0 +1,92 @@
+[
+ {
+  "label": "bell_chamber_break_out_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_audition1",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Inside the cage the voices stop arguing, and pull the same way."
+ },
+ {
+  "label": "bell_chamber_final_trap_02",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_audition1",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A bell's for calling people home. Let's see if it still works."
+ },
+ {
+  "label": "ch1_inspect_pump_02",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_audition1",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "There's a narrow maintenance port in the south wall. You could... you know. Send a hand."
+ },
+ {
+  "label": "ch4_vale_03",
+  "voice": "4d651f632170479ea4d305ad7db6486a",
+  "language": "en",
+  "outdir": "game_audition1",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "At midnight the fireworks go up. Nobody will hear the Separator being destroyed."
+ },
+ {
+  "label": "ch6_final_talk_01",
+  "voice": "1b0534ea7ebe45088910d93501403e0d",
+  "language": "en",
+  "outdir": "game_audition1",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "We kept what they threw away. Their weddings. Their children. Their worst day."
+ },
+ {
+  "label": "ch5_wing_secret_01",
+  "voice": "60ae5c99efb0425bb50586aff16d3c58",
+  "language": "en",
+  "outdir": "game_audition1",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "You stand there, and I'll be you, and you can go."
+ },
+ {
+  "label": "ch4_orientation_01",
+  "voice": "37ba9c63862845758bf6edc3c85256c9",
+  "language": "en",
+  "outdir": "game_audition1",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Welcome to the Quiet Plant. Nothing troubles you for long."
+ },
+ {
+  "label": "ch4_orientation_02",
+  "voice": "5e2ce229bce247dcbe0bce186bc741d8",
+  "language": "en",
+  "outdir": "game_audition1",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Citizens once volunteered to have painful memories removed."
+ },
+ {
+  "label": "ch3_false_dot_02",
+  "voice": "9aeeedf3016b48ddac2903336654c929",
+  "language": "en",
+  "outdir": "game_audition1",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "It's Dot. Door B. And take your time, the floor's slick."
+ },
+ {
+  "label": "ch1_keepsake_02",
+  "voice": "3c01410bba854673aea16c9273d24b51",
+  "language": "en",
+  "outdir": "game_audition1",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "If I don't remember the wedding, I can't miss him. Can I?"
+ }
+]

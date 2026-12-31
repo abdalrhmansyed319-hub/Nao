@@ -1,0 +1,990 @@
+cmd json: {'cmd': 'audition', 'plan': 'plan_drama_test.json'}
+FAIL d_salem_whisper attempt 1: HTTP 402 on /v1/tts: {"status":402,"message":"Insufficient API credit for this model. For text-to-speech you can generate for free right now with the model s2.1-pro-free (send the header `model: s2.1-pro-free`). To use paid models, add API credit at https://fish.audio/app/developers/billing (API credit is separate from your subscription credits). Pricing and models: https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits"}
+OK test_drama/d_salem_whisper.mp3 21315 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+FAIL d_salem_calm attempt 1: HTTP 402 on /v1/tts: {"status":402,"message":"Insufficient API credit for this model. For text-to-speech you can generate for free right now with the model s2.1-pro-free (send the header `model: s2.1-pro-free`). To use paid models, add API credit at https://fish.audio/app/developers/billing (API credit is separate from your subscription credits). Pricing and models: https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits"}
+OK test_drama/d_salem_calm.mp3 78576 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+FAIL d_rushdi_panic attempt 1: HTTP 402 on /v1/tts: {"status":402,"message":"Insufficient API credit for this model. For text-to-speech you can generate for free right now with the model s2.1-pro-free (send the header `model: s2.1-pro-free`). To use paid models, add API credit at https://fish.audio/app/developers/billing (API credit is separate from your subscription credits). Pricing and models: https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits"}
+OK test_drama/d_rushdi_panic.mp3 45975 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+FAIL d_fathy_warm attempt 1: HTTP 402 on /v1/tts: {"status":402,"message":"Insufficient API credit for this model. For text-to-speech you can generate for free right now with the model s2.1-pro-free (send the header `model: s2.1-pro-free`). To use paid models, add API credit at https://fish.audio/app/developers/billing (API credit is separate from your subscription credits). Pricing and models: https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits"}
+OK test_drama/d_fathy_warm.mp3 32600 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+done
+cmd json: {'cmd': 'audition', 'plan': 'plan_lead.json'}
+SKIP lead/salem_s01_01.mp3 (exists)
+SKIP lead/salem_s01_02.mp3 (exists)
+SKIP lead/fathy_s02_01.mp3 (exists)
+SKIP lead/fathy_s02_02.mp3 (exists)
+SKIP lead/salem_s02_01.mp3 (exists)
+SKIP lead/rushdi_s02_01.mp3 (exists)
+SKIP lead/salem_s02_02.mp3 (exists)
+SKIP lead/rushdi_s02_02.mp3 (exists)
+SKIP lead/salem_s02_03.mp3 (exists)
+SKIP lead/rushdi_s02_03.mp3 (exists)
+SKIP lead/rushdi_s02_04.mp3 (exists)
+SKIP lead/salem_s02_04.mp3 (exists)
+SKIP lead/fathy_s02_03.mp3 (exists)
+SKIP lead/rushdi_s03_01.mp3 (exists)
+SKIP lead/salem_s03_01.mp3 (exists)
+SKIP lead/salem_s03_02.mp3 (exists)
+SKIP lead/rushdi_s03_02.mp3 (exists)
+SKIP lead/salem_s03_03.mp3 (exists)
+SKIP lead/rushdi_s03_03.mp3 (exists)
+SKIP lead/salem_s03_04.mp3 (exists)
+SKIP lead/rushdi_s03_04.mp3 (exists)
+SKIP lead/salem_s03_05.mp3 (exists)
+SKIP lead/rushdi_s04_01.mp3 (exists)
+SKIP lead/rushdi_s04_01b.mp3 (exists)
+SKIP lead/salem_s04_01.mp3 (exists)
+SKIP lead/rushdi_s04_02.mp3 (exists)
+SKIP lead/salem_s04_02.mp3 (exists)
+SKIP lead/salem_s04_03.mp3 (exists)
+SKIP lead/rushdi_s04_03.mp3 (exists)
+SKIP lead/salem_s04_04.mp3 (exists)
+SKIP lead/rushdi_s04_04.mp3 (exists)
+SKIP lead/salem_s04_05.mp3 (exists)
+SKIP lead/rushdi_s04_05.mp3 (exists)
+SKIP lead/salem_s04_06.mp3 (exists)
+SKIP lead/salem_s05_01.mp3 (exists)
+SKIP lead/salem_s05_01b.mp3 (exists)
+SKIP lead/salem_s05_02.mp3 (exists)
+SKIP lead/rushdi_s05_01.mp3 (exists)
+SKIP lead/salem_s05_03.mp3 (exists)
+SKIP lead/rushdi_s05_02.mp3 (exists)
+SKIP lead/salem_s05_04.mp3 (exists)
+SKIP lead/rushdi_s05_03.mp3 (exists)
+SKIP lead/salem_s05_05.mp3 (exists)
+SKIP lead/salem_s05_06.mp3 (exists)
+SKIP lead/rushdi_s05_04.mp3 (exists)
+SKIP lead/salem_s05_07.mp3 (exists)
+SKIP lead/rushdi_s05_05.mp3 (exists)
+SKIP lead/salem_s05_08.mp3 (exists)
+SKIP lead/rushdi_s05_06.mp3 (exists)
+SKIP lead/salem_s05_09.mp3 (exists)
+SKIP lead/rushdi_s05_07.mp3 (exists)
+SKIP lead/salem_s05_10.mp3 (exists)
+SKIP lead/rushdi_s05_08.mp3 (exists)
+SKIP lead/salem_s05_11.mp3 (exists)
+SKIP lead/rushdi_s05_09.mp3 (exists)
+SKIP lead/salem_s05_12.mp3 (exists)
+SKIP lead/salem_s05_13.mp3 (exists)
+SKIP lead/rushdi_s05_10.mp3 (exists)
+SKIP lead/salem_s05_14.mp3 (exists)
+SKIP lead/salem_s05_15.mp3 (exists)
+SKIP lead/salem_s05_16.mp3 (exists)
+SKIP lead/rushdi_s05_11.mp3 (exists)
+SKIP lead/salem_s05_18.mp3 (exists)
+SKIP lead/salem_s05_17.mp3 (exists)
+SKIP lead/rushdi_s05_12.mp3 (exists)
+SKIP lead/salem_s06_01.mp3 (exists)
+SKIP lead/salem_s06_02.mp3 (exists)
+SKIP lead/salem_s06_03.mp3 (exists)
+SKIP lead/fathy_s06_01.mp3 (exists)
+SKIP lead/salem_s06_07.mp3 (exists)
+SKIP lead/fathy_s06_02.mp3 (exists)
+done
+cmd json: {'cmd': 'audition', 'plan': 'plan_fixedtest.json'}
+OK test_fixed/salem_end.mp3 79412 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK test_fixed/salem_q.mp3 19226 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK test_fixed/salem_worry.mp3 20480 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK test_fixed/salem_call.mp3 19226 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK test_fixed/salem_short.mp3 14628 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK test_fixed/rushdi_formal.mp3 72724 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK test_fixed/rushdi_panic.mp3 45139 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK test_fixed/rushdi_short.mp3 10866 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK test_fixed/rushdi_count.mp3 31764 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK test_fixed/fathy_name.mp3 17554 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+OK test_fixed/fathy_warm.mp3 39288 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+OK test_fixed/fathy_whisper.mp3 90697 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+OK test_fixed/fathy_dawn.mp3 40124 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+done
+cmd json: {'cmd': 'probe'}
+model: s3-pro-free
+self voices total: 0
+OK
+cmd json: {'cmd': 'audition', 'plan': 'plan_lead3.json'}
+OK lead3/salem_s01_01_t0.mp3 50991 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s01_01_t1.mp3 48901 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s01_01_t2.mp3 48901 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s01_02_t0.mp3 93622 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s01_02_t1.mp3 96548 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s01_02_t2.mp3 100728 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/fathy_s02_01_t0.mp3 16300 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+OK lead3/fathy_s02_01_t1.mp3 17136 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+OK lead3/fathy_s02_01_t2.mp3 15464 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+OK lead3/fathy_s02_02_t0.mp3 71889 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+OK lead3/fathy_s02_02_t1.mp3 81502 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+OK lead3/fathy_s02_02_t2.mp3 71053 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+OK lead3/salem_s02_01_t0.mp3 13792 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s02_01_t1.mp3 15464 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s02_01_t2.mp3 14628 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/rushdi_s02_01_t0.mp3 77322 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s02_01_t1.mp3 74814 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s02_01_t2.mp3 74814 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/salem_s02_02_t0.mp3 43885 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s02_02_t1.mp3 44303 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s02_02_t2.mp3 43885 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/rushdi_s02_02_t0.mp3 150883 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s02_02_t1.mp3 154226 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s02_02_t2.mp3 150883 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/salem_s02_03_t0.mp3 53916 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s02_03_t1.mp3 57260 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s02_03_t2.mp3 60604 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/rushdi_s02_03_t0.mp3 10449 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s02_03_t1.mp3 10866 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s02_03_t2.mp3 10449 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s02_04_t0.mp3 19226 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s02_04_t1.mp3 19226 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s02_04_t2.mp3 19226 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/salem_s02_04_t0.mp3 20062 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s02_04_t1.mp3 20062 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s02_04_t2.mp3 21315 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/fathy_s02_03_t0.mp3 34690 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+OK lead3/fathy_s02_03_t1.mp3 34690 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+OK lead3/fathy_s02_03_t2.mp3 33854 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+OK lead3/rushdi_s03_01_t0.mp3 33436 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s03_01_t1.mp3 31764 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s03_01_t2.mp3 31764 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/salem_s03_01_t0.mp3 40124 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s03_01_t1.mp3 38452 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s03_01_t2.mp3 41377 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s03_02_t0.mp3 81502 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s03_02_t1.mp3 84427 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s03_02_t2.mp3 84427 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/rushdi_s03_02_t0.mp3 29675 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s03_02_t1.mp3 30511 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s03_02_t2.mp3 30511 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/salem_s03_03_t0.mp3 71889 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s03_03_t1.mp3 73978 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s03_03_t2.mp3 70635 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/rushdi_s03_03_t0.mp3 13374 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s03_03_t1.mp3 12538 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s03_03_t2.mp3 13374 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/salem_s03_04_t0.mp3 13792 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s03_04_t1.mp3 14628 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s03_04_t2.mp3 13792 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/rushdi_s03_04_t0.mp3 17136 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s03_04_t1.mp3 17136 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s03_04_t2.mp3 17136 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/salem_s03_05_t0.mp3 30511 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s03_05_t1.mp3 30929 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s03_05_t2.mp3 30929 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/rushdi_s04_01_t0.mp3 76486 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s04_01_t1.mp3 77740 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s04_01_t2.mp3 73560 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s04_01b_t0.mp3 58514 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s04_01b_t1.mp3 58514 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s04_01b_t2.mp3 63111 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/salem_s04_01_t0.mp3 30511 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s04_01_t1.mp3 31764 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s04_01_t2.mp3 30929 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/rushdi_s04_02_t0.mp3 42213 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s04_02_t1.mp3 42213 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s04_02_t2.mp3 43885 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/salem_s04_02_t0.mp3 31764 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s04_02_t1.mp3 32600 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s04_02_t2.mp3 30929 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s04_03_t0.mp3 40542 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s04_03_t1.mp3 41377 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s04_03_t2.mp3 43885 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/rushdi_s04_03_t0.mp3 40542 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s04_03_t1.mp3 39288 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s04_03_t2.mp3 42213 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/salem_s04_04_t0.mp3 104489 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s04_04_t1.mp3 104071 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s04_04_t2.mp3 106997 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/rushdi_s04_04_t0.mp3 28839 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s04_04_t1.mp3 30511 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s04_04_t2.mp3 28003 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/salem_s04_05_t0.mp3 83173 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s04_05_t1.mp3 80248 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s04_05_t2.mp3 79412 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/rushdi_s04_05_t0.mp3 17136 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s04_05_t1.mp3 18390 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s04_05_t2.mp3 19226 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/salem_s04_06_t0.mp3 94040 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s04_06_t1.mp3 98638 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s04_06_t2.mp3 93622 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_01_t0.mp3 47229 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_01_t1.mp3 50991 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_01_t2.mp3 47229 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_01b_t0.mp3 52662 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_01b_t1.mp3 52662 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_01b_t2.mp3 49737 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_02_t0.mp3 20062 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_02_t1.mp3 20480 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_02_t2.mp3 22151 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/rushdi_s05_01_t0.mp3 37198 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s05_01_t1.mp3 35526 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s05_01_t2.mp3 34690 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/salem_s05_03_t0.mp3 18390 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_03_t1.mp3 18390 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_03_t2.mp3 21315 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/rushdi_s05_02_t0.mp3 15464 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s05_02_t1.mp3 15464 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s05_02_t2.mp3 15464 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/salem_s05_04_t0.mp3 69799 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_04_t1.mp3 68127 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_04_t2.mp3 67291 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/rushdi_s05_03_t0.mp3 115774 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s05_03_t1.mp3 114102 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s05_03_t2.mp3 109087 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/salem_s05_05_t0.mp3 77322 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_05_t1.mp3 80666 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_05_t2.mp3 76486 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_06_t0.mp3 71889 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_06_t1.mp3 66037 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_06_t2.mp3 65201 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/rushdi_s05_04_t0.mp3 17136 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s05_04_t1.mp3 16300 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s05_04_t2.mp3 16300 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/salem_s05_07_t0.mp3 48901 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_07_t1.mp3 49737 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_07_t2.mp3 50991 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/rushdi_s05_05_t0.mp3 28003 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s05_05_t1.mp3 29675 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s05_05_t2.mp3 30511 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/salem_s05_08_t0.mp3 14628 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_08_t1.mp3 16300 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_08_t2.mp3 14628 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/rushdi_s05_06_t0.mp3 13792 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s05_06_t1.mp3 13374 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s05_06_t2.mp3 13792 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/salem_s05_09_t0.mp3 14628 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_09_t1.mp3 13792 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_09_t2.mp3 14628 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/rushdi_s05_07_t0.mp3 17554 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s05_07_t1.mp3 16300 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s05_07_t2.mp3 17136 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/salem_s05_10_t0.mp3 13792 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_10_t1.mp3 13792 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_10_t2.mp3 16300 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/rushdi_s05_08_t0.mp3 40124 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s05_08_t1.mp3 38452 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s05_08_t2.mp3 41377 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/salem_s05_11_t0.mp3 68127 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_11_t1.mp3 76486 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_11_t2.mp3 73560 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/rushdi_s05_09_t0.mp3 13374 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s05_09_t1.mp3 13374 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s05_09_t2.mp3 12538 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/salem_s05_12_t0.mp3 25077 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_12_t1.mp3 25913 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_12_t2.mp3 26749 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_13_t0.mp3 19226 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_13_t1.mp3 17136 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_13_t2.mp3 19226 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/rushdi_s05_10_t0.mp3 37198 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s05_10_t1.mp3 38452 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s05_10_t2.mp3 40124 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/salem_s05_14_t0.mp3 16300 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_14_t1.mp3 17554 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_14_t2.mp3 18390 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_15_t0.mp3 53498 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_15_t1.mp3 53498 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_15_t2.mp3 53498 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_16_t0.mp3 43049 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_16_t1.mp3 41377 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_16_t2.mp3 42213 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/rushdi_s05_11_t0.mp3 18390 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s05_11_t1.mp3 17554 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s05_11_t2.mp3 17554 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/salem_s05_18_t0.mp3 19226 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_18_t1.mp3 20480 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_18_t2.mp3 19226 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_17_t0.mp3 38452 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_17_t1.mp3 38452 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s05_17_t2.mp3 40124 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/rushdi_s05_12_t0.mp3 45139 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s05_12_t1.mp3 45975 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/rushdi_s05_12_t2.mp3 47229 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead3/salem_s06_01_t0.mp3 24241 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s06_01_t1.mp3 23823 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s06_01_t2.mp3 22987 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s06_02_t0.mp3 22987 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s06_02_t1.mp3 22987 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s06_02_t2.mp3 25077 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s06_03_t0.mp3 41377 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s06_03_t1.mp3 40542 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s06_03_t2.mp3 39288 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/fathy_s06_01_t0.mp3 16300 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+OK lead3/fathy_s06_01_t1.mp3 17136 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+OK lead3/fathy_s06_01_t2.mp3 16300 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+OK lead3/salem_s06_07_t0.mp3 20062 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s06_07_t1.mp3 19226 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/salem_s06_07_t2.mp3 20062 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead3/fathy_s06_02_t0.mp3 31764 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+OK lead3/fathy_s06_02_t1.mp3 33436 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+OK lead3/fathy_s06_02_t2.mp3 33436 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+done
+cmd json: {'cmd': 'audition', 'plan': 'plan_lead4.json'}
+OK lead4/salem_s01_01_t0.mp3 61440 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s01_01_t1.mp3 54752 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s01_01_t2.mp3 68127 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s01_02_t0.mp3 106161 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s01_02_t1.mp3 104071 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s01_02_t2.mp3 103235 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/fathy_s02_01_t0.mp3 17136 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+OK lead4/fathy_s02_01_t1.mp3 17136 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+OK lead4/fathy_s02_01_t2.mp3 17554 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+OK lead4/fathy_s02_02_t0.mp3 98638 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+OK lead4/fathy_s02_02_t1.mp3 83173 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+OK lead4/fathy_s02_02_t2.mp3 77740 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+OK lead4/salem_s02_01_t0.mp3 15464 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s02_01_t1.mp3 16300 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s02_01_t2.mp3 13792 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/rushdi_s02_01_t0.mp3 77740 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s02_01_t1.mp3 77740 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s02_01_t2.mp3 77740 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/salem_s02_02_t0.mp3 45139 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s02_02_t1.mp3 45975 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s02_02_t2.mp3 44303 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/rushdi_s02_02_t0.mp3 151301 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s02_02_t1.mp3 146285 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s02_02_t2.mp3 150883 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/salem_s02_03_t0.mp3 67291 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s02_03_t1.mp3 64365 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s02_03_t2.mp3 69799 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/rushdi_s02_03_t0.mp3 10866 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s02_03_t1.mp3 13374 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s02_03_t2.mp3 13792 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s02_04_t0.mp3 20062 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s02_04_t1.mp3 20062 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s02_04_t2.mp3 20062 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/salem_s02_04_t0.mp3 22151 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s02_04_t1.mp3 21315 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s02_04_t2.mp3 20480 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/fathy_s02_03_t0.mp3 37616 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+OK lead4/fathy_s02_03_t1.mp3 37616 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+OK lead4/fathy_s02_03_t2.mp3 37616 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+OK lead4/rushdi_s03_01_t0.mp3 34690 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s03_01_t1.mp3 34690 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s03_01_t2.mp3 36362 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/salem_s03_01_t0.mp3 40542 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s03_01_t1.mp3 43049 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s03_01_t2.mp3 42213 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s03_02_t0.mp3 89025 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s03_02_t1.mp3 89025 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s03_02_t2.mp3 86935 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/rushdi_s03_02_t0.mp3 30929 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s03_02_t1.mp3 30511 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s03_02_t2.mp3 29675 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/salem_s03_03_t0.mp3 76486 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s03_03_t1.mp3 75650 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s03_03_t2.mp3 83173 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/rushdi_s03_03_t0.mp3 15464 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s03_03_t1.mp3 14628 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s03_03_t2.mp3 16300 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/salem_s03_04_t0.mp3 13792 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s03_04_t1.mp3 16300 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s03_04_t2.mp3 14628 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/rushdi_s03_04_t0.mp3 16300 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s03_04_t1.mp3 16300 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s03_04_t2.mp3 16300 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/salem_s03_05_t0.mp3 30929 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s03_05_t1.mp3 30929 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s03_05_t2.mp3 31764 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/rushdi_s04_01_t0.mp3 83173 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s04_01_t1.mp3 80666 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s04_01_t2.mp3 76486 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s04_01b_t0.mp3 58514 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s04_01b_t1.mp3 56424 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s04_01b_t2.mp3 62275 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/salem_s04_01_t0.mp3 33436 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s04_01_t1.mp3 33436 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s04_01_t2.mp3 33854 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/rushdi_s04_02_t0.mp3 41377 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s04_02_t1.mp3 40124 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s04_02_t2.mp3 39288 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/salem_s04_02_t0.mp3 33854 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s04_02_t1.mp3 33854 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s04_02_t2.mp3 32600 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s04_03_t0.mp3 38452 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s04_03_t1.mp3 45975 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s04_03_t2.mp3 43885 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/rushdi_s04_03_t0.mp3 43885 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s04_03_t1.mp3 43885 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s04_03_t2.mp3 42213 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/salem_s04_04_t0.mp3 111177 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s04_04_t1.mp3 122462 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s04_04_t2.mp3 116610 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/rushdi_s04_04_t0.mp3 27167 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s04_04_t1.mp3 28003 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s04_04_t2.mp3 33854 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/salem_s04_05_t0.mp3 82337 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s04_05_t1.mp3 80666 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s04_05_t2.mp3 85263 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/rushdi_s04_05_t0.mp3 17554 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s04_05_t1.mp3 17136 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s04_05_t2.mp3 18390 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/salem_s04_06_t0.mp3 108251 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s04_06_t1.mp3 101564 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s04_06_t2.mp3 97384 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_01_t0.mp3 55588 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_01_t1.mp3 57678 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_01_t2.mp3 53498 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_01b_t0.mp3 53916 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_01b_t1.mp3 57678 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_01b_t2.mp3 58514 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_02_t0.mp3 20480 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_02_t1.mp3 19226 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_02_t2.mp3 20062 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/rushdi_s05_01_t0.mp3 36362 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s05_01_t1.mp3 35526 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s05_01_t2.mp3 37198 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/salem_s05_03_t0.mp3 18390 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_03_t1.mp3 20062 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_03_t2.mp3 20480 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/rushdi_s05_02_t0.mp3 14628 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s05_02_t1.mp3 13792 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s05_02_t2.mp3 13792 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/salem_s05_04_t0.mp3 68963 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_04_t1.mp3 76486 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_04_t2.mp3 77740 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/rushdi_s05_03_t0.mp3 109087 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s05_03_t1.mp3 100728 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s05_03_t2.mp3 97802 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/salem_s05_05_t0.mp3 86935 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_05_t1.mp3 85263 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_05_t2.mp3 88189 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_06_t0.mp3 72724 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_06_t1.mp3 66873 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_06_t2.mp3 69799 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/rushdi_s05_04_t0.mp3 15464 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s05_04_t1.mp3 18390 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s05_04_t2.mp3 17554 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/salem_s05_07_t0.mp3 53498 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_07_t1.mp3 54752 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_07_t2.mp3 53916 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/rushdi_s05_05_t0.mp3 30511 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s05_05_t1.mp3 31764 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s05_05_t2.mp3 33854 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/salem_s05_08_t0.mp3 17554 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_08_t1.mp3 18390 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_08_t2.mp3 16300 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/rushdi_s05_06_t0.mp3 13792 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s05_06_t1.mp3 13374 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s05_06_t2.mp3 14628 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/salem_s05_09_t0.mp3 17136 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_09_t1.mp3 18390 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_09_t2.mp3 17554 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/rushdi_s05_07_t0.mp3 15464 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s05_07_t1.mp3 17136 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s05_07_t2.mp3 14628 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/salem_s05_10_t0.mp3 17136 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_10_t1.mp3 17136 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_10_t2.mp3 18390 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/rushdi_s05_08_t0.mp3 40124 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s05_08_t1.mp3 45139 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s05_08_t2.mp3 40542 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/salem_s05_11_t0.mp3 77322 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_11_t1.mp3 79412 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_11_t2.mp3 80666 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/rushdi_s05_09_t0.mp3 12538 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s05_09_t1.mp3 15464 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s05_09_t2.mp3 13374 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/salem_s05_12_t0.mp3 27167 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_12_t1.mp3 28839 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_12_t2.mp3 29675 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_13_t0.mp3 20480 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_13_t1.mp3 21315 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_13_t2.mp3 20480 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/rushdi_s05_10_t0.mp3 37616 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s05_10_t1.mp3 38452 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s05_10_t2.mp3 37198 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/salem_s05_14_t0.mp3 18390 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_14_t1.mp3 18390 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_14_t2.mp3 18390 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_15_t0.mp3 55588 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_15_t1.mp3 60186 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_15_t2.mp3 58514 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_16_t0.mp3 43885 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_16_t1.mp3 45139 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_16_t2.mp3 43885 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/rushdi_s05_11_t0.mp3 18390 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s05_11_t1.mp3 20062 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s05_11_t2.mp3 18390 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/salem_s05_18_t0.mp3 29675 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_18_t1.mp3 29675 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_18_t2.mp3 25077 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_17_t0.mp3 40124 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_17_t1.mp3 42213 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s05_17_t2.mp3 41377 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/rushdi_s05_12_t0.mp3 45975 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s05_12_t1.mp3 48065 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/rushdi_s05_12_t2.mp3 45139 bytes  voice=8398b960c4fc45e48f41b6adb821ae21
+OK lead4/salem_s06_01_t0.mp3 25077 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s06_01_t1.mp3 26749 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s06_01_t2.mp3 25077 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s06_02_t0.mp3 27167 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s06_02_t1.mp3 25077 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s06_02_t2.mp3 26749 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s06_03_t0.mp3 45139 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s06_03_t1.mp3 45139 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s06_03_t2.mp3 45975 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/fathy_s06_01_t0.mp3 17136 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+OK lead4/fathy_s06_01_t1.mp3 17554 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+OK lead4/fathy_s06_01_t2.mp3 17554 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+OK lead4/salem_s06_07_t0.mp3 22987 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s06_07_t1.mp3 20480 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/salem_s06_07_t2.mp3 20480 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+OK lead4/fathy_s06_02_t0.mp3 36362 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+OK lead4/fathy_s06_02_t1.mp3 36362 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+OK lead4/fathy_s06_02_t2.mp3 37198 bytes  voice=5ff140aca8c440679b1af7a7482e661c
+done
+cmd json: {'cmd': 'audition', 'plan': 'plan_fisher.json'}
+OK fisher/hasan_s06_01_t0.mp3 17136 bytes  voice=65ea4253f9ea46a99deccabdfd4fb677
+OK fisher/hasan_s06_01_t1.mp3 17554 bytes  voice=65ea4253f9ea46a99deccabdfd4fb677
+OK fisher/awad_s06_01_t0.mp3 14628 bytes  voice=403ed27b55df476c943d0d922fa675af
+OK fisher/awad_s06_01_t1.mp3 13792 bytes  voice=403ed27b55df476c943d0d922fa675af
+OK fisher/bakheyt_s06_01_t0.mp3 13792 bytes  voice=72592a188a1043e686d9a75ef1e4d7cb
+OK fisher/bakheyt_s06_01_t1.mp3 13792 bytes  voice=72592a188a1043e686d9a75ef1e4d7cb
+OK fisher/fisher_x1_s06_01_t0.mp3 20480 bytes  voice=65ea4253f9ea46a99deccabdfd4fb677
+OK fisher/fisher_x1_s06_01_t1.mp3 20062 bytes  voice=65ea4253f9ea46a99deccabdfd4fb677
+OK fisher/fisher_x2_s06_01_t0.mp3 17554 bytes  voice=403ed27b55df476c943d0d922fa675af
+OK fisher/fisher_x2_s06_01_t1.mp3 19226 bytes  voice=403ed27b55df476c943d0d922fa675af
+OK fisher/fisher_x3_s06_01_t0.mp3 16300 bytes  voice=72592a188a1043e686d9a75ef1e4d7cb
+OK fisher/fisher_x3_s06_01_t1.mp3 14628 bytes  voice=72592a188a1043e686d9a75ef1e4d7cb
+done
+cmd json: {'cmd': 'audition', 'plan': 'plan_test_now.json'}
+OK test_now/salem_test_now.mp3 104625 bytes  voice=a558206fb92b45cdbad11fdb5684dbde
+done
+cmd json: {'cmd': 'verify', 'voices': {'morrow': 'b3d92feda7b34d2382a43bb5d86eba4d', 'dot': '7e06539ec26b4db5ba3f11d102ead0ee', 'vale': '4d651f632170479ea4d305ad7db6486a', 'undertone': '1b0534ea7ebe45088910d93501403e0d', 'elly': '60ae5c99efb0425bb50586aff16d3c58', 'narrator': '69cea74eb8bb4a9c9403cdc795010229', 'radio': '37ba9c63862845758bf6edc3c85256c9', 'municipal': '5e2ce229bce247dcbe0bce186bc741d8', 'false_dot': '9aeeedf3016b48ddac2903336654c929', 'archive_echo': '3c01410bba854673aea16c9273d24b51'}}
+model env: s3-pro-free
+VOICE morrow: ref=b3d92feda7b34d2382a43bb5d86eba4d | title=Black | type=tts | state=trained | languages=en
+VOICE dot: ref=7e06539ec26b4db5ba3f11d102ead0ee | title=Woman | type=tts | state=trained | languages=en
+VOICE vale: ref=4d651f632170479ea4d305ad7db6486a | title=Omni man | type=tts | state=trained | languages=en
+VOICE undertone: ref=1b0534ea7ebe45088910d93501403e0d | title=Scary | type=tts | state=trained | languages=en
+VOICE elly: ref=60ae5c99efb0425bb50586aff16d3c58 | title=Child | type=tts | state=trained | languages=en
+VOICE narrator: ref=69cea74eb8bb4a9c9403cdc795010229 | title=narrator | type=tts | state=trained | languages=en
+VOICE radio: ref=37ba9c63862845758bf6edc3c85256c9 | title=radio | type=tts | state=trained | languages=en
+VOICE municipal: ref=5e2ce229bce247dcbe0bce186bc741d8 | title=Recording  | type=tts | state=trained | languages=en
+VOICE false_dot: ref=9aeeedf3016b48ddac2903336654c929 | title=Female | type=tts | state=trained | languages=en
+VOICE archive_echo: ref=3c01410bba854673aea16c9273d24b51 | title=old radio | type=tts | state=trained | languages=en
+CREDITS: {"has_billing_history": false, "balance_status": "zero", "package_credit": "0", "reserved_credit": "0", "available_credit": "0", "has_credit": false, "_id": "178c41f2fea1407d92c843b20b76bc08", "user_id": "c82087be173d4682b3094f850e5899a7", "credit": "0", "cumulative_top_up": "0", "created_at": "2026-03-30T18:28:34.294000Z", "updated_at": "2026-03-30T18:28:34.294000Z", "has_phone_sha256": false, "has_free_credit": false}
+verify done: 10/10 voices OK
+cmd json: {'cmd': 'audition', 'plan': 'plan_game_audition1.json'}
+OK game_audition1/bell_chamber_break_out_01.mp3 67427 bytes  voice=69cea74eb8bb4a9c9403cdc795010229
+OK game_audition1/bell_chamber_final_trap_02.mp3 55724 bytes  voice=b3d92feda7b34d2382a43bb5d86eba4d
+OK game_audition1/ch1_inspect_pump_02.mp3 85399 bytes  voice=7e06539ec26b4db5ba3f11d102ead0ee
+OK game_audition1/ch4_vale_03.mp3 90833 bytes  voice=4d651f632170479ea4d305ad7db6486a
+OK game_audition1/ch6_final_talk_01.mp3 127613 bytes  voice=1b0534ea7ebe45088910d93501403e0d
+OK game_audition1/ch5_wing_secret_01.mp3 51127 bytes  voice=60ae5c99efb0425bb50586aff16d3c58
+OK game_audition1/ch4_orientation_01.mp3 51962 bytes  voice=37ba9c63862845758bf6edc3c85256c9
+OK game_audition1/ch4_orientation_02.mp3 58650 bytes  voice=5e2ce229bce247dcbe0bce186bc741d8
+OK game_audition1/ch3_false_dot_02.mp3 60740 bytes  voice=9aeeedf3016b48ddac2903336654c929
+OK game_audition1/ch1_keepsake_02.mp3 56560 bytes  voice=3c01410bba854673aea16c9273d24b51
+done
+cmd json: {'cmd': 'game_batch', 'plan': 'plan_game_b01.json', 'workers': 4}
+parallel audition: 24 items, workers=4
+OK 80384b game_voices/bell_chamber_opening_01.mp3
+OK 88325b game_voices/bell_chamber_break_out_02.mp3
+OK 80802b game_voices/bell_chamber_final_trap_01.mp3
+OK 92922b game_voices/bell_chamber_opening_02.mp3
+OK 86235b game_voices/bell_chamber_ring_02.mp3
+OK 89997b game_voices/bell_chamber_opening_03.mp3
+OK 74950b game_voices/bell_chamber_ring_01.mp3
+OK 90833b game_voices/bell_chamber_opening_04.mp3
+OK 70771b game_voices/bell_chamber_ring_03.mp3
+OK 93758b game_voices/bell_chamber_sluice_opened_01.mp3
+OK 85399b game_voices/bell_chamber_sluice_opened_02.mp3
+OK 82473b game_voices/bell_chamber_start_phase_three_01.mp3
+OK 93758b game_voices/bell_chamber_start_phase_three_02.mp3
+OK 60740b game_voices/bell_chamber_start_phase_two_01.mp3
+OK 33572b game_voices/ch1_build_01.mp3
+OK 84563b game_voices/bell_chamber_start_phase_two_02.mp3
+OK 46947b game_voices/ch1_build_02.mp3
+OK 54052b game_voices/ch1_build_03.mp3
+OK 47365b game_voices/ch1_build_04.mp3
+OK 79548b game_voices/ch1_build_05.mp3
+OK 38588b game_voices/ch1_build_06.mp3
+OK 66173b game_voices/ch1_build_07.mp3
+OK 84563b game_voices/ch1_conclusion_01.mp3
+OK 64501b game_voices/ch1_inspect_pump_01.mp3
+par done: 24/24 ok
+cmd json: {'cmd': 'game_batch', 'plan': 'plan_game_b02.json', 'workers': 8}
+parallel audition: 48 items, workers=8
+OK 97520b game_voices/ch1_intro_02.mp3
+OK 22287b game_voices/ch1_inspect_pump_06.mp3
+OK 31065b game_voices/ch1_inspect_pump_03.mp3
+OK 66173b game_voices/ch1_intro_01.mp3
+OK 50709b game_voices/ch1_inspect_pump_04.mp3
+OK 55724b game_voices/ch1_intro_03.mp3
+OK 78712b game_voices/ch1_inspect_pump_05.mp3
+OK 99610b game_voices/ch1_inspect_pump_07.mp3
+OK 31065b game_voices/ch1_lights_out_03.mp3
+OK 36498b game_voices/ch1_lights_out_01.mp3
+OK 49037b game_voices/ch1_keepsake_05.mp3
+OK 47365b game_voices/ch1_keepsake_06.mp3
+OK 47365b game_voices/ch1_keepsake_04.mp3
+OK 34826b game_voices/ch1_lights_out_02.mp3
+OK 39424b game_voices/ch1_keepsake_01.mp3
+OK 48201b game_voices/ch1_keepsake_03.mp3
+OK 84563b game_voices/ch1_lights_out_04.mp3
+OK 49037b game_voices/ch1_pump_restart_01.mp3
+OK 96684b game_voices/ch1_pump_restart_04.mp3
+OK 57814b game_voices/ch1_pump_restart_02.mp3
+OK 45275b game_voices/ch1_pump_restart_03.mp3
+OK 10585b game_voices/ch1_red_shoe_02.mp3
+OK 67427b game_voices/ch1_pump_restart_05.mp3
+OK 41513b game_voices/ch1_red_shoe_01.mp3
+OK 94176b game_voices/ch1_vignette_01.mp3
+OK 63247b game_voices/ch1_toggle_02.mp3
+OK 99610b game_voices/ch1_vignette_03.mp3
+OK 89997b game_voices/ch1_toggle_01.mp3
+OK 25213b game_voices/ch1_vignette_02.mp3
+OK 42349b game_voices/ch1_vignette_04.mp3
+OK 101700b game_voices/ch1_vignette_05.mp3
+OK 59486b game_voices/ch1_vignette_06.mp3
+OK 28975b game_voices/ch1_vignette_08.mp3
+OK 112149b game_voices/ch1_vignette_07.mp3
+OK 49873b game_voices/ch1_wing_done_02.mp3
+OK 21451b game_voices/ch1_wing_done_03.mp3
+OK 29811b game_voices/ch1_wing_radio_02.mp3
+OK 59486b game_voices/ch1_wing_done_01.mp3
+OK 100446b game_voices/ch1_wing_radio_01.mp3
+OK 70771b game_voices/ch1_wing_radio_03.mp3
+OK 63247b game_voices/ch2_build_02.mp3
+OK 80384b game_voices/ch2_build_01.mp3
+OK 53634b game_voices/ch2_build_04.mp3
+OK 38588b game_voices/ch2_build_08.mp3
+OK 64501b game_voices/ch2_build_05.mp3
+OK 98774b game_voices/ch2_build_07.mp3
+OK 75786b game_voices/ch2_build_03.mp3
+OK 20616b game_voices/ch2_build_06.mp3
+par done: 48/48 ok
+cmd json: {'cmd': 'game_batch', 'plan': 'plan_game_b03.json', 'workers': 8}
+parallel audition: 48 items, workers=8
+OK 40260b game_voices/ch2_build_09.mp3
+OK 33572b game_voices/ch2_keepsake_01.mp3
+OK 33990b game_voices/ch2_keepsake_03.mp3
+OK 78712b game_voices/ch2_intro_02.mp3
+OK 46947b game_voices/ch2_intro_03.mp3
+OK 78712b game_voices/ch2_keepsake_02.mp3
+OK 79548b game_voices/ch2_conclusion_01.mp3
+OK 99610b game_voices/ch2_intro_01.mp3
+OK 44021b game_voices/ch2_turbine_count_01.mp3
+OK 37334b game_voices/ch2_turbine_count_02.mp3
+OK 43185b game_voices/ch2_keepsake_05.mp3
+OK 64501b game_voices/ch2_keepsake_04.mp3
+OK 147257b game_voices/ch2_rag_advice_02.mp3
+OK 124687b game_voices/ch2_rag_advice_01.mp3
+OK 54052b game_voices/ch2_keepsake_06.mp3
+OK 98774b game_voices/ch2_vignette_05.mp3
+OK 108387b game_voices/ch2_vignette_01.mp3
+OK 80384b game_voices/ch2_vignette_07.mp3
+OK 92922b game_voices/ch2_vignette_03.mp3
+OK 51962b game_voices/ch2_vignette_02.mp3
+OK 44021b game_voices/ch2_vignette_04.mp3
+OK 50709b game_voices/ch2_vignette_06.mp3
+OK 60322b game_voices/ch2_vignette_08.mp3
+OK 17690b game_voices/ch2_wing_intro_02.mp3
+OK 100446b game_voices/ch2_wake_ragpicker_02.mp3
+OK 120926b game_voices/ch2_wake_ragpicker_03.mp3
+OK 64501b game_voices/ch2_wake_ragpicker_01.mp3
+OK 84145b game_voices/ch2_wing_intro_01.mp3
+OK 78712b game_voices/ch2_wing_intro_03.mp3
+OK 143496b game_voices/ch2_wing_radio_hint_02.mp3
+OK 37752b game_voices/ch2_turbine_count_03.mp3
+OK 110059b game_voices/ch2_wing_radio_hint_01.mp3
+OK 135972b game_voices/ch2_wing_radio_hint_03.mp3
+OK 43185b game_voices/ch2_wing_secret_01.mp3
+OK 167737b game_voices/ch3_build_01.mp3
+OK 68263b game_voices/ch2_wing_wing_finish_01.mp3
+OK 80384b game_voices/ch2_wing_wing_finish_02.mp3
+OK 65337b game_voices/ch3_conclusion_01.mp3
+OK 75786b game_voices/ch3_build_02.mp3
+OK 58650b game_voices/ch3_false_dot_01.mp3
+OK 73696b game_voices/ch3_build_04.mp3
+OK 82473b game_voices/ch3_build_03.mp3
+OK 40260b game_voices/ch3_demo_01.mp3
+OK 72025b game_voices/ch3_demo_02.mp3
+OK 72860b game_voices/ch3_false_dot_03.mp3
+OK 108387b game_voices/ch3_intro_01.mp3
+OK 81638b game_voices/ch3_intro_02.mp3
+OK 54888b game_voices/ch3_intro_03.mp3
+par done: 48/48 ok
+cmd json: {'cmd': 'game_batch', 'plan': 'plan_game_b04.json', 'workers': 8}
+parallel audition: 48 items, workers=8
+OK 37752b game_voices/ch3_keepsake_06.mp3
+OK 46111b game_voices/ch3_keepsake_04.mp3
+OK 56560b game_voices/ch3_keepsake_02.mp3
+OK 29811b game_voices/ch3_keepsake_03.mp3
+OK 33990b game_voices/ch3_keepsake_01.mp3
+OK 42349b game_voices/ch3_keepsake_05.mp3
+OK 32736b game_voices/ch3_intro_04.mp3
+OK 139734b game_voices/ch3_physics_process_01.mp3
+OK 62411b game_voices/ch3_read_photo_01.mp3
+OK 25213b game_voices/ch3_read_photo_04.mp3
+OK 72025b game_voices/ch3_read_photo_02.mp3
+OK 37752b game_voices/ch3_read_photo_05.mp3
+OK 103371b game_voices/ch3_read_photo_06.mp3
+OK 84145b game_voices/ch3_vignette_01.mp3
+OK 32736b game_voices/ch3_vignette_02.mp3
+OK 65337b game_voices/ch3_vignette_03.mp3
+OK 19362b game_voices/ch3_vignette_06.mp3
+OK 27303b game_voices/ch3_vignette_04.mp3
+OK 24377b game_voices/ch3_vignette_08.mp3
+OK 51127b game_voices/ch3_wing_done_01.mp3
+OK 68263b game_voices/ch3_vignette_05.mp3
+OK 77876b game_voices/ch3_vignette_07.mp3
+OK 88325b game_voices/ch3_wing_radio_01.mp3
+OK 32736b game_voices/ch3_wing_radio_02.mp3
+OK 80802b game_voices/ch4_build_01.mp3
+OK 77458b game_voices/ch3_wing_radio_03.mp3
+OK 57396b game_voices/ch4_build_02.mp3
+OK 39424b game_voices/ch4_build_04.mp3
+OK 76622b game_voices/ch4_build_03.mp3
+OK 92087b game_voices/ch4_build_05.mp3
+OK 92922b game_voices/ch4_conclusion_01.mp3
+OK 45275b game_voices/ch4_intercom_01.mp3
+OK 20616b game_voices/ch4_intercom_02.mp3
+OK 47365b game_voices/ch4_intro_03.mp3
+OK 108387b game_voices/ch4_intro_02.mp3
+OK 108387b game_voices/ch4_intro_01.mp3
+OK 67427b game_voices/ch4_intro_04.mp3
+OK 44021b game_voices/ch4_keepsake_01.mp3
+OK 72025b game_voices/ch4_keepsake_03.mp3
+OK 81638b game_voices/ch4_keepsake_02.mp3
+OK 74950b game_voices/ch4_keepsake_04.mp3
+OK 66173b game_voices/ch4_keepsake_06.mp3
+OK 34826b game_voices/ch4_keepsake_05.mp3
+OK 60322b game_voices/ch4_meet_vale_02.mp3
+OK 77458b game_voices/ch4_meet_vale_01.mp3
+OK 85399b game_voices/ch4_orientation_03.mp3
+OK 72025b game_voices/ch4_orientation_04.mp3
+OK 97938b game_voices/ch4_orientation_05.mp3
+par done: 48/48 ok
+cmd json: {'cmd': 'game_batch', 'plan': 'plan_game_b05.json', 'workers': 8}
+parallel audition: 48 items, workers=8
+OK 13928b game_voices/ch4_orientation_08.mp3
+OK 21451b game_voices/ch4_orientation_09.mp3
+OK 25213b game_voices/ch4_orientation_07.mp3
+OK 62411b game_voices/ch4_orientation_06.mp3
+OK 54888b game_voices/ch4_vale_02.mp3
+OK 82473b game_voices/ch4_orientation_10.mp3
+OK 47365b game_voices/ch4_vale_01.mp3
+OK 61576b game_voices/ch4_vale_04.mp3
+OK 42349b game_voices/ch4_vale_05.mp3
+OK 97938b game_voices/ch4_vignette_03.mp3
+OK 134300b game_voices/ch4_vignette_01.mp3
+OK 104625b game_voices/ch4_vale_06.mp3
+OK 33990b game_voices/ch4_vignette_02.mp3
+OK 144331b game_voices/ch4_vignette_05.mp3
+OK 45275b game_voices/ch4_vignette_04.mp3
+OK 34826b game_voices/ch4_vignette_06.mp3
+OK 83309b game_voices/ch4_vignette_07.mp3
+OK 43185b game_voices/ch4_vignette_08.mp3
+OK 30647b game_voices/ch4_wing_intro_02.mp3
+OK 87071b game_voices/ch4_wing_intro_01.mp3
+OK 91251b game_voices/ch4_wing_radio_hint_01.mp3
+OK 49037b game_voices/ch4_wing_intro_03.mp3
+OK 128449b game_voices/ch4_wing_radio_hint_02.mp3
+OK 120926b game_voices/ch4_wing_radio_hint_03.mp3
+OK 18526b game_voices/ch4_wing_secret_01.mp3
+OK 60322b game_voices/ch4_wing_wing_finish_01.mp3
+OK 29811b game_voices/ch4_wing_wing_finish_03.mp3
+OK 61576b game_voices/ch5_final_day_chamber_alarm_01.mp3
+OK 69935b game_voices/ch4_wing_wing_finish_02.mp3
+OK 36498b game_voices/ch5_final_day_chamber_choice_01.mp3
+OK 95012b game_voices/ch5_conclusion_01.mp3
+OK 41513b game_voices/ch5_final_day_chamber_alarm_02.mp3
+OK 93758b game_voices/ch5_final_day_chamber_choice_02.mp3
+OK 28139b game_voices/ch5_final_day_chamber_truth_01.mp3
+OK 57396b game_voices/ch5_final_day_chamber_truth_03.mp3
+OK 37752b game_voices/ch5_intro_02.mp3
+OK 76622b game_voices/ch5_intro_01.mp3
+OK 54052b game_voices/ch5_keepsake_01.mp3
+OK 30647b game_voices/ch5_final_day_chamber_truth_02.mp3
+OK 107551b game_voices/ch5_intro_03.mp3
+OK 29811b game_voices/ch5_keepsake_03.mp3
+OK 49873b game_voices/ch5_keepsake_02.mp3
+OK 41513b game_voices/ch5_keepsake_05.mp3
+OK 52798b game_voices/ch5_keepsake_04.mp3
+OK 63247b game_voices/ch5_keepsake_06.mp3
+OK 37334b game_voices/ch5_pool_01.mp3
+OK 23123b game_voices/ch5_pool_03.mp3
+OK 31065b game_voices/ch5_pool_02.mp3
+par done: 48/48 ok
+cmd json: {'cmd': 'game_batch', 'plan': 'plan_game_b06.json', 'workers': 8}
+parallel audition: 48 items, workers=8
+OK 41513b game_voices/ch5_tag_count_03.mp3
+OK 40678b game_voices/ch5_tag_count_02.mp3
+OK 46947b game_voices/ch5_tag_count_01.mp3
+OK 97938b game_voices/ch5_quiet_pool_03.mp3
+OK 69099b game_voices/ch5_timeline_done_02.mp3
+OK 72860b game_voices/ch5_timeline_done_01.mp3
+OK 87489b game_voices/ch5_quiet_pool_02.mp3
+OK 138898b game_voices/ch5_quiet_pool_01.mp3
+OK 91251b game_voices/ch5_timeline_done_03.mp3
+OK 98774b game_voices/ch5_vignette_01.mp3
+OK 45275b game_voices/ch5_vignette_02.mp3
+OK 92922b game_voices/ch5_timeline_done_04.mp3
+OK 79548b game_voices/ch5_vignette_03.mp3
+OK 34826b game_voices/ch5_vignette_04.mp3
+OK 28975b game_voices/ch5_vignette_06.mp3
+OK 95848b game_voices/ch5_vignette_05.mp3
+OK 16436b game_voices/ch5_wing_intro_02.mp3
+OK 40678b game_voices/ch5_vignette_08.mp3
+OK 74114b game_voices/ch5_vignette_07.mp3
+OK 67009b game_voices/ch5_wing_intro_03.mp3
+OK 81638b game_voices/ch5_wing_intro_01.mp3
+OK 100446b game_voices/ch5_wing_radio_hint_01.mp3
+OK 137644b game_voices/ch5_wing_radio_hint_03.mp3
+OK 142660b game_voices/ch5_wing_radio_hint_02.mp3
+OK 140988b game_voices/ch5_wing_radio_hint_04.mp3
+OK 24377b game_voices/ch5_wing_secret_02.mp3
+OK 37752b game_voices/ch5_wing_wing_finish_03.mp3
+OK 46111b game_voices/ch5_wing_wing_finish_01.mp3
+OK 73696b game_voices/ch6_build_01.mp3
+OK 84145b game_voices/ch5_wing_wing_finish_02.mp3
+OK 19362b game_voices/ch6_build_02.mp3
+OK 72025b game_voices/ch6_build_03.mp3
+OK 61576b game_voices/ch6_build_04.mp3
+OK 65337b game_voices/ch6_build_05.mp3
+OK 72860b game_voices/ch6_endings_ending_preserve_02.mp3
+OK 77458b game_voices/ch6_conclusion_01.mp3
+OK 13928b game_voices/ch6_endings_ending_purge_02.mp3
+OK 117582b game_voices/ch6_build_06.mp3
+OK 73696b game_voices/ch6_endings_ending_preserve_01.mp3
+OK 52798b game_voices/ch6_endings_ending_purge_01.mp3
+OK 57396b game_voices/ch6_endings_ending_return_02.mp3
+OK 92087b game_voices/ch6_endings_ending_return_01.mp3
+OK 77458b game_voices/ch6_final_talk_03.mp3
+OK 28975b game_voices/ch6_final_talk_04.mp3
+OK 64083b game_voices/ch6_intro_02.mp3
+OK 111313b game_voices/ch6_final_talk_02.mp3
+OK 109223b game_voices/ch6_intro_01.mp3
+OK 32736b game_voices/ch6_intro_03.mp3
+par done: 48/48 ok
+cmd json: {'cmd': 'game_batch', 'plan': 'plan_game_b07.json', 'workers': 8}
+parallel audition: 48 items, workers=8
+OK 18526b game_voices/ch6_intro_06.mp3
+OK 48201b game_voices/ch6_intro_04.mp3
+OK 37334b game_voices/ch6_vignette_02.mp3
+OK 54888b game_voices/ch6_relay_done_02.mp3
+OK 62411b game_voices/ch6_intro_05.mp3
+OK 87071b game_voices/ch6_vignette_01.mp3
+OK 100864b game_voices/ch6_vignette_03.mp3
+OK 126359b game_voices/ch6_relay_done_01.mp3
+OK 26885b game_voices/ch6_vignette_06.mp3
+OK 17272b game_voices/ch6_vignette_04.mp3
+OK 101700b game_voices/epilogue_epilogue_preserve_02.mp3
+OK 127613b game_voices/epilogue_epilogue_preserve_01.mp3
+OK 64083b game_voices/ch6_vignette_05.mp3
+OK 78712b game_voices/credits_credits_01.mp3
+OK 67427b game_voices/epilogue_epilogue_purge_01.mp3
+OK 120508b game_voices/epilogue_epilogue_preserve_03.mp3
+OK 34826b game_voices/epilogue_epilogue_purge_02.mp3
+OK 45275b game_voices/epilogue_epilogue_purge_03.mp3
+OK 70771b game_voices/epilogue_epilogue_purge_05.mp3
+OK 83309b game_voices/epilogue_epilogue_purge_04.mp3
+OK 95012b game_voices/epilogue_epilogue_return_01.mp3
+OK 33990b game_voices/epilogue_epilogue_return_02.mp3
+OK 28975b game_voices/epilogue_epilogue_return_03.mp3
+OK 103371b game_voices/epilogue_epilogue_return_04.mp3
+OK 129285b game_voices/epilogue_epilogue_return_05.mp3
+OK 51127b game_voices/epilogue_job_epilogue_06.mp3
+OK 60740b game_voices/epilogue_job_epilogue_01.mp3
+OK 86235b game_voices/epilogue_job_epilogue_04.mp3
+OK 63247b game_voices/epilogue_job_epilogue_05.mp3
+OK 74114b game_voices/epilogue_job_epilogue_02.mp3
+OK 67009b game_voices/epilogue_job_epilogue_03.mp3
+OK 89997b game_voices/interlude_1_arrive_01.mp3
+OK 66173b game_voices/interlude_1_arrive_02.mp3
+OK 63247b game_voices/interlude_1_arrive_03.mp3
+OK 27303b game_voices/interlude_1_arrive_04.mp3
+OK 49873b game_voices/interlude_1_build_01.mp3
+OK 77458b game_voices/interlude_1_opening_01.mp3
+OK 78712b game_voices/interlude_1_opening_03.mp3
+OK 59486b game_voices/interlude_1_opening_02.mp3
+OK 56560b game_voices/interlude_2_build_01.mp3
+OK 84145b game_voices/interlude_2_build_02.mp3
+OK 48201b game_voices/interlude_2_memorial_02.mp3
+OK 103371b game_voices/interlude_2_memorial_01.mp3
+OK 77876b game_voices/interlude_2_memorial_03.mp3
+OK 26885b game_voices/interlude_2_opening_04.mp3
+OK 46947b game_voices/interlude_2_opening_02.mp3
+OK 89997b game_voices/interlude_2_opening_03.mp3
+OK 103371b game_voices/interlude_2_opening_01.mp3
+par done: 48/48 ok
+cmd json: {'cmd': 'game_batch', 'plan': 'plan_game_b08.json', 'workers': 8}
+parallel audition: 48 items, workers=8
+OK 41513b game_voices/interlude_3_build_01.mp3
+OK 50709b game_voices/interlude_4_build_02.mp3
+OK 93758b game_voices/interlude_3_opening_03.mp3
+OK 57814b game_voices/interlude_2_opening_05.mp3
+OK 74950b game_voices/interlude_4_build_01.mp3
+OK 77458b game_voices/interlude_3_opening_02.mp3
+OK 84145b game_voices/interlude_3_build_02.mp3
+OK 92922b game_voices/interlude_3_opening_01.mp3
+OK 82473b game_voices/interlude_4_opening_01.mp3
+OK 100864b game_voices/interlude_4_opening_02.mp3
+OK 80384b game_voices/interlude_4_build_03.mp3
+OK 57814b game_voices/interlude_4_opening_04.mp3
+OK 67009b game_voices/interlude_5_opening_03.mp3
+OK 121762b game_voices/interlude_4_opening_03.mp3
+OK 105461b game_voices/interlude_5_opening_01.mp3
+OK 96684b game_voices/interlude_5_opening_02.mp3
+OK 82473b game_voices/interlude_5_relay_memory_02.mp3
+OK 105461b game_voices/interlude_5_relay_memory_06.mp3
+OK 104625b game_voices/interlude_5_relay_memory_01.mp3
+OK 112149b game_voices/interlude_5_relay_memory_03.mp3
+OK 44439b game_voices/interlude_5_relay_memory_04.mp3
+OK 72025b game_voices/opening_opening_01.mp3
+OK 133047b game_voices/interlude_5_relay_memory_05.mp3
+OK 46947b game_voices/opening_opening_02.mp3
+OK 37752b game_voices/opening_opening_03.mp3
+OK 42349b game_voices/prologue_build_01.mp3
+OK 100864b game_voices/opening_opening_04.mp3
+OK 84145b game_voices/prologue_build_02.mp3
+OK 18526b game_voices/prologue_build_05.mp3
+OK 80802b game_voices/prologue_build_03.mp3
+OK 36498b game_voices/prologue_build_04.mp3
+OK 44021b game_voices/prologue_build_06.mp3
+OK 76622b game_voices/prologue_build_07.mp3
+OK 50709b game_voices/prologue_conclusion_01.mp3
+OK 53634b game_voices/prologue_intro_02.mp3
+OK 69935b game_voices/prologue_intro_04.mp3
+OK 63247b game_voices/prologue_intro_03.mp3
+OK 96684b game_voices/prologue_intro_01.mp3
+OK 40678b game_voices/prologue_intro_05.mp3
+OK 96684b game_voices/prologue_intro_06.mp3
+OK 23959b game_voices/prologue_intro_07.mp3
+OK 55724b game_voices/prologue_keepsake_01.mp3
+OK 63247b game_voices/prologue_keepsake_04.mp3
+OK 57814b game_voices/prologue_keepsake_02.mp3
+OK 37752b game_voices/prologue_keepsake_03.mp3
+OK 43185b game_voices/prologue_keepsake_05.mp3
+OK 50709b game_voices/prologue_keepsake_06.mp3
+OK 49037b game_voices/prologue_portrait_01.mp3
+par done: 48/48 ok
+cmd json: {'cmd': 'game_batch', 'plan': 'plan_game_b09.json', 'workers': 8}
+parallel audition: 16 items, workers=8
+OK 15600b game_voices/prologue_vignette_02.mp3
+OK 25213b game_voices/prologue_portrait_02.mp3
+OK 26885b game_voices/prologue_read_order_02.mp3
+OK 51962b game_voices/prologue_read_order_03.mp3
+OK 59486b game_voices/prologue_take_gear_01.mp3
+OK 86235b game_voices/prologue_read_order_01.mp3
+OK 140570b game_voices/prologue_vignette_01.mp3
+OK 148511b game_voices/prologue_vignette_03.mp3
+OK 42349b game_voices/prologue_vignette_04.mp3
+OK 38588b game_voices/prologue_vignette_06.mp3
+OK 123433b game_voices/prologue_vignette_05.mp3
+OK 94176b game_voices/system_interlock_02.mp3
+OK 107133b game_voices/system_interlock_01.mp3
+OK 92922b game_voices/system_interlock_03.mp3
+OK 94176b game_voices/system_interlock_04.mp3
+OK 99610b game_voices/system_interlock_05.mp3
+par done: 16/16 ok
+cmd json: {'cmd': 'game_batch', 'plan': 'plan_game_b10.json', 'workers': 4}
+parallel audition: 9 items, workers=4
+OK 93758b game_optional/journal_01.mp3
+OK 122598b game_optional/journal_02.mp3
+OK 135136b game_optional/journal_04.mp3
+OK 169409b game_optional/journal_03.mp3
+OK 153109b game_optional/journal_05.mp3
+OK 127195b game_optional/journal_07.mp3
+OK 143496b game_optional/journal_06.mp3
+OK 113820b game_optional/journal_08.mp3
+OK 136808b game_optional/journal_09.mp3
+par done: 9/9 ok

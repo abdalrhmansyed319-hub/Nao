@@ -1,0 +1,712 @@
+[
+ {
+  "label": "salem_s01_01",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "غداً... قالت الرسالة: غداً."
+ },
+ {
+  "label": "salem_s01_02",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "واحد، اثنان، ثلاثة، أربعة، خمسة، ستة، سبعة."
+ },
+ {
+  "label": "fathy_s02_01",
+  "voice": "5ff140aca8c440679b1af7a7482e661c",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "أنا فتحي."
+ },
+ {
+  "label": "fathy_s02_02",
+  "voice": "5ff140aca8c440679b1af7a7482e661c",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "ضيفٌ جاء قبل موعده يوماً. الليلةَ سبعة."
+ },
+ {
+  "label": "salem_s02_01",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "سبعة."
+ },
+ {
+  "label": "rushdi_s02_01",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "رشدي منصور، هيئة الموانئ. أعتذر؛ قدّمتُ الزيارة يوماً."
+ },
+ {
+  "label": "salem_s02_02",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "الفنار مفتوحٌ لمن يصل."
+ },
+ {
+  "label": "rushdi_s02_02",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "... تفتيشٌ سنوي، وتقييمُ أهليةٍ لـ«الأتمتة». لجنتنا تدرس استبدال المصباح بآخر يعمل بالأسيتيلين. لا يحتاج إلى أحد."
+ },
+ {
+  "label": "salem_s02_03",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "إذن تتفضّل بالتوقيع... أو أوقّع أنا."
+ },
+ {
+  "label": "rushdi_s02_03",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "هنا."
+ },
+ {
+  "label": "rushdi_s02_04",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "وهذا الحبل؟"
+ },
+ {
+  "label": "salem_s02_04",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "للغسيل."
+ },
+ {
+  "label": "fathy_s02_03",
+  "voice": "5ff140aca8c440679b1af7a7482e661c",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "سأمرّ على الفنار عند الفجر."
+ },
+ {
+  "label": "rushdi_s03_01",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "مئةٌ... وكم؟"
+ },
+ {
+  "label": "salem_s03_01",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "اثنتان وثلاثون ومئة."
+ },
+ {
+  "label": "salem_s03_02",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "إصبعٌ ونصف. أكثر من ذلك يُسوِّدُ الدخانُ الزجاج."
+ },
+ {
+  "label": "rushdi_s03_02",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "وكيف تعرف دون أن تنظر؟"
+ },
+ {
+  "label": "salem_s03_03",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "الشعلةُ الجيدة لا تُسمَع. الرديئة تُصفّر."
+ },
+ {
+  "label": "rushdi_s03_03",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "... سبعة."
+ },
+ {
+  "label": "salem_s03_04",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "سبعة."
+ },
+ {
+  "label": "rushdi_s03_04",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "خمّنتَ."
+ },
+ {
+  "label": "salem_s03_05",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "لا أخمّن في العدّ."
+ },
+ {
+  "label": "rushdi_s04_01",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "خرج سبعة — عاد سبعة... خرج سبعة — عاد سبعة..."
+ },
+ {
+  "label": "rushdi_s04_01b",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "ألفان وخمسمئة ليلة، وسبعةٌ دائماً."
+ },
+ {
+  "label": "salem_s04_01",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "الحساب لا يكذب."
+ },
+ {
+  "label": "rushdi_s04_02",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "وخطّك... لماذا بهذا الحجم؟"
+ },
+ {
+  "label": "salem_s04_02",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "ليُقرأ من الشاطئ."
+ },
+ {
+  "label": "salem_s04_03",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "مبكّراً... الليلة..."
+ },
+ {
+  "label": "rushdi_s04_03",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "سيدي! لا أرى شيئاً! أين...؟"
+ },
+ {
+  "label": "salem_s04_04",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "ثلاث خطواتٍ إلى يمينك، فوق الرفّ، علبة الكبريت. لا تتحرّك أكثر."
+ },
+ {
+  "label": "rushdi_s04_04",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "أنت... لا ترى."
+ },
+ {
+  "label": "salem_s04_05",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "منذ سبع سنين. ولا أحدَ يعلم. ولن يعلم."
+ },
+ {
+  "label": "rushdi_s04_05",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "لكنّ..."
+ },
+ {
+  "label": "salem_s04_06",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "اكتب في تقريرك ما تشاء بعد الفجر. الآن... أحتاج عينيك."
+ },
+ {
+  "label": "salem_s05_01",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "عوض... حسن... بخيت..."
+ },
+ {
+  "label": "salem_s05_01b",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "سعيد... رمضان... جابر..."
+ },
+ {
+  "label": "salem_s05_02",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "أين فتحي؟"
+ },
+ {
+  "label": "rushdi_s05_01",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "فتحي... الذي أتى بي؟"
+ },
+ {
+  "label": "salem_s05_03",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "ماذا ترى؟"
+ },
+ {
+  "label": "rushdi_s05_02",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "ضباب."
+ },
+ {
+  "label": "salem_s05_04",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "انظر عند الصخور السود، حيث ينكسر الموج."
+ },
+ {
+  "label": "rushdi_s05_03",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "ضوءٌ... صغير. يتمايل. بعيدٌ عن... إنه قريبٌ جداً من الصخور."
+ },
+ {
+  "label": "salem_s05_05",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "الأسنان. إن لم يرَ الشعاعَ فوق الممرّ فلن يعبر."
+ },
+ {
+  "label": "salem_s05_06",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "مُدَّ ذراعك. كم إصبعاً بين الشعاع والقارب؟"
+ },
+ {
+  "label": "rushdi_s05_04",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "لا أفهم..."
+ },
+ {
+  "label": "salem_s05_07",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "بالأصابع. كما فعلتُ بالشعلة."
+ },
+ {
+  "label": "rushdi_s05_05",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "أربعة... خمسة."
+ },
+ {
+  "label": "salem_s05_08",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "الآن؟"
+ },
+ {
+  "label": "rushdi_s05_06",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "ثلاثة."
+ },
+ {
+  "label": "salem_s05_09",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "الآن؟"
+ },
+ {
+  "label": "rushdi_s05_07",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "إصبعان."
+ },
+ {
+  "label": "salem_s05_10",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "الآن؟"
+ },
+ {
+  "label": "rushdi_s05_08",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "إصبعٌ... لا! نصف!"
+ },
+ {
+  "label": "salem_s05_11",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "ثبّتها. لا تتحرّك. لو تحرّكتَ إصبعاً أضعناه."
+ },
+ {
+  "label": "rushdi_s05_09",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "وأنت؟"
+ },
+ {
+  "label": "salem_s05_12",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "سأعطيه صوتاً."
+ },
+ {
+  "label": "salem_s05_13",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "ماذا ترى؟"
+ },
+ {
+  "label": "rushdi_s05_10",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "يقترب! لقد دخل الشعاع!"
+ },
+ {
+  "label": "salem_s05_14",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "ثبّت!"
+ },
+ {
+  "label": "salem_s05_15",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "المحرّك مات... يجدّف وحده."
+ },
+ {
+  "label": "salem_s05_16",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "رشدي... ماذا يفعل الضوء؟"
+ },
+ {
+  "label": "rushdi_s05_11",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "...إنه يصل."
+ },
+ {
+  "label": "salem_s05_18",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "هَه... هَه..."
+ },
+ {
+  "label": "salem_s05_17",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "يمكنك أن تتركها الآن."
+ },
+ {
+  "label": "rushdi_s05_12",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "لا أستطيع... يداي لا تنفتحان."
+ },
+ {
+  "label": "salem_s06_01",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "أهلاً يا حسن."
+ },
+ {
+  "label": "salem_s06_02",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "أهلاً يا عوض."
+ },
+ {
+  "label": "salem_s06_03",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "خير يا بخيت؟ كيف الشباك؟"
+ },
+ {
+  "label": "fathy_s06_01",
+  "voice": "5ff140aca8c440679b1af7a7482e661c",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "أنا فتحي."
+ },
+ {
+  "label": "salem_s06_07",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "تأخّرتَ."
+ },
+ {
+  "label": "fathy_s06_02",
+  "voice": "5ff140aca8c440679b1af7a7482e661c",
+  "language": "ar",
+  "outdir": "lead3",
+  "takes": 3,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "وجدتُ من يمسك لي الضوء."
+ }
+]

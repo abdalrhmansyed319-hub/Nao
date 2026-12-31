@@ -1,0 +1,10 @@
+[
+  {"label": "salem_A_soot_arabi",   "voice": "f805bfa84b314520b0eef9461efd1816", "tags": "salem", "text": "منذ سبع سنين. ولا أحدَ يعلم. ولن يعلم."},
+  {"label": "salem_B_maymaty",       "voice": "fa5c88198fc34a188f28749acf45b294", "tags": "salem", "text": "منذ سبع سنين. ولا أحدَ يعلم. ولن يعلم."},
+  {"label": "salem_C_oldman",        "voice": "3d40669a01e045329ab4d6d7e25ce10e", "tags": "salem", "text": "منذ سبع سنين. ولا أحدَ يعلم. ولن يعلم."},
+  {"label": "rushdi_A_amine",        "voice": "ca2e8fd4e045468da050957a1818c7a9", "tags": "rushdi", "text": "رشدي منصور، هيئة الموانئ. أعتذر؛ قدّمتُ الزيارة يوماً."},
+  {"label": "rushdi_B_omar",         "voice": "8522b905c9d047b6b7ecf5f24aa10cb8", "tags": "rushdi", "text": "رشدي منصور، هيئة الموانئ. أعتذر؛ قدّمتُ الزيارة يوماً."},
+  {"label": "rushdi_C_arthur",       "voice": "b0cfbb23c7734c799788786846e130f9", "tags": "rushdi", "text": "رشدي منصور، هيئة الموانئ. أعتذر؛ قدّمتُ الزيارة يوماً."},
+  {"label": "fathy_A_oldstory",      "voice": "49c27608eee8453f8070d446303592b7", "tags": "fathy", "text": "أنا فتحي."},
+  {"label": "fathy_B_elderlystory",  "voice": "6f34eac9b2a84444b5e5e4afcd7c310b", "tags": "fathy", "text": "أنا فتحي."}
+]

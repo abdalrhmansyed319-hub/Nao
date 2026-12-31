@@ -1,0 +1,93 @@
+[
+ {
+  "label": "salem_end",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "test_fixed",
+  "text": "[old man, calm, warm] منذ سبع سنين. ولا أحدَ يعلم. ولن يعلم."
+ },
+ {
+  "label": "salem_q",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "test_fixed",
+  "text": "[old man, calm, warm] ماذا ترى؟"
+ },
+ {
+  "label": "salem_worry",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "test_fixed",
+  "text": "[old man, calm, warm] أين فتحي؟"
+ },
+ {
+  "label": "salem_call",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "test_fixed",
+  "text": "[old man, calm, warm] ثبّت!"
+ },
+ {
+  "label": "salem_short",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "test_fixed",
+  "text": "[old man, calm, warm] سبعة."
+ },
+ {
+  "label": "rushdi_formal",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "outdir": "test_fixed",
+  "text": "[young man, tense] رشدي منصور، هيئة الموانئ. أعتذر؛ قدّمتُ الزيارة يوماً."
+ },
+ {
+  "label": "rushdi_panic",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "outdir": "test_fixed",
+  "text": "[young man, tense] سيدي! لا أرى شيئاً! أين...؟"
+ },
+ {
+  "label": "rushdi_short",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "outdir": "test_fixed",
+  "text": "[young man, tense] هنا."
+ },
+ {
+  "label": "rushdi_count",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "outdir": "test_fixed",
+  "text": "[young man, tense] أربعة... خمسة."
+ },
+ {
+  "label": "fathy_name",
+  "voice": "5ff140aca8c440679b1af7a7482e661c",
+  "language": "ar",
+  "outdir": "test_fixed",
+  "text": "[huge man, very low voice, slow] أنا فتحي."
+ },
+ {
+  "label": "fathy_warm",
+  "voice": "5ff140aca8c440679b1af7a7482e661c",
+  "language": "ar",
+  "outdir": "test_fixed",
+  "text": "[huge man, very low voice, slow] وجدتُ من يمسك لي الضوء."
+ },
+ {
+  "label": "fathy_whisper",
+  "voice": "5ff140aca8c440679b1af7a7482e661c",
+  "language": "ar",
+  "outdir": "test_fixed",
+  "text": "[huge man, very low voice, slow] ضيفٌ جاء قبل موعده يوماً. الليلةَ سبعة."
+ },
+ {
+  "label": "fathy_dawn",
+  "voice": "5ff140aca8c440679b1af7a7482e661c",
+  "language": "ar",
+  "outdir": "test_fixed",
+  "text": "[huge man, very low voice, slow] سأمرّ على الفنار عند الفجر."
+ }
+]

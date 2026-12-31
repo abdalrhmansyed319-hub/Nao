@@ -1,0 +1,52 @@
+{
+  "meta": { "title": "Demo: The Time Machine Prompt", "episode": 1, "lang": "en", "orientation": "16:9", "fps": 30, "duration": 30, "captionMode": "phrase",
+    "speakerColors": { "YOU": "#FFD84D" } },
+  "shots": [
+    {
+      "id": "s01-establish", "start": 0, "end": 6, "kind": "room", "template": "establishing-push",
+      "cam": { "from": { "pos": [5, 1.2, 11], "look": [-3, -1.5, 0], "fov": 38 }, "to": { "pos": [2.6, 0.6, 8], "look": [-3.4, -1.3, 0], "fov": 38 }, "ease": "inOut" },
+      "characters": [ { "id": "hero", "pos": [-3.0, -0.15, 0], "rotY": -1.5708, "pose": "sit", "expression": "sleepy", "handL": [-0.4, -2.3, 1.2], "handR": [0.5, -2.3, 1.2] } ],
+      "props": [ { "type": "mug", "pos": [-4.6, -2.35, 1.6] } ],
+      "grade": { "from": 0, "to": 0 }, "transitionIn": { "type": "dip-black", "dur": 0.8 }, "shake": 0.004
+    },
+    {
+      "id": "s02-dive", "start": 6, "end": 13, "kind": "screen", "template": "monitor-dive",
+      "cam": { "from": { "pos": [-0.5, -0.4, 5], "look": [-4.6, -1.35, 0], "fov": 38 }, "to": { "pos": [-3.9, -1.3, 0.1], "look": [-5.2, -1.35, 0], "fov": 30 }, "ease": "inOutStrong" },
+      "characters": [ { "id": "hero", "pos": [-3.0, -0.15, 0], "rotY": -1.5708, "pose": "sit", "expression": "neutral", "handL": [-0.4, -2.3, 1.2], "handR": [0.5, -2.3, 1.2] } ],
+      "transitionIn": { "type": "dive", "dur": 0.7 },
+      "ui": [
+        { "type": "picker", "at": 0.5, "items": [ { "text": "Fable 9", "badge": "New", "selected": true }, { "text": "Fable 8" } ] },
+        { "type": "bubble", "side": "user", "text": "i want to stop time.", "at": 2.2 },
+        { "type": "thinking", "label": "Thinking", "from": 722, "to": 875, "at": 3.4 },
+        { "type": "cursor", "path": [ { "t": 0.2, "x": 0.5, "y": 0.3 }, { "t": 1.4, "x": 0.44, "y": 0.2 } ] }
+      ]
+    },
+    {
+      "id": "s03-list", "start": 13, "end": 19, "kind": "screen", "template": "list-pop",
+      "cam": { "from": { "pos": [-3.9, -1.3, 0.1], "look": [-5.2, -1.35, 0], "fov": 30 }, "to": { "pos": [-4.1, -1.3, 0.1], "look": [-5.2, -1.35, 0], "fov": 28 } },
+      "transitionIn": { "type": "cut", "dur": 0 },
+      "ui": [
+        { "type": "list", "at": 0.3, "stagger": 0.6, "items": [ { "icon": "board", "text": "1 Arduino" }, { "icon": "wire", "text": "2 wires" }, { "icon": "glass", "text": "1 glass of tap water" } ] },
+        { "type": "button", "text": "Start", "at": 3.2, "pressAt": 4.6 }
+      ]
+    },
+    {
+      "id": "s04-react", "start": 19, "end": 25, "kind": "room", "template": "close-reaction",
+      "cam": { "from": { "pos": [-5.1, 0.3, 3.4], "look": [-3, -0.15, 0], "fov": 38 }, "to": { "pos": [-4.5, 0.15, 2.6], "look": [-3, -0.1, 0], "fov": 36 } },
+      "characters": [ { "id": "hero", "pos": [-3.0, -0.15, 0], "rotY": -0.9, "pose": "sit", "expression": "worried", "look": [0.1, 0], "handL": [-0.4, -2.3, 1.2], "handR": [0.5, -2.3, 1.2] } ],
+      "grade": { "from": 0, "to": 1 }, "transitionIn": { "type": "dive", "dur": 0.7 }, "shake": 0.006
+    },
+    {
+      "id": "s05-title", "start": 25, "end": 30, "kind": "title", "template": "title-card", "title": { "main": "Fable 9", "sub": "Episode 1" },
+      "transitionIn": { "type": "dissolve", "dur": 0.5 }
+    }
+  ],
+  "cues": [
+    { "start": 0.8, "end": 4.6, "text": "It was a quiet evening, and the new model had just come out." },
+    { "start": 6.8, "end": 9.8, "text": "So you open it, and you type something impossible." },
+    { "start": 9.9, "end": 12.6, "text": "\"I want to stop time.\"" },
+    { "start": 13.4, "end": 17.8, "text": "It answers with a shopping list. An Arduino, two wires, a glass of water." },
+    { "start": 19.6, "end": 24.2, "text": "And somewhere in the room, the light starts to turn red." }
+  ],
+  "audio": { "voice": "audio/voice.wav", "mix": "audio/mix.wav" }
+}

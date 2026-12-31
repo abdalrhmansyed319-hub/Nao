@@ -1,0 +1,11 @@
+[
+ {
+  "label": "salem_test_now",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "test_now",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "[old man, calm, warm, slow, quiet] أهلاً بيك. هل تسمعني؟ هذا اختبار جديد، والصوت ثابت كما هو."
+ }
+]

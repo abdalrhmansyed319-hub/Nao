@@ -1,0 +1,434 @@
+[
+ {
+  "label": "ch3_intro_04",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "...Somebody might not have been able to."
+ },
+ {
+  "label": "ch3_keepsake_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "The bell from a flooded shop door."
+ },
+ {
+  "label": "ch3_keepsake_02",
+  "voice": "3c01410bba854673aea16c9273d24b51",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Good morning! We're always open. We've always been open."
+ },
+ {
+  "label": "ch3_keepsake_03",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Both picture frames are blank."
+ },
+ {
+  "label": "ch3_keepsake_04",
+  "voice": "3c01410bba854673aea16c9273d24b51",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "I kept the locket. Why did I keep the locket?"
+ },
+ {
+  "label": "ch3_keepsake_05",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A child's skate, one wheel missing."
+ },
+ {
+  "label": "ch3_keepsake_06",
+  "voice": "3c01410bba854673aea16c9273d24b51",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Elly, not so fast! Elly!"
+ },
+ {
+  "label": "ch3_physics_process_01",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Walking is safe unless you brush past it. Running isn't. There's a fan on the west wall, and cans carry nicely. Door's open."
+ },
+ {
+  "label": "ch3_read_photo_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "MORROW BELL - SENIOR MAINTENANCE ENGINEER."
+ },
+ {
+  "label": "ch3_read_photo_02",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A man and a woman outside the Quiet Plant. He has a chipped front tooth."
+ },
+ {
+  "label": "ch3_read_photo_04",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "...Dot. That's my tooth."
+ },
+ {
+  "label": "ch3_read_photo_05",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "The radio hisses for a long time."
+ },
+ {
+  "label": "ch3_read_photo_06",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "I knew you. Before you died. Come to the Plant and I'll... I'll try to say it properly."
+ },
+ {
+  "label": "ch3_vignette_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "'Proprietor since always.' The varnish has been wiped where a hand touches it every morning."
+ },
+ {
+  "label": "ch3_vignette_02",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Someone still comes to say good morning."
+ },
+ {
+  "label": "ch3_vignette_03",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A small bed with one roller skate under it. The other one is elsewhere."
+ },
+ {
+  "label": "ch3_vignette_04",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Elly, not so fast."
+ },
+ {
+  "label": "ch3_vignette_05",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A stack of letters marked RETURN - ADDRESSEE DOES NOT RECALL."
+ },
+ {
+  "label": "ch3_vignette_06",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Return to what?"
+ },
+ {
+  "label": "ch3_vignette_07",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A crate of printed notices: YOUR STREET HAS BEEN SIMPLIFIED FOR YOUR COMFORT."
+ },
+ {
+  "label": "ch3_vignette_08",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "I liked it complicated."
+ },
+ {
+  "label": "ch3_wing_done_01",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Signal cells seated. The tunnel lamps are waking up."
+ },
+ {
+  "label": "ch3_wing_radio_01",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "The tram depot's relay store. Three signal cells in there, and you need all of them for the tunnel."
+ },
+ {
+  "label": "ch3_wing_radio_02",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Something is already in there."
+ },
+ {
+  "label": "ch3_wing_radio_03",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Then don't run. Stay low, keep out of its eyes, and use the lockers."
+ },
+ {
+  "label": "ch4_build_01",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Locked. The key tag says it lives in the cabinet duct, west along the north wall."
+ },
+ {
+  "label": "ch4_build_02",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Interlock. All three pipes need to be safe first."
+ },
+ {
+  "label": "ch4_build_03",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Purge sequence. Timed to the fireworks. Locked with a superintendent's key."
+ },
+ {
+  "label": "ch4_build_04",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "I'm asking. Give me the night."
+ },
+ {
+  "label": "ch4_build_05",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "It's on the plant floor with you. Walk. If it crowds you, find the water channel by the west wall."
+ },
+ {
+  "label": "ch4_conclusion_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Vale did not invent the forgetting. He industrialised it, and told himself it was kindness."
+ },
+ {
+  "label": "ch4_intercom_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "The intercom clicks. A small voice:"
+ },
+ {
+  "label": "ch4_intercom_02",
+  "voice": "3c01410bba854673aea16c9273d24b51",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "...did anyone ask us?"
+ },
+ {
+  "label": "ch4_intro_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "White tile. Glass tanks. Turquoise liquid moving through clear tubes, very quietly."
+ },
+ {
+  "label": "ch4_intro_02",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "The Quiet Plant. There's an orientation terminal in the next room. You should hear it from them before you hear it from me."
+ },
+ {
+  "label": "ch4_intro_03",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "'From me'? Dot. What did you do here?"
+ },
+ {
+  "label": "ch4_intro_04",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Night crew. A long time ago. Read the terminal, Morrow."
+ },
+ {
+  "label": "ch4_keepsake_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "The signature line has been filled in by a machine."
+ },
+ {
+  "label": "ch4_keepsake_02",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "CONSENT ASSUMED UNDER MUNICIPAL ORDER 14. - Office of Public Calm"
+ },
+ {
+  "label": "ch4_keepsake_03",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "The Quiet Plant night crew. One face is tall and bony-looking."
+ },
+ {
+  "label": "ch4_keepsake_04",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Back row: D. Wren, M. Bell, A. Vale. Friday."
+ },
+ {
+  "label": "ch4_keepsake_05",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "'WORLD'S OKAYEST ENGINEER'."
+ },
+ {
+  "label": "ch4_keepsake_06",
+  "voice": "3c01410bba854673aea16c9273d24b51",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Morrow, you chipped your tooth on the mug, not the mug on your tooth."
+ },
+ {
+  "label": "ch4_meet_vale_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "The Undertone bursts through the glass piping. Vale runs for the reservoir."
+ },
+ {
+  "label": "ch4_meet_vale_02",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Morrow? Morr— the signal's— ...take the ladder—"
+ },
+ {
+  "label": "ch4_orientation_03",
+  "voice": "5e2ce229bce247dcbe0bce186bc741d8",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Under Order 14, the programme now serves everyone. Consent is assumed."
+ },
+ {
+  "label": "ch4_orientation_04",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Years ago the Separator overloaded. You were alive. You went in."
+ },
+ {
+  "label": "ch4_orientation_05",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "You stopped it reaching the city. You didn't come out. The Undertone brought you back, with scraps."
+ }
+]

@@ -1,0 +1,218 @@
+[
+ {
+  "label": "bell_chamber_break_out_02",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "The bell goes up like a thrown hat. The east channel chokes. The bell cords come down."
+ },
+ {
+  "label": "bell_chamber_final_trap_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "This time the bell holds. Inside, a great many people are talking at once."
+ },
+ {
+  "label": "bell_chamber_opening_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A drowned bell, big enough to stand a tram in, hangs over a ring of brass."
+ },
+ {
+  "label": "bell_chamber_opening_02",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Under it, something that has followed every noise Morrow ever made stands up out of the floor."
+ },
+ {
+  "label": "bell_chamber_opening_03",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "The Listener. All of it, this time. It has no eyes. It doesn't need them."
+ },
+ {
+  "label": "bell_chamber_opening_04",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "No signal, no Dot. All right. It hears. So the trick is what it hears."
+ },
+ {
+  "label": "bell_chamber_ring_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "One long note. The voices stop talking over one another to listen to it."
+ },
+ {
+  "label": "bell_chamber_ring_02",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "It folds itself down under the brass, the way people sit when they have been walking a long time."
+ },
+ {
+  "label": "bell_chamber_ring_03",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Stay there. Someone will come and ask your names. Properly, this time."
+ },
+ {
+  "label": "bell_chamber_sluice_opened_01",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Winch is turning. No cords left, though. If it wants a noise under that bell, it'll have to be me."
+ },
+ {
+  "label": "bell_chamber_sluice_opened_02",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "One sheet running. Stand beside that and it can't hear a thing. One more for the winch."
+ },
+ {
+  "label": "bell_chamber_start_phase_three_01",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "It learns. Cords are down, east water's gone, and the winch has run out."
+ },
+ {
+  "label": "bell_chamber_start_phase_three_02",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "North sluice. Then I stand on the ring, make a racket, and don't be there when it arrives."
+ },
+ {
+  "label": "bell_chamber_start_phase_two_01",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Winch is wound. And the drains are shut, naturally."
+ },
+ {
+  "label": "bell_chamber_start_phase_two_02",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Get it onto the brass ring, then pull the release. The clapper chain rings right over it."
+ },
+ {
+  "label": "ch1_build_01",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Latch pulled. Come on home."
+ },
+ {
+  "label": "ch1_build_02",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Grate's up. Hello? Small squeaky colleague?"
+ },
+ {
+  "label": "ch1_build_03",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A rat made of plumbing fittings blinks one blue eye."
+ },
+ {
+  "label": "ch1_build_04",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Pip. It says Pip on your... tail."
+ },
+ {
+  "label": "ch1_build_05",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Pip squeaks near anything lost. Pip cannot fight, and never needs protecting."
+ },
+ {
+  "label": "ch1_build_06",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Lovely. Now go and check that pump."
+ },
+ {
+  "label": "ch1_build_07",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Something is squeaking behind that grate. The switch must be down the duct."
+ },
+ {
+  "label": "ch1_conclusion_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Lantern Junction was never just blocked. Things were being flushed down it on purpose."
+ },
+ {
+  "label": "ch1_inspect_pump_01",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Pump 3 is running backwards. Panel's locked. From the inside."
+ }
+]

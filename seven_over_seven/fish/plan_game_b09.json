@@ -1,0 +1,146 @@
+[
+ {
+  "label": "prologue_portrait_02",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Eleven years running."
+ },
+ {
+  "label": "prologue_read_order_01",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Radio check. You've read it? Good. Test that lamp in the storage room before you go down."
+ },
+ {
+  "label": "prologue_read_order_02",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "You could say you were worried."
+ },
+ {
+  "label": "prologue_read_order_03",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "I could requisition a new skeleton. That's paperwork."
+ },
+ {
+  "label": "prologue_take_gear_01",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Hat on. Skull officially protected from the skull up."
+ },
+ {
+  "label": "prologue_vignette_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A cot made up with a blanket folded the way nobody folds blankets. A card: 'M. - in case you can't find home again. D.'"
+ },
+ {
+  "label": "prologue_vignette_02",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Again?"
+ },
+ {
+  "label": "prologue_vignette_03",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Pencil marks on the bench leg, each dated. The oldest reads 'first day back' and records a skeleton's height. It has not changed since."
+ },
+ {
+  "label": "prologue_vignette_04",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Very thorough. Very pointless."
+ },
+ {
+  "label": "prologue_vignette_05",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A rota chalked on a bucket. Every name but one has been wiped and rewritten. Morrow's is scratched in with a nail."
+ },
+ {
+  "label": "prologue_vignette_06",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Somebody did not want me wiped off."
+ },
+ {
+  "label": "system_interlock_01",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Not yet. The interlock on that route is still shut - deal with lantern district pressure first. I've marked it."
+ },
+ {
+  "label": "system_interlock_02",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Not yet. The interlock on that route is still shut - deal with the float works first. I've marked it."
+ },
+ {
+  "label": "system_interlock_03",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Not yet. The interlock on that route is still shut - deal with relay store first. I've marked it."
+ },
+ {
+  "label": "system_interlock_04",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Not yet. The interlock on that route is still shut - deal with the lamp ward first. I've marked it."
+ },
+ {
+  "label": "system_interlock_05",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Not yet. The interlock on that route is still shut - deal with the echo archive first. I've marked it."
+ }
+]

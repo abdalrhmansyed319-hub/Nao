@@ -1,0 +1,62 @@
+[
+ {
+  "label": "hasan_s06_01",
+  "voice": "65ea4253f9ea46a99deccabdfd4fb677",
+  "language": "ar",
+  "outdir": "fisher",
+  "takes": 2,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "أنا حسن."
+ },
+ {
+  "label": "awad_s06_01",
+  "voice": "403ed27b55df476c943d0d922fa675af",
+  "language": "ar",
+  "outdir": "fisher",
+  "takes": 2,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "أنا عوض."
+ },
+ {
+  "label": "bakheyt_s06_01",
+  "voice": "72592a188a1043e686d9a75ef1e4d7cb",
+  "language": "ar",
+  "outdir": "fisher",
+  "takes": 2,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "أنا بخيت."
+ },
+ {
+  "label": "fisher_x1_s06_01",
+  "voice": "65ea4253f9ea46a99deccabdfd4fb677",
+  "language": "ar",
+  "outdir": "fisher",
+  "takes": 2,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "أنا سعيد."
+ },
+ {
+  "label": "fisher_x2_s06_01",
+  "voice": "403ed27b55df476c943d0d922fa675af",
+  "language": "ar",
+  "outdir": "fisher",
+  "takes": 2,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "أنا رمضان."
+ },
+ {
+  "label": "fisher_x3_s06_01",
+  "voice": "72592a188a1043e686d9a75ef1e4d7cb",
+  "language": "ar",
+  "outdir": "fisher",
+  "takes": 2,
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "أنا جابر."
+ }
+]

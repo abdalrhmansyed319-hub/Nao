@@ -1,0 +1,434 @@
+[
+ {
+  "label": "ch5_quiet_pool_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "She asks to forget his face, because seeing it in every crowd is killing her. Afterwards she passes his photograph and asks who it is."
+ },
+ {
+  "label": "ch5_quiet_pool_02",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "He forgets the injury. The guard rail is never fixed, because nobody remembers it was off."
+ },
+ {
+  "label": "ch5_quiet_pool_03",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "She forgets that he died. She still puts the bowl down every morning, and does not know why she cries."
+ },
+ {
+  "label": "ch5_tag_count_01",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Three slots. I've got 0 of the tags."
+ },
+ {
+  "label": "ch5_tag_count_02",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Three slots. I've got 1 of the tags."
+ },
+ {
+  "label": "ch5_tag_count_03",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Three slots. I've got 2 of the tags."
+ },
+ {
+  "label": "ch5_timeline_done_01",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Alarm. Choice. Truth. I got them out, then I stayed."
+ },
+ {
+  "label": "ch5_timeline_done_02",
+  "voice": "4d651f632170479ea4d305ad7db6486a",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "You stayed. I have had to live with asking you not to."
+ },
+ {
+  "label": "ch5_timeline_done_03",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Vale starts the purge from the reservoir platform. The Undertone rises to its full height."
+ },
+ {
+  "label": "ch5_timeline_done_04",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Three jobs: lower the walkway, free the ladder, seal the rupture. One at a time."
+ },
+ {
+  "label": "ch5_vignette_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A portrait hangs in mid-air above the walkway. It has Dot's glasses and somebody else's smile."
+ },
+ {
+  "label": "ch5_vignette_02",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "It is putting people together from what it has."
+ },
+ {
+  "label": "ch5_vignette_03",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A bench facing the black water, worn pale in one spot by years of sitting."
+ },
+ {
+  "label": "ch5_vignette_04",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "It has been waiting to be asked."
+ },
+ {
+  "label": "ch5_vignette_05",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "A crate of hard hats from the overload. One has a crown of dents and the initials M.B."
+ },
+ {
+  "label": "ch5_vignette_06",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "That one saved somebody."
+ },
+ {
+  "label": "ch5_vignette_07",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "No voices at all, only a child breathing slowly, asleep."
+ },
+ {
+  "label": "ch5_vignette_08",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Some things were given up to keep them safe."
+ },
+ {
+  "label": "ch5_wing_intro_01",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "The drowned archive. Its recorders still run. They'll keep anything you do."
+ },
+ {
+  "label": "ch5_wing_intro_02",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Keep it how?"
+ },
+ {
+  "label": "ch5_wing_intro_03",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Play it back. Exactly. So be someone worth repeating."
+ },
+ {
+  "label": "ch5_wing_radio_hint_01",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "That door wants weight on the yellow plate, and you can't be in two places. The recorder thinks otherwise."
+ },
+ {
+  "label": "ch5_wing_radio_hint_02",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "An echo repeats your timing exactly. In the second hall it must stand on orange long enough for you to get through, then walk to green by itself."
+ },
+ {
+  "label": "ch5_wing_radio_hint_03",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Twin recorder: first echo goes to violet and stays. While it replays, violet holds the small gate, so record a second walk in to blue."
+ },
+ {
+  "label": "ch5_wing_radio_hint_04",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Last hall: the doors are jammed open now, so your echoes are free for other work. Leave one on the white plate and the lamp will keep the clickers off the winch."
+ },
+ {
+  "label": "ch5_wing_secret_02",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "...She was teaching me this."
+ },
+ {
+  "label": "ch5_wing_wing_finish_01",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Three of me down here, and I was the slow one."
+ },
+ {
+  "label": "ch5_wing_wing_finish_02",
+  "voice": "1b0534ea7ebe45088910d93501403e0d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "You always came back for yourself. Never for us."
+ },
+ {
+  "label": "ch5_wing_wing_finish_03",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Console's listening, Morrow. Come on up."
+ },
+ {
+  "label": "ch6_build_01",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "I came down the service stairs. Seventy-one of them. You owe me a knee."
+ },
+ {
+  "label": "ch6_build_02",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "I have spares."
+ },
+ {
+  "label": "ch6_build_03",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Whatever you choose up there, it's yours. I've made enough choices for you."
+ },
+ {
+  "label": "ch6_build_04",
+  "voice": "4d651f632170479ea4d305ad7db6486a",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Why? I'd have erased it. I'd have erased you."
+ },
+ {
+  "label": "ch6_build_05",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "I don't leave people under beams. It's in the handbook. Page one."
+ },
+ {
+  "label": "ch6_build_06",
+  "voice": "4d651f632170479ea4d305ad7db6486a",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "...The pressure release, the signal relay, the dry barrier. It will sweep the platform. Watch for the light."
+ },
+ {
+  "label": "ch6_conclusion_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Whatever Morrow chooses, somebody has to be asked. That is the whole job."
+ },
+ {
+  "label": "ch6_endings_ending_preserve_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "The Undertone draws itself together, smaller, and waits to be asked."
+ },
+ {
+  "label": "ch6_endings_ending_preserve_02",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "You keep it. They ask. You answer. One voice at a time."
+ },
+ {
+  "label": "ch6_endings_ending_purge_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "The water goes still. Then it goes grey."
+ },
+ {
+  "label": "ch6_endings_ending_purge_02",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "...I'm sorry."
+ },
+ {
+  "label": "ch6_endings_ending_return_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Morrow opens the first sluice a quarter turn. Light climbs the pipes toward the sleeping city."
+ },
+ {
+  "label": "ch6_endings_ending_return_02",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Slowly, then. Nobody gets drowned in their own life."
+ },
+ {
+  "label": "ch6_final_talk_02",
+  "voice": "4d651f632170479ea4d305ad7db6486a",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "I gave them quiet. I would have told you I'd do it again. I find I can't quite finish the sentence."
+ },
+ {
+  "label": "ch6_final_talk_03",
+  "voice": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Whatever you choose, Morrow, I'll sign the form. This time I'll read it first."
+ },
+ {
+  "label": "ch6_final_talk_04",
+  "voice": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Then let's decide what we keep."
+ },
+ {
+  "label": "ch6_intro_01",
+  "voice": "69cea74eb8bb4a9c9403cdc795010229",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "The reservoir. The Undertone stands round the control platform, made of everything the city would not keep."
+ },
+ {
+  "label": "ch6_intro_02",
+  "voice": "4d651f632170479ea4d305ad7db6486a",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "Don't. Leave me under it. I've given it reasons enough."
+ },
+ {
+  "label": "ch6_intro_03",
+  "voice": "1b0534ea7ebe45088910d93501403e0d",
+  "language": "en",
+  "outdir": "game_voices",
+  "temperature": 0.5,
+  "top_p": 0.6,
+  "text": "He would end us."
+ }
+]

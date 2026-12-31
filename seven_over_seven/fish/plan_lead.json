@@ -1,0 +1,570 @@
+[
+ {
+  "label": "salem_s01_01",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[whispering, old man, quiet, concerned] غداً... قالت الرسالة: غداً."
+ },
+ {
+  "label": "salem_s01_02",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[whispering, old man, quiet, concerned] واحد، اثنان، ثلاثة، أربعة، خمسة، ستة، سبعة."
+ },
+ {
+  "label": "fathy_s02_01",
+  "voice": "5ff140aca8c440679b1af7a7482e661c",
+  "language": "ar",
+  "tags": "fathy",
+  "outdir": "lead",
+  "text": "[huge man, very low voice, slow, calm] أنا فتحي."
+ },
+ {
+  "label": "fathy_s02_02",
+  "voice": "5ff140aca8c440679b1af7a7482e661c",
+  "language": "ar",
+  "tags": "fathy",
+  "outdir": "lead",
+  "text": "[huge man, low voice, whispering] ضيفٌ جاء قبل موعده يوماً. الليلةَ سبعة."
+ },
+ {
+  "label": "salem_s02_01",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[old man, calm, warm, measured] سبعة."
+ },
+ {
+  "label": "rushdi_s02_01",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "tags": "rushdi",
+  "outdir": "lead",
+  "text": "[young official, formal, tense] رشدي منصور، هيئة الموانئ. أعتذر؛ قدّمتُ الزيارة يوماً."
+ },
+ {
+  "label": "salem_s02_02",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[old man, calm, warm, measured] الفنار مفتوحٌ لمن يصل."
+ },
+ {
+  "label": "rushdi_s02_02",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "tags": "rushdi",
+  "outdir": "lead",
+  "text": "[young man, reading aloud, serious] ... تفتيشٌ سنوي، وتقييمُ أهليةٍ لـ«الأتمتة». لجنتنا تدرس استبدال المصباح بآخر يعمل بالأسيتيلين. لا يحتاج إلى أحد."
+ },
+ {
+  "label": "salem_s02_03",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[old man, calm, warm, measured] إذن تتفضّل بالتوقيع... أو أوقّع أنا."
+ },
+ {
+  "label": "rushdi_s02_03",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "tags": "rushdi",
+  "outdir": "lead",
+  "text": "[young man, talking, tense] هنا."
+ },
+ {
+  "label": "rushdi_s02_04",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "tags": "rushdi",
+  "outdir": "lead",
+  "text": "[young official, formal, tense] وهذا الحبل؟"
+ },
+ {
+  "label": "salem_s02_04",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[old man, calm, warm, measured] للغسيل."
+ },
+ {
+  "label": "fathy_s02_03",
+  "voice": "5ff140aca8c440679b1af7a7482e661c",
+  "language": "ar",
+  "tags": "fathy",
+  "outdir": "lead",
+  "text": "[huge man, very low voice, slow, calm] سأمرّ على الفنار عند الفجر."
+ },
+ {
+  "label": "rushdi_s03_01",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "tags": "rushdi",
+  "outdir": "lead",
+  "text": "[out of breath, panting, hurried] مئةٌ... وكم؟"
+ },
+ {
+  "label": "salem_s03_01",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[old man, calm, warm, measured] اثنتان وثلاثون ومئة."
+ },
+ {
+  "label": "salem_s03_02",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[old man, calm, warm, measured] إصبعٌ ونصف. أكثر من ذلك يُسوِّدُ الدخانُ الزجاج."
+ },
+ {
+  "label": "rushdi_s03_02",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "tags": "rushdi",
+  "outdir": "lead",
+  "text": "[young man, talking, tense] وكيف تعرف دون أن تنظر؟"
+ },
+ {
+  "label": "salem_s03_03",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[old man, calm, warm, measured] الشعلةُ الجيدة لا تُسمَع. الرديئة تُصفّر."
+ },
+ {
+  "label": "rushdi_s03_03",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "tags": "rushdi",
+  "outdir": "lead",
+  "text": "[young man, talking, tense] ... سبعة."
+ },
+ {
+  "label": "salem_s03_04",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[old man, calm, warm, measured] سبعة."
+ },
+ {
+  "label": "rushdi_s03_04",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "tags": "rushdi",
+  "outdir": "lead",
+  "text": "[young man, talking, tense] خمّنتَ."
+ },
+ {
+  "label": "salem_s03_05",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[old man, calm, warm, measured] لا أخمّن في العدّ."
+ },
+ {
+  "label": "rushdi_s04_01",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "tags": "rushdi",
+  "outdir": "lead",
+  "text": "[young man, reading aloud, serious] خرج سبعة — عاد سبعة... خرج سبعة — عاد سبعة..."
+ },
+ {
+  "label": "rushdi_s04_01b",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "tags": "rushdi",
+  "outdir": "lead",
+  "text": "[young man, reading aloud, serious] ألفان وخمسمئة ليلة، وسبعةٌ دائماً."
+ },
+ {
+  "label": "salem_s04_01",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[old man, calm, warm, measured] الحساب لا يكذب."
+ },
+ {
+  "label": "rushdi_s04_02",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "tags": "rushdi",
+  "outdir": "lead",
+  "text": "[young man, talking, tense] وخطّك... لماذا بهذا الحجم؟"
+ },
+ {
+  "label": "salem_s04_02",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[old man, calm, warm, measured] ليُقرأ من الشاطئ."
+ },
+ {
+  "label": "salem_s04_03",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[whispering, old man, quiet, concerned] مبكّراً... الليلة..."
+ },
+ {
+  "label": "rushdi_s04_03",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "tags": "rushdi",
+  "outdir": "lead",
+  "text": "[panicked, shouting, terrified] سيدي! لا أرى شيئاً! أين...؟"
+ },
+ {
+  "label": "salem_s04_04",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[old man, calm, firm, slow] ثلاث خطواتٍ إلى يمينك، فوق الرفّ، علبة الكبريت. لا تتحرّك أكثر."
+ },
+ {
+  "label": "rushdi_s04_04",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "tags": "rushdi",
+  "outdir": "lead",
+  "text": "[whispering, shocked, quiet] أنت... لا ترى."
+ },
+ {
+  "label": "salem_s04_05",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[old man, calm, firm, slow] منذ سبع سنين. ولا أحدَ يعلم. ولن يعلم."
+ },
+ {
+  "label": "rushdi_s04_05",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "tags": "rushdi",
+  "outdir": "lead",
+  "text": "[hoarse, stunned, quiet] لكنّ..."
+ },
+ {
+  "label": "salem_s04_06",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[old man, calm, warm, measured] اكتب في تقريرك ما تشاء بعد الفجر. الآن... أحتاج عينيك."
+ },
+ {
+  "label": "salem_s05_01",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[whispering, old man, quiet, concerned] عوض... حسن... بخيت..."
+ },
+ {
+  "label": "salem_s05_01b",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[whispering, old man, quiet, concerned] سعيد... رمضان... جابر..."
+ },
+ {
+  "label": "salem_s05_02",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[old man, soft, quiet, worried] أين فتحي؟"
+ },
+ {
+  "label": "rushdi_s05_01",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "tags": "rushdi",
+  "outdir": "lead",
+  "text": "[young man, talking, tense] فتحي... الذي أتى بي؟"
+ },
+ {
+  "label": "salem_s05_03",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[old man, calm, warm, measured] ماذا ترى؟"
+ },
+ {
+  "label": "rushdi_s05_02",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "tags": "rushdi",
+  "outdir": "lead",
+  "text": "[young man, talking, tense] ضباب."
+ },
+ {
+  "label": "salem_s05_04",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[old man, calm, warm, measured] انظر عند الصخور السود، حيث ينكسر الموج."
+ },
+ {
+  "label": "rushdi_s05_03",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "tags": "rushdi",
+  "outdir": "lead",
+  "text": "[young man, talking, tense] ضوءٌ... صغير. يتمايل. بعيدٌ عن... إنه قريبٌ جداً من الصخور."
+ },
+ {
+  "label": "salem_s05_05",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[old man, calm, warm, measured] الأسنان. إن لم يرَ الشعاعَ فوق الممرّ فلن يعبر."
+ },
+ {
+  "label": "salem_s05_06",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[old man, calm, warm, measured] مُدَّ ذراعك. كم إصبعاً بين الشعاع والقارب؟"
+ },
+ {
+  "label": "rushdi_s05_04",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "tags": "rushdi",
+  "outdir": "lead",
+  "text": "[young man, talking, tense] لا أفهم..."
+ },
+ {
+  "label": "salem_s05_07",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[old man, calm, warm, measured] بالأصابع. كما فعلتُ بالشعلة."
+ },
+ {
+  "label": "rushdi_s05_05",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "tags": "rushdi",
+  "outdir": "lead",
+  "text": "[young man, talking, tense] أربعة... خمسة."
+ },
+ {
+  "label": "salem_s05_08",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[old man, calm, warm, measured] الآن؟"
+ },
+ {
+  "label": "rushdi_s05_06",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "tags": "rushdi",
+  "outdir": "lead",
+  "text": "[young man, talking, tense] ثلاثة."
+ },
+ {
+  "label": "salem_s05_09",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[old man, calm, warm, measured] الآن؟"
+ },
+ {
+  "label": "rushdi_s05_07",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "tags": "rushdi",
+  "outdir": "lead",
+  "text": "[young man, talking, tense] إصبعان."
+ },
+ {
+  "label": "salem_s05_10",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[old man, calm, warm, measured] الآن؟"
+ },
+ {
+  "label": "rushdi_s05_08",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "tags": "rushdi",
+  "outdir": "lead",
+  "text": "[sudden outburst, agitated, loud] إصبعٌ... لا! نصف!"
+ },
+ {
+  "label": "salem_s05_11",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[old man, calm, firm, slow] ثبّتها. لا تتحرّك. لو تحرّكتَ إصبعاً أضعناه."
+ },
+ {
+  "label": "rushdi_s05_09",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "tags": "rushdi",
+  "outdir": "lead",
+  "text": "[nervous, scared, quiet] وأنت؟"
+ },
+ {
+  "label": "salem_s05_12",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[old man, calm, warm, measured] سأعطيه صوتاً."
+ },
+ {
+  "label": "salem_s05_13",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[calling out over the wind, loud, commanding] ماذا ترى؟"
+ },
+ {
+  "label": "rushdi_s05_10",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "tags": "rushdi",
+  "outdir": "lead",
+  "text": "[shouting, urgent, scared] يقترب! لقد دخل الشعاع!"
+ },
+ {
+  "label": "salem_s05_14",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[calling out over the wind, loud, commanding] ثبّت!"
+ },
+ {
+  "label": "salem_s05_15",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[whispering, old man, quiet, concerned] المحرّك مات... يجدّف وحده."
+ },
+ {
+  "label": "salem_s05_16",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[old man, soft, quiet, worried] رشدي... ماذا يفعل الضوء؟"
+ },
+ {
+  "label": "rushdi_s05_11",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "tags": "rushdi",
+  "outdir": "lead",
+  "text": "[young man, talking, tense] ...إنه يصل."
+ },
+ {
+  "label": "salem_s05_18",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[soft laugh, breathy] هَه... هَه..."
+ },
+ {
+  "label": "salem_s05_17",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[old man, calm, warm, measured] يمكنك أن تتركها الآن."
+ },
+ {
+  "label": "rushdi_s05_12",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "tags": "rushdi",
+  "outdir": "lead",
+  "text": "[strained, trying hard, tense] لا أستطيع... يداي لا تنفتحان."
+ },
+ {
+  "label": "salem_s06_01",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[old man, calm, warm, measured] أهلاً يا حسن."
+ },
+ {
+  "label": "salem_s06_02",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[old man, calm, warm, measured] أهلاً يا عوض."
+ },
+ {
+  "label": "salem_s06_03",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[old man, calm, warm, measured] خير يا بخيت؟ كيف الشباك؟"
+ },
+ {
+  "label": "fathy_s06_01",
+  "voice": "5ff140aca8c440679b1af7a7482e661c",
+  "language": "ar",
+  "tags": "fathy",
+  "outdir": "lead",
+  "text": "[huge man, very low voice, slow, calm] أنا فتحي."
+ },
+ {
+  "label": "salem_s06_07",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "tags": "salem",
+  "outdir": "lead",
+  "text": "[old man, calm, warm, measured] تأخّرتَ."
+ },
+ {
+  "label": "fathy_s06_02",
+  "voice": "5ff140aca8c440679b1af7a7482e661c",
+  "language": "ar",
+  "tags": "fathy",
+  "outdir": "lead",
+  "text": "[huge man, low voice, warm, tired, gentle] وجدتُ من يمسك لي الضوء."
+ }
+]

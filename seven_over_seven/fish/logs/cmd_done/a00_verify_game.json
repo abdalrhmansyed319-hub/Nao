@@ -1,0 +1,15 @@
+{
+ "cmd": "verify",
+ "voices": {
+  "morrow": "b3d92feda7b34d2382a43bb5d86eba4d",
+  "dot": "7e06539ec26b4db5ba3f11d102ead0ee",
+  "vale": "4d651f632170479ea4d305ad7db6486a",
+  "undertone": "1b0534ea7ebe45088910d93501403e0d",
+  "elly": "60ae5c99efb0425bb50586aff16d3c58",
+  "narrator": "69cea74eb8bb4a9c9403cdc795010229",
+  "radio": "37ba9c63862845758bf6edc3c85256c9",
+  "municipal": "5e2ce229bce247dcbe0bce186bc741d8",
+  "false_dot": "9aeeedf3016b48ddac2903336654c929",
+  "archive_echo": "3c01410bba854673aea16c9273d24b51"
+ }
+}

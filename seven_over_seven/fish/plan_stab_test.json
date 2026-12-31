@@ -1,0 +1,152 @@
+[
+ {
+  "label": "salem_A_notags",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "test_stab",
+  "text": "منذ سبع سنين. ولا أحدَ يعلم. ولن يعلم."
+ },
+ {
+  "label": "salem_B_lowtemp",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "test_stab",
+  "text": "منذ سبع سنين. ولا أحدَ يعلم. ولن يعلم.",
+  "temperature": 0.45,
+  "top_p": 0.55
+ },
+ {
+  "label": "salem_C_mintag",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "test_stab",
+  "text": "[whispering] منذ سبع سنين. ولا أحدَ يعلم. ولن يعلم.",
+  "temperature": 0.45,
+  "top_p": 0.55
+ },
+ {
+  "label": "salem2_A_notags",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "test_stab",
+  "text": "سبعة."
+ },
+ {
+  "label": "salem2_B_lowtemp",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "test_stab",
+  "text": "سبعة.",
+  "temperature": 0.45,
+  "top_p": 0.55
+ },
+ {
+  "label": "salem2_C_mintag",
+  "voice": "a558206fb92b45cdbad11fdb5684dbde",
+  "language": "ar",
+  "outdir": "test_stab",
+  "text": "[whispering] سبعة.",
+  "temperature": 0.45,
+  "top_p": 0.55
+ },
+ {
+  "label": "rushdi_A_notags",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "outdir": "test_stab",
+  "text": "رشدي منصور، هيئة الموانئ. أعتذر؛ قدّمتُ الزيارة يوماً."
+ },
+ {
+  "label": "rushdi_B_lowtemp",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "outdir": "test_stab",
+  "text": "رشدي منصور، هيئة الموانئ. أعتذر؛ قدّمتُ الزيارة يوماً.",
+  "temperature": 0.45,
+  "top_p": 0.55
+ },
+ {
+  "label": "rushdi_C_mintag",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "outdir": "test_stab",
+  "text": "رشدي منصور، هيئة الموانئ. أعتذر؛ قدّمتُ الزيارة يوماً.",
+  "temperature": 0.45,
+  "top_p": 0.55
+ },
+ {
+  "label": "rushdi2_A_notags",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "outdir": "test_stab",
+  "text": "هنا."
+ },
+ {
+  "label": "rushdi2_B_lowtemp",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "outdir": "test_stab",
+  "text": "هنا.",
+  "temperature": 0.45,
+  "top_p": 0.55
+ },
+ {
+  "label": "rushdi2_C_mintag",
+  "voice": "8398b960c4fc45e48f41b6adb821ae21",
+  "language": "ar",
+  "outdir": "test_stab",
+  "text": "هنا.",
+  "temperature": 0.45,
+  "top_p": 0.55
+ },
+ {
+  "label": "fathy_A_notags",
+  "voice": "5ff140aca8c440679b1af7a7482e661c",
+  "language": "ar",
+  "outdir": "test_stab",
+  "text": "أنا فتحي."
+ },
+ {
+  "label": "fathy_B_lowtemp",
+  "voice": "5ff140aca8c440679b1af7a7482e661c",
+  "language": "ar",
+  "outdir": "test_stab",
+  "text": "أنا فتحي.",
+  "temperature": 0.45,
+  "top_p": 0.55
+ },
+ {
+  "label": "fathy_C_mintag",
+  "voice": "5ff140aca8c440679b1af7a7482e661c",
+  "language": "ar",
+  "outdir": "test_stab",
+  "text": "أنا فتحي.",
+  "temperature": 0.45,
+  "top_p": 0.55
+ },
+ {
+  "label": "fathy2_A_notags",
+  "voice": "5ff140aca8c440679b1af7a7482e661c",
+  "language": "ar",
+  "outdir": "test_stab",
+  "text": "وجدتُ من يمسك لي الضوء."
+ },
+ {
+  "label": "fathy2_B_lowtemp",
+  "voice": "5ff140aca8c440679b1af7a7482e661c",
+  "language": "ar",
+  "outdir": "test_stab",
+  "text": "وجدتُ من يمسك لي الضوء.",
+  "temperature": 0.45,
+  "top_p": 0.55
+ },
+ {
+  "label": "fathy2_C_mintag",
+  "voice": "5ff140aca8c440679b1af7a7482e661c",
+  "language": "ar",
+  "outdir": "test_stab",
+  "text": "وجدتُ من يمسك لي الضوء.",
+  "temperature": 0.45,
+  "top_p": 0.55
+ }
+]
